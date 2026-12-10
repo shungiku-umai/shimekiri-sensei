@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shimekiri-sensei.netlify.app/sitemap.xml
