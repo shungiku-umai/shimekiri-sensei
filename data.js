@@ -333,5 +333,181 @@ var EXAMS = [
     "detail": "",
     "srcUrl": "https://dokugaku-navi.com/gyoseishoshi-nittei/",
     "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kikenbutsu",
+    "cat": "gijutsu",
+    "name": "危険物取扱者試験 乙種第4類（東京都）",
+    "search": "危険物取扱者 乙4 乙種第4類",
+    "deadline": "2026-12-11T23:59:00",
+    "exam": "2027-01-24",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月11日",
+      "note": "東京都の回・日程は県ごとに異なる"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月24日",
+      "note": "東京都"
+    },
+    "fee": "5,300円",
+    "detail": "試験日・申込期間は都道府県ごとに異なります。受ける県の日程を確認してください。",
+    "srcUrl": "https://bestcalendar.jp/guides/kurashi/kikenbutsu-otsu4",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "eisei",
+    "cat": "gijutsu",
+    "name": "衛生管理者試験（第一種・第二種）",
+    "search": "衛生管理者 第一種 第二種",
+    "deadline": "2026-12-25T23:59:00",
+    "exam": "2027-01-08",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月25日",
+      "note": "試験日の14日前まで・定員制"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月8日",
+      "note": "毎月複数回実施"
+    },
+    "fee": "8,800円",
+    "detail": "オンライン申請は試験日の2か月前〜14日前。定員に達すると受付終了。受験資格（実務経験等）あり。",
+    "srcUrl": "https://www.shiken-techo.com/exams/e41",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "denken",
+    "cat": "gijutsu",
+    "name": "第三種電気主任技術者試験（電験三種）令和9年度上期",
+    "search": "電験三種 電気主任技術者",
+    "deadline": "2027-06-03T17:00:00",
+    "exam": "2027-08-29",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "6月3日 17:00",
+      "note": "申込開始は5月17日・17時締切"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年8月29日（筆記）",
+      "note": "CBTは7月20日〜8月13日"
+    },
+    "fee": "7,700円（ネット申込）",
+    "detail": "年2回（上期・下期）実施。CBT方式は申込後に会場予約が必要。",
+    "srcUrl": "https://bestcalendar.jp/guides/kurashi/denken-3shu",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "sharoshi",
+    "cat": "komuin",
+    "name": "社会保険労務士試験 2027年度",
+    "search": "社労士 社会保険労務士",
+    "deadline": "",
+    "exam": "2027-08-22",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年4月中旬〜5月31日",
+      "note": "正式日程は4月中旬公表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年8月22日（見込み）",
+      "note": "毎年8月第4日曜日"
+    },
+    "fee": "15,000円",
+    "detail": "",
+    "srcUrl": "https://test-note.com/sharoushi-nittei-2027/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shihoshoshi",
+    "cat": "komuin",
+    "name": "司法書士試験 2027年度",
+    "search": "司法書士試験",
+    "deadline": "",
+    "exam": "2027-07-04",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年5月上旬〜中旬",
+      "note": "受付は約2週間・法務局へ申請"
+    },
+    "examBox": {
+      "label": "筆記試験",
+      "value": "2027年7月4日（見込み）",
+      "note": "正式日程は4月上旬公表"
+    },
+    "fee": "8,000円",
+    "detail": "インターネット申込はなく、法務局への窓口・郵送申請。",
+    "srcUrl": "https://www.tac-school.co.jp/kouza_shisho/shisho_sk_idx/shisho_sk_exam.html",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shindanshi",
+    "cat": "kaikei",
+    "name": "中小企業診断士試験 2027年度",
+    "search": "中小企業診断士",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年4月下旬〜5月下旬",
+      "note": "1次試験の申込"
+    },
+    "examBox": {
+      "label": "1次試験",
+      "value": "2027年8月上旬の土日（見込み）",
+      "note": "2次は10月下旬"
+    },
+    "fee": "1次 17,200円",
+    "detail": "申込はインターネットのみ。",
+    "srcUrl": "https://shigyo-get.com/shindanshi-shiken-2027-schedule-nitei/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "fp2",
+    "cat": "kaikei",
+    "name": "FP技能検定2級（CBT）",
+    "search": "FP2級 ファイナンシャルプランナー",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "value": "CBT随時",
+      "note": "予約は受検日の3日前まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "休止期間を除き通年",
+      "note": "年末年始12月28日〜1月5日は休止"
+    },
+    "fee": "学科5,700円・実技6,000円",
+    "detail": "日本FP協会ときんざいの2団体で実施。",
+    "srcUrl": "https://tool-erabi.com/articles/fp-cbt-yoyaku.html",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "fp3",
+    "cat": "kaikei",
+    "name": "FP技能検定3級（CBT）",
+    "search": "FP3級 ファイナンシャルプランナー",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "value": "CBT随時",
+      "note": "予約は受検日の3日前まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "休止期間を除き通年",
+      "note": "年末年始12月28日〜1月5日は休止"
+    },
+    "fee": "学科4,000円・実技4,000円",
+    "detail": "日本FP協会ときんざいの2団体で実施。",
+    "srcUrl": "https://tool-erabi.com/articles/fp-cbt-yoyaku.html",
+    "srcLabel": "日程ページ"
   }
 ];
