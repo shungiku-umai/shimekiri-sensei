@@ -68,6 +68,11 @@
   .about b { color: #123a6d; }
   .about .hl { background: #fff3cd; padding: 0 4px; border-radius: 4px; font-weight: 700; }
   footer { text-align: center; font-size: 12px; color: #889; padding: 24px 16px; }
+#pager{text-align:center;margin:20px 0}
+#pager button{margin:0 4px;padding:8px 14px;border:1px solid #123a6d;background:#fff;color:#123a6d;border-radius:20px;cursor:pointer;font-size:14px}
+#pager button.active{background:#123a6d;color:#fff;font-weight:bold}
+#pager button:disabled{opacity:.4;cursor:default}
+#pager .info{display:block;font-size:12px;color:#666;margin-bottom:8px}
 </style>
 </head>
 <body>
@@ -100,6 +105,7 @@
   </div>
 
   <div id="cards"></div>
+  <div id="pager"></div>
 </main>
 <footer>日程は各実施団体の公式発表をもとにしています。申込前に必ず公式サイトで最新情報をご確認ください。</footer>
 
@@ -214,13 +220,40 @@
       applyFilter();
     });
   });
-  function applyFilter() {
+  var PAGE_SIZE = 30;
+  var currentPage = 1;
+  function applyFilter(resetPage) {
+    if (resetPage) currentPage = 1;
     var q = document.getElementById('search').value.trim().toLowerCase();
+    var matched = [];
     document.querySelectorAll('.card').forEach(function(card) {
       var hay = (card.dataset.name + ' ' + card.textContent).toLowerCase();
       var okSearch = (!q || hay.indexOf(q) !== -1);
       var okCat = (currentFilter === 'all' || (currentFilter === 'saved' ? savedIds.indexOf(card.dataset.id) !== -1 : card.dataset.cat === currentFilter));
-      card.style.display = (okSearch && okCat) ? '' : 'none';
+      if (okSearch && okCat) matched.push(card);
+      card.style.display = 'none';
+    });
+    var pages = Math.max(1, Math.ceil(matched.length / PAGE_SIZE));
+    if (currentPage > pages) currentPage = pages;
+    matched.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE).forEach(function(card) {
+      card.style.display = '';
+    });
+    var pager = document.getElementById('pager');
+    if (pages <= 1) { pager.innerHTML = matched.length ? '<span class="info">全' + matched.length + '件</span>' : ''; return; }
+    var html = '<span class="info">全' + matched.length + '件中 ' + ((currentPage - 1) * PAGE_SIZE + 1) + '〜' + Math.min(currentPage * PAGE_SIZE, matched.length) + '件を表示</span>';
+    html += '<button data-page="prev"' + (currentPage === 1 ? ' disabled' : '') + '>← 前へ</button>';
+    for (var i = 1; i <= pages; i++) {
+      html += '<button data-page="' + i + '"' + (i === currentPage ? ' class="active"' : '') + '>' + i + '</button>';
+    }
+    html += '<button data-page="next"' + (currentPage === pages ? ' disabled' : '') + '>次へ →</button>';
+    pager.innerHTML = html;
+    pager.querySelectorAll('button').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var p = btn.dataset.page;
+        currentPage = p === 'prev' ? currentPage - 1 : p === 'next' ? currentPage + 1 : parseInt(p, 10);
+        applyFilter();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
     });
   }
 
@@ -262,8 +295,8 @@
     document.getElementById('sort-deadline').classList.toggle('active', mode !== 'exam');
     document.getElementById('sort-exam').classList.toggle('active', mode === 'exam');
   }
-  document.getElementById('sort-deadline').addEventListener('click', function() { sortCards('deadline'); });
-  document.getElementById('sort-exam').addEventListener('click', function() { sortCards('exam'); });
+  document.getElementById('sort-deadline').addEventListener('click', function() { sortCards('deadline'); applyFilter(true); });
+  document.getElementById('sort-exam').addEventListener('click', function() { sortCards('exam'); applyFilter(true); });
 
   // シェアボタン（X / LINE）
   document.querySelectorAll('.card').forEach(function(card) {
@@ -308,13 +341,14 @@
       if (ev.target === modal) modal.style.display = 'none';
     });
   })();
-  document.getElementById('search').addEventListener('input', applyFilter);
+  document.getElementById('search').addEventListener('input', function() { applyFilter(true); });
+  applyFilter(true);
   document.querySelectorAll('#chips .chip').forEach(function(chip) {
     chip.addEventListener('click', function() {
       document.querySelectorAll('#chips .chip').forEach(function(c) { c.classList.remove('active'); });
       chip.classList.add('active');
       currentFilter = chip.dataset.filter;
-      applyFilter();
+      applyFilter(true);
     });
   });
 </script>
