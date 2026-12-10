@@ -1,0 +1,227 @@
+// シメキリ先生 試験データ
+// 追加・修正はこのファイルだけ編集すればOK。index.htmlは触らない。
+// cat: eigo=英語系 / it=IT系 / kaikei=会計・金融系 / fudosan=不動産・建築系 / sonota=教養・その他
+// deadline: 申込締切の日時（カウントダウン用）。なければ ""
+// exam: 試験日（試験まで○日・並び替え用）。なければ ""
+var EXAMS = [
+  {
+    "id": "fp1",
+    "cat": "kaikei",
+    "name": "FP技能検定1級 実技試験（きんざい）",
+    "search": "FP技能検定1級 実技試験 きんざい ファイナンシャルプランナー",
+    "deadline": "2026-12-11T17:30:00",
+    "exam": "2027-02-06",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月11日 17:30",
+      "note": ""
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月6〜14日",
+      "note": ""
+    },
+    "fee": "",
+    "detail": "学科試験（2027年1月24日）の申込は12月1日で終了済み。",
+    "srcUrl": "https://www.kinzai.or.jp/fp",
+    "srcLabel": "公式ページ（きんざい）"
+  },
+  {
+    "id": "eiken",
+    "cat": "eigo",
+    "name": "英検 2026年度 第3回",
+    "search": "英検 実用英語技能検定",
+    "deadline": "2026-12-14T23:59:00",
+    "exam": "2027-01-24",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月14日",
+      "note": "コンビニ払いは12月11日まで"
+    },
+    "examBox": {
+      "label": "一次試験",
+      "value": "2027年1月24日",
+      "note": ""
+    },
+    "fee": "2級 9,000円",
+    "detail": "個人申込は10月30日から受付中。",
+    "srcUrl": "http://www.eiken.or.jp/eiken/",
+    "srcLabel": "公式ページ（日本英語検定協会）"
+  },
+  {
+    "id": "kihon",
+    "cat": "it",
+    "name": "基本情報技術者試験",
+    "search": "基本情報技術者試験 IPA",
+    "deadline": "2026-12-24T23:59:00",
+    "exam": "",
+    "deadlineBox": {
+      "label": "年内申込",
+      "value": "12月24日まで",
+      "note": "年内最終受験は12月27日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "CBT随時",
+      "note": "12月28日から一時休止"
+    },
+    "fee": "7,500円",
+    "detail": "再開は2027年1月下旬予定。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
+    "srcLabel": "公式ページ（IPA）"
+  },
+  {
+    "id": "itpassport",
+    "cat": "it",
+    "name": "ITパスポート試験",
+    "search": "ITパスポート試験 IPA",
+    "deadline": "2026-12-27T23:59:00",
+    "exam": "",
+    "deadlineBox": {
+      "label": "年内最終受験",
+      "value": "12月27日",
+      "note": ""
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "CBT随時",
+      "note": "12月28日から一時休止"
+    },
+    "fee": "7,500円",
+    "detail": "再開は2027年1月下旬予定。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
+    "srcLabel": "公式ページ（IPA）"
+  },
+  {
+    "id": "toeic",
+    "cat": "eigo",
+    "name": "TOEIC L&R 公開テスト",
+    "search": "TOEIC L&R 公開テスト",
+    "deadline": "2027-01-07T15:00:00",
+    "exam": "2027-02-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月7日 15:00",
+      "note": "夜ではなく15時締切"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月14日",
+      "note": ""
+    },
+    "fee": "7,810円",
+    "detail": "",
+    "srcUrl": "https://www.iibc-global.org/toeic/test/lr/guide01/schedule.html",
+    "srcLabel": "公式ページ（IIBC）"
+  },
+  {
+    "id": "kanken",
+    "cat": "sonota",
+    "name": "漢字検定 2026年度 第3回",
+    "search": "漢字検定 漢検",
+    "deadline": "2027-01-10T23:59:00",
+    "exam": "2027-02-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月10日 23:59",
+      "note": "先着順"
+    },
+    "examBox": {
+      "label": "検定日",
+      "value": "2027年2月14日",
+      "note": ""
+    },
+    "fee": "2級 5,200円",
+    "detail": "",
+    "srcUrl": "https://bestcalendar.jp/topics/kanken",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "hisho",
+    "cat": "sonota",
+    "name": "秘書検定 第141回（2級・3級）",
+    "search": "秘書検定",
+    "deadline": "2027-01-12T23:59:00",
+    "exam": "2027-02-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月12日",
+      "note": ""
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月7日",
+      "note": ""
+    },
+    "fee": "2級 5,200円",
+    "detail": "2月の回は2級・3級のみ実施。",
+    "srcUrl": "https://bestcalendar.jp/topics/hisho-kentei",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "boki",
+    "cat": "kaikei",
+    "name": "日商簿記検定 第175回（2級・3級）",
+    "search": "日商簿記検定 簿記",
+    "deadline": "2027-01-12T23:59:00",
+    "exam": "2027-02-28",
+    "deadlineBox": {
+      "label": "申込開始",
+      "value": "1月12日ごろ",
+      "note": "商工会議所ごとに異なる"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月28日",
+      "note": ""
+    },
+    "fee": "2級 5,500円",
+    "detail": "締切は受験地の商工会議所ごとに違うので要確認。",
+    "srcUrl": "https://www.8cci.or.jp/seminars/seminar-kt-jp-boki.html",
+    "srcLabel": "商工会議所の案内ページ（例：八戸）"
+  },
+  {
+    "id": "toefl",
+    "cat": "eigo",
+    "name": "TOEFL iBT",
+    "search": "TOEFL iBT トーフル",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "試験日の7日前",
+      "note": "2日前までの遅い申込はUS$244"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時実施",
+      "note": ""
+    },
+    "fee": "US$195",
+    "detail": "",
+    "srcUrl": "https://www.shiken-techo.com/exams/toefl-ibt",
+    "srcLabel": "受験料・申込ページ"
+  },
+  {
+    "id": "takken",
+    "cat": "fudosan",
+    "name": "宅地建物取引士資格試験（宅建）",
+    "search": "宅地建物取引士 宅建",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年7月",
+      "note": "2027年度日程は未公表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "年1回・10月",
+      "note": "2026年度は10月18日に実施済み"
+    },
+    "fee": "8,200円",
+    "detail": "",
+    "srcUrl": "https://www.pref.chiba.lg.jp/kenfudou/shikaku/takken/shiken.html",
+    "srcLabel": "案内ページ（例：千葉県）"
+  }
+];
