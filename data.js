@@ -685,5 +685,203 @@ var EXAMS = [
     "detail": "",
     "srcUrl": "https://fudousan-shikaku.com/mankan-mousikomi/",
     "srcLabel": "日程ページ"
+  },
+  {
+    "id": "iryojimu",
+    "cat": "fukushi",
+    "name": "医療事務技能審査試験（メディカルクラーク）",
+    "search": "医療事務 メディカルクラーク",
+    "deadline": "2026-12-12T23:59:00",
+    "exam": "2026-12-19",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月12日",
+      "note": "12月19日の回・毎週末実施"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2026年12月19日",
+      "note": "自宅PCで受けるIBT方式"
+    },
+    "fee": "8,800円",
+    "detail": "申込は各試験日の1か月前〜1週間前まで。",
+    "srcUrl": "https://www.shiken-techo.com/exams/e29",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "toeicsw",
+    "cat": "eigo",
+    "name": "TOEIC Speaking & Writing Tests",
+    "search": "TOEIC S&W Speaking Writing",
+    "deadline": "2027-01-15T15:00:00",
+    "exam": "2027-01-31",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月15日 15:00",
+      "note": "追加申込は1月22日正午まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月31日",
+      "note": "毎月1回実施"
+    },
+    "fee": "10,450円",
+    "detail": "Speakingのみは6,930円。",
+    "srcUrl": "https://manabi-terrace.com/toeic-sw-2027-nittei-moushikomi-jukenryou-shutsudai-keishiki-lr-chigai/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "chizai",
+    "cat": "sonota",
+    "name": "知的財産管理技能検定 第56回",
+    "search": "知的財産管理技能検定 知財",
+    "deadline": "2027-01-25T23:59:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月25日 23:59",
+      "note": "個人Web申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月7日",
+      "note": "紙試験・CBT同日"
+    },
+    "fee": "3級 学科・実技各6,100円",
+    "detail": "2級は学科・実技各8,200円。",
+    "srcUrl": "https://www.shiken-techo.com/fields/horitsu",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "sekaiisan",
+    "cat": "sonota",
+    "name": "世界遺産検定 第67回",
+    "search": "世界遺産検定",
+    "deadline": "2027-01-27T18:00:00",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月27日 18:00",
+      "note": "公開会場試験・申込開始12月18日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月14日",
+      "note": "2級・3級・4級"
+    },
+    "fee": "3級5,400円・2級6,500円",
+    "detail": "CBTは2月28日〜3月21日、申込は3月17日まで。",
+    "srcUrl": "https://manabi-terrace.com/sekai-isan-kentei-3kyu-dokugaku-2027-nittei-goukakuritsu-benkyoujikan-text-cbt/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "nenkin",
+    "cat": "kaikei",
+    "name": "年金アドバイザー3級（CBT）",
+    "search": "年金アドバイザー 銀行業務検定",
+    "deadline": "2027-03-28T23:59:00",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "3月28日",
+      "note": "CBT方式"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月31日まで随時",
+      "note": "申込日から3日目以降で選択"
+    },
+    "fee": "5,500円",
+    "detail": "CBTは別途事務手数料330円。",
+    "srcUrl": "https://piyopass.com/blog/ginkogyomu-nenkin-3kyu-toha",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "bizhou",
+    "cat": "komuin",
+    "name": "ビジネス実務法務検定 第61回（2級・3級）",
+    "search": "ビジネス実務法務検定 ビジ法",
+    "deadline": "2027-05-25T18:00:00",
+    "exam": "2027-06-17",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "5月25日 18:00",
+      "note": "申込開始は5月14日・受付は約2週間"
+    },
+    "examBox": {
+      "label": "試験期間",
+      "value": "2027年6月17日〜7月5日",
+      "note": "IBT・CBTから選択"
+    },
+    "fee": "3級5,500円・2級7,700円",
+    "detail": "CBTは別途利用料2,200円。",
+    "srcUrl": "https://techstudywork.jp/articles/bijihou-3kyu-shiken-2027",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "eco",
+    "cat": "sonota",
+    "name": "環境社会検定（eco検定）第42回",
+    "search": "eco検定 環境社会検定",
+    "deadline": "2027-06-15T23:59:00",
+    "exam": "2027-07-08",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "6月15日",
+      "note": "申込開始は6月4日・受付は約2週間"
+    },
+    "examBox": {
+      "label": "試験期間",
+      "value": "2027年7月8日〜29日",
+      "note": "IBT・CBTから選択"
+    },
+    "fee": "5,500円",
+    "detail": "CBTは別途利用料2,200円。",
+    "srcUrl": "https://atsoho.com/blog/eco-exam-skills",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "ryoko",
+    "cat": "sonota",
+    "name": "総合旅行業務取扱管理者試験 2027年度",
+    "search": "旅行業務取扱管理者 総合",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年7月中旬〜8月上旬",
+      "note": "インターネット申請のみ"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年10月下旬の日曜日（見込み）",
+      "note": "年1回"
+    },
+    "fee": "13,000円",
+    "detail": "国内旅行業務取扱管理者はCBT方式で9月実施、申込は6月中旬〜7月中旬。",
+    "srcUrl": "https://mamcamp.com/shikaku/travel-agency-manager-schedule/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kangyo",
+    "cat": "fudosan",
+    "name": "管理業務主任者試験 2027年度",
+    "search": "管理業務主任者 管業",
+    "deadline": "",
+    "exam": "2027-12-05",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年8月上旬〜9月30日",
+      "note": "WEB申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年12月5日（見込み）",
+      "note": "毎年12月第1日曜日"
+    },
+    "fee": "8,900円",
+    "detail": "",
+    "srcUrl": "https://fudousan-shikaku.com/kangyo-mousikomi/",
+    "srcLabel": "日程ページ"
   }
 ];
