@@ -509,5 +509,181 @@ var EXAMS = [
     "detail": "日本FP協会ときんざいの2団体で実施。",
     "srcUrl": "https://tool-erabi.com/articles/fp-cbt-yoyaku.html",
     "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shobo",
+    "cat": "gijutsu",
+    "name": "消防設備士試験 乙種第6類（東京都）",
+    "search": "消防設備士 乙6 乙種第6類 消火器",
+    "deadline": "2026-12-23T23:59:00",
+    "exam": "2027-02-11",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月23日",
+      "note": "東京都の回・申込開始12月14日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月11日",
+      "note": "東京都・日程は県ごとに異なる"
+    },
+    "fee": "4,400円（乙種）",
+    "detail": "居住地にかかわらず希望する都道府県で受験できます。",
+    "srcUrl": "https://www.shiken-techo.com/exams/e40",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "oyo",
+    "cat": "it",
+    "name": "応用情報技術者試験 2026年度後期（CBT）",
+    "search": "応用情報技術者 AP",
+    "deadline": "2027-02-16T23:59:00",
+    "exam": "2027-02-06",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2月16日",
+      "note": "申込開始は1月27日"
+    },
+    "examBox": {
+      "label": "科目A",
+      "value": "2027年2月6日〜19日",
+      "note": "科目Bは3月3日〜15日"
+    },
+    "fee": "7,500円（税込）",
+    "detail": "2026年度からCBT方式。科目A・Bを同時に予約します。",
+    "srcUrl": "https://column.live-teachers.com/a00244/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "denkikouji",
+    "cat": "gijutsu",
+    "name": "第二種電気工事士試験 2027年度上期",
+    "search": "第二種電気工事士 電気工事士",
+    "deadline": "2027-04-05T17:00:00",
+    "exam": "2027-07-17",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "4月5日 17:00",
+      "note": "申込開始は3月15日・17時締切"
+    },
+    "examBox": {
+      "label": "技能試験",
+      "value": "2027年7月17日か18日",
+      "note": "学科CBTは4月20日〜6月4日"
+    },
+    "fee": "11,100円（ネット申込・2026年度）",
+    "detail": "2027年度から学科はCBT方式。手数料は改定の可能性あり。",
+    "srcUrl": "https://www.agaroot.jp/2denki/column/2nd-class-qualified-certified-electrician/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shikisai",
+    "cat": "sonota",
+    "name": "色彩検定 2027年度夏期",
+    "search": "色彩検定",
+    "deadline": "2027-05-20T23:59:00",
+    "exam": "2027-06-27",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "5月20日",
+      "note": "申込開始は4月1日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年6月27日",
+      "note": "3級・2級・UC級"
+    },
+    "fee": "3級7,000円・2級10,000円",
+    "detail": "冬期は11月14日（全級）、申込8月16日〜10月7日。",
+    "srcUrl": "https://www.shiken-techo.com/exams/ex-t06",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "tohan",
+    "cat": "fukushi",
+    "name": "登録販売者試験 2027年度（首都圏）",
+    "search": "登録販売者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年5月中旬〜下旬",
+      "note": "受付は約2週間と短い"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年9月上旬の日曜日（見込み）",
+      "note": "日程は都道府県ごとに異なる"
+    },
+    "fee": "13,600円（東京都）",
+    "detail": "受験料・日程は都道府県ごとに異なります。",
+    "srcUrl": "https://piyopass.com/blog/tourokuhanbaisha-shiken-tokyo",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "tsukanshi",
+    "cat": "komuin",
+    "name": "通関士試験 2027年度（第61回）",
+    "search": "通関士",
+    "deadline": "",
+    "exam": "2027-10-03",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年7月下旬〜8月上旬",
+      "note": "受付は約2週間"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年10月3日（見込み）",
+      "note": "毎年10月第1日曜日"
+    },
+    "fee": "3,000円（電子申請2,900円）",
+    "detail": "",
+    "srcUrl": "https://www.shiken-techo.com/exams/e47",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "chintai",
+    "cat": "fudosan",
+    "name": "賃貸不動産経営管理士試験 2027年度",
+    "search": "賃貸不動産経営管理士",
+    "deadline": "",
+    "exam": "2027-11-21",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年8月上旬〜9月30日",
+      "note": "WEB申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年11月21日（見込み）",
+      "note": "毎年11月中旬"
+    },
+    "fee": "12,000円",
+    "detail": "",
+    "srcUrl": "https://www.chintaikanrishi.com/entry/test-day-property-manager-exam",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "mankan",
+    "cat": "fudosan",
+    "name": "マンション管理士試験 2027年度",
+    "search": "マンション管理士 マン管",
+    "deadline": "",
+    "exam": "2027-11-28",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年8月上旬〜9月30日",
+      "note": "WEB申込・郵送は8月末まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年11月28日（見込み）",
+      "note": "毎年11月第4日曜日"
+    },
+    "fee": "9,400円",
+    "detail": "",
+    "srcUrl": "https://fudousan-shikaku.com/mankan-mousikomi/",
+    "srcLabel": "日程ページ"
   }
 ];
