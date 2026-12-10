@@ -46,7 +46,9 @@ var EXAMS = [
     "fee": "2級 9,000円",
     "detail": "個人申込は10月30日から受付中。",
     "srcUrl": "http://www.eiken.or.jp/eiken/",
-    "srcLabel": "公式ページ（日本英語検定協会）"
+    "srcLabel": "公式ページ（日本英語検定協会）",
+    "studyHours": 125,
+    "studyText": "約100〜150時間"
   },
   {
     "id": "kihon",
@@ -68,7 +70,9 @@ var EXAMS = [
     "fee": "7,500円",
     "detail": "再開は2027年1月下旬予定。",
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
-    "srcLabel": "公式ページ（IPA）"
+    "srcLabel": "公式ページ（IPA）",
+    "studyHours": 175,
+    "studyText": "約150〜200時間"
   },
   {
     "id": "itpassport",
@@ -90,7 +94,9 @@ var EXAMS = [
     "fee": "7,500円",
     "detail": "再開は2027年1月下旬予定。",
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
-    "srcLabel": "公式ページ（IPA）"
+    "srcLabel": "公式ページ（IPA）",
+    "studyHours": 125,
+    "studyText": "約100〜150時間"
   },
   {
     "id": "toeic",
@@ -112,7 +118,9 @@ var EXAMS = [
     "fee": "7,810円",
     "detail": "",
     "srcUrl": "https://www.iibc-global.org/toeic/test/lr/guide01/schedule.html",
-    "srcLabel": "公式ページ（IIBC）"
+    "srcLabel": "公式ページ（IIBC）",
+    "studyHours": 250,
+    "studyText": "約200〜300時間（500点→600点の目安）"
   },
   {
     "id": "kanken",
@@ -134,7 +142,9 @@ var EXAMS = [
     "fee": "2級 5,200円",
     "detail": "",
     "srcUrl": "https://bestcalendar.jp/topics/kanken",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 70,
+    "studyText": "約60〜80時間"
   },
   {
     "id": "hisho",
@@ -156,7 +166,9 @@ var EXAMS = [
     "fee": "2級 5,200円",
     "detail": "2月の回は2級・3級のみ実施。",
     "srcUrl": "https://bestcalendar.jp/topics/hisho-kentei",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 45,
+    "studyText": "約20〜70時間"
   },
   {
     "id": "boki",
@@ -178,7 +190,9 @@ var EXAMS = [
     "fee": "2級 5,500円",
     "detail": "締切は受験地の商工会議所ごとに違うので要確認。",
     "srcUrl": "https://www.8cci.or.jp/seminars/seminar-kt-jp-boki.html",
-    "srcLabel": "商工会議所の案内ページ（例：八戸）"
+    "srcLabel": "商工会議所の案内ページ（例：八戸）",
+    "studyHours": 300,
+    "studyText": "約250〜350時間"
   },
   {
     "id": "toefl",
@@ -200,7 +214,9 @@ var EXAMS = [
     "fee": "US$195",
     "detail": "",
     "srcUrl": "https://www.shiken-techo.com/exams/toefl-ibt",
-    "srcLabel": "受験料・申込ページ"
+    "srcLabel": "受験料・申込ページ",
+    "studyHours": 550,
+    "studyText": "約400〜700時間（80点目標）"
   },
   {
     "id": "takken",
@@ -222,7 +238,9 @@ var EXAMS = [
     "fee": "8,200円",
     "detail": "",
     "srcUrl": "https://www.pref.chiba.lg.jp/kenfudou/shikaku/takken/shiken.html",
-    "srcLabel": "案内ページ（例：千葉県）"
+    "srcLabel": "案内ページ（例：千葉県）",
+    "studyHours": 400,
+    "studyText": "約300〜500時間"
   },
   {
     "id": "kaigo",
@@ -244,7 +262,9 @@ var EXAMS = [
     "fee": "20,510円",
     "detail": "申込は終了済み。",
     "srcUrl": "https://www.sssc.or.jp/kaigo/tetsuzuki.html",
-    "srcLabel": "公式ページ（社会福祉振興・試験センター）"
+    "srcLabel": "公式ページ（社会福祉振興・試験センター）",
+    "studyHours": 250,
+    "studyText": "約200〜300時間"
   },
   {
     "id": "shakai",
@@ -266,7 +286,9 @@ var EXAMS = [
     "fee": "24,300円",
     "detail": "申込は終了済み。",
     "srcUrl": "https://www.mhlw.go.jp/stf/newpage_75098.html",
-    "srcLabel": "公式ページ（厚生労働省）"
+    "srcLabel": "公式ページ（厚生労働省）",
+    "studyHours": 300,
+    "studyText": "約300時間"
   },
   {
     "id": "hoiku",
@@ -288,7 +310,9 @@ var EXAMS = [
     "fee": "12,700円",
     "detail": "申込開始は1月7日10:00。",
     "srcUrl": "https://www.hoyokyo.or.jp/exam/",
-    "srcLabel": "公式ページ（全国保育士養成協議会）"
+    "srcLabel": "公式ページ（全国保育士養成協議会）",
+    "studyHours": 125,
+    "studyText": "約100〜150時間"
   },
   {
     "id": "komuin",
@@ -332,7 +356,9 @@ var EXAMS = [
     "fee": "10,400円",
     "detail": "",
     "srcUrl": "https://dokugaku-navi.com/gyoseishoshi-nittei/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 900,
+    "studyText": "約800〜1,000時間"
   },
   {
     "id": "kikenbutsu",
@@ -354,7 +380,9 @@ var EXAMS = [
     "fee": "5,300円",
     "detail": "試験日・申込期間は都道府県ごとに異なります。受ける県の日程を確認してください。",
     "srcUrl": "https://bestcalendar.jp/guides/kurashi/kikenbutsu-otsu4",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 50,
+    "studyText": "約40〜60時間"
   },
   {
     "id": "eisei",
@@ -376,7 +404,9 @@ var EXAMS = [
     "fee": "8,800円",
     "detail": "オンライン申請は試験日の2か月前〜14日前。定員に達すると受付終了。受験資格（実務経験等）あり。",
     "srcUrl": "https://www.shiken-techo.com/exams/e41",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 150,
+    "studyText": "約100〜200時間（第一種）"
   },
   {
     "id": "denken",
@@ -398,7 +428,9 @@ var EXAMS = [
     "fee": "7,700円（ネット申込）",
     "detail": "年2回（上期・下期）実施。CBT方式は申込後に会場予約が必要。",
     "srcUrl": "https://bestcalendar.jp/guides/kurashi/denken-3shu",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 750,
+    "studyText": "約500〜1,000時間"
   },
   {
     "id": "sharoshi",
@@ -420,7 +452,9 @@ var EXAMS = [
     "fee": "15,000円",
     "detail": "",
     "srcUrl": "https://test-note.com/sharoushi-nittei-2027/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 900,
+    "studyText": "約800〜1,000時間"
   },
   {
     "id": "shihoshoshi",
@@ -442,7 +476,9 @@ var EXAMS = [
     "fee": "8,000円",
     "detail": "インターネット申込はなく、法務局への窓口・郵送申請。",
     "srcUrl": "https://www.tac-school.co.jp/kouza_shisho/shisho_sk_idx/shisho_sk_exam.html",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 3000,
+    "studyText": "約3,000時間"
   },
   {
     "id": "shindanshi",
@@ -464,7 +500,9 @@ var EXAMS = [
     "fee": "1次 17,200円",
     "detail": "申込はインターネットのみ。",
     "srcUrl": "https://shigyo-get.com/shindanshi-shiken-2027-schedule-nitei/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 1000,
+    "studyText": "約800〜1,200時間"
   },
   {
     "id": "fp2",
@@ -486,7 +524,9 @@ var EXAMS = [
     "fee": "学科5,700円・実技6,000円",
     "detail": "日本FP協会ときんざいの2団体で実施。",
     "srcUrl": "https://tool-erabi.com/articles/fp-cbt-yoyaku.html",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 225,
+    "studyText": "約150〜300時間"
   },
   {
     "id": "fp3",
@@ -508,7 +548,9 @@ var EXAMS = [
     "fee": "学科4,000円・実技4,000円",
     "detail": "日本FP協会ときんざいの2団体で実施。",
     "srcUrl": "https://tool-erabi.com/articles/fp-cbt-yoyaku.html",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 115,
+    "studyText": "約80〜150時間"
   },
   {
     "id": "shobo",
@@ -530,7 +572,9 @@ var EXAMS = [
     "fee": "4,400円（乙種）",
     "detail": "居住地にかかわらず希望する都道府県で受験できます。",
     "srcUrl": "https://www.shiken-techo.com/exams/e40",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 60,
+    "studyText": "約40〜80時間"
   },
   {
     "id": "oyo",
@@ -552,7 +596,9 @@ var EXAMS = [
     "fee": "7,500円（税込）",
     "detail": "2026年度からCBT方式。科目A・Bを同時に予約します。",
     "srcUrl": "https://column.live-teachers.com/a00244/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 350,
+    "studyText": "約200〜500時間"
   },
   {
     "id": "denkikouji",
@@ -574,7 +620,9 @@ var EXAMS = [
     "fee": "11,100円（ネット申込・2026年度）",
     "detail": "2027年度から学科はCBT方式。手数料は改定の可能性あり。",
     "srcUrl": "https://www.agaroot.jp/2denki/column/2nd-class-qualified-certified-electrician/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 150,
+    "studyText": "約100〜200時間"
   },
   {
     "id": "shikisai",
@@ -618,7 +666,9 @@ var EXAMS = [
     "fee": "13,600円（東京都）",
     "detail": "受験料・日程は都道府県ごとに異なります。",
     "srcUrl": "https://piyopass.com/blog/tourokuhanbaisha-shiken-tokyo",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 325,
+    "studyText": "約250〜400時間"
   },
   {
     "id": "tsukanshi",
@@ -640,7 +690,9 @@ var EXAMS = [
     "fee": "3,000円（電子申請2,900円）",
     "detail": "",
     "srcUrl": "https://www.shiken-techo.com/exams/e47",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 450,
+    "studyText": "約400〜500時間"
   },
   {
     "id": "chintai",
@@ -662,7 +714,9 @@ var EXAMS = [
     "fee": "12,000円",
     "detail": "",
     "srcUrl": "https://www.chintaikanrishi.com/entry/test-day-property-manager-exam",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 175,
+    "studyText": "約100〜250時間"
   },
   {
     "id": "mankan",
@@ -684,7 +738,9 @@ var EXAMS = [
     "fee": "9,400円",
     "detail": "",
     "srcUrl": "https://fudousan-shikaku.com/mankan-mousikomi/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 500,
+    "studyText": "約500時間"
   },
   {
     "id": "iryojimu",
@@ -706,7 +762,9 @@ var EXAMS = [
     "fee": "8,800円",
     "detail": "申込は各試験日の1か月前〜1週間前まで。",
     "srcUrl": "https://www.shiken-techo.com/exams/e29",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 175,
+    "studyText": "約150〜200時間"
   },
   {
     "id": "toeicsw",
@@ -882,7 +940,9 @@ var EXAMS = [
     "fee": "8,900円",
     "detail": "",
     "srcUrl": "https://fudousan-shikaku.com/kangyo-mousikomi/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 350,
+    "studyText": "約300〜400時間"
   },
   {
     "id": "kyoin-tokyo",
