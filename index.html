@@ -279,7 +279,7 @@
     var url = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
       + '&text=' + encodeURIComponent('【申込締切】' + name)
       + '&dates=' + fmt(d) + '/' + fmt(end)
-      + '&details=' + encodeURIComponent('シメキリ先生で確認：https://shimekiri-sensei.shunmonkey96.workers.dev/');
+      + '&details=' + encodeURIComponent('シメキリ先生で確認：https://shimekiri-sensei.shikaku-sensei.workers.dev/');
     var a = document.createElement('a');
     a.className = 'cal-btn';
     a.href = url;
@@ -320,7 +320,7 @@
     } else {
       text = name + 'の申込締切チェックはシメキリ先生で';
     }
-    var url = 'https://shimekiri-sensei.shunmonkey96.workers.dev/';
+    var url = 'https://shimekiri-sensei.shikaku-sensei.workers.dev/';
     var x = document.createElement('a');
     x.className = 'share-btn';
     x.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url);

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shimekiri-sensei.shunmonkey96.workers.dev/sitemap.xml
+Sitemap: https://shimekiri-sensei.shikaku-sensei.workers.dev/sitemap.xml
