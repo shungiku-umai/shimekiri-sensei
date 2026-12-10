@@ -223,5 +223,115 @@ var EXAMS = [
     "detail": "",
     "srcUrl": "https://www.pref.chiba.lg.jp/kenfudou/shikaku/takken/shiken.html",
     "srcLabel": "案内ページ（例：千葉県）"
+  },
+  {
+    "id": "kaigo",
+    "cat": "fukushi",
+    "name": "介護福祉士国家試験 第39回",
+    "search": "介護福祉士 国家試験",
+    "deadline": "2026-09-02T23:59:00",
+    "exam": "2027-01-31",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "9月2日（終了）",
+      "note": ""
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月31日",
+      "note": ""
+    },
+    "fee": "20,510円",
+    "detail": "申込は終了済み。",
+    "srcUrl": "https://www.sssc.or.jp/kaigo/tetsuzuki.html",
+    "srcLabel": "公式ページ（社会福祉振興・試験センター）"
+  },
+  {
+    "id": "shakai",
+    "cat": "fukushi",
+    "name": "社会福祉士国家試験 第39回",
+    "search": "社会福祉士 国家試験",
+    "deadline": "2026-10-02T23:59:00",
+    "exam": "2027-02-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "10月2日（終了）",
+      "note": ""
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月7日",
+      "note": ""
+    },
+    "fee": "24,300円",
+    "detail": "申込は終了済み。",
+    "srcUrl": "https://www.mhlw.go.jp/stf/newpage_75098.html",
+    "srcLabel": "公式ページ（厚生労働省）"
+  },
+  {
+    "id": "hoiku",
+    "cat": "fukushi",
+    "name": "保育士試験 2027年度 前期",
+    "search": "保育士試験",
+    "deadline": "2027-01-27T17:00:00",
+    "exam": "2027-04-17",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月27日 17:00",
+      "note": "オンライン申込・17時締切"
+    },
+    "examBox": {
+      "label": "筆記試験",
+      "value": "2027年4月17・18日",
+      "note": "実技は6月27日"
+    },
+    "fee": "12,700円",
+    "detail": "申込開始は1月7日10:00。",
+    "srcUrl": "https://www.hoyokyo.or.jp/exam/",
+    "srcLabel": "公式ページ（全国保育士養成協議会）"
+  },
+  {
+    "id": "komuin",
+    "cat": "komuin",
+    "name": "国家公務員一般職試験（大卒程度）2027年度",
+    "search": "国家公務員 一般職 公務員試験",
+    "deadline": "2027-03-01T23:59:00",
+    "exam": "2027-05-02",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "3月1日",
+      "note": "インターネット申込のみ"
+    },
+    "examBox": {
+      "label": "第1次試験",
+      "value": "2027年5月2日",
+      "note": ""
+    },
+    "fee": "無料",
+    "detail": "例年より約1か月前倒し。申込開始は2月1日。",
+    "srcUrl": "https://bestcalendar.jp/guides/kurashi/komuin-shiken-kokka",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "gyosei",
+    "cat": "komuin",
+    "name": "行政書士試験 2027年度",
+    "search": "行政書士試験",
+    "deadline": "",
+    "exam": "2027-11-14",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年7月下旬〜8月下旬",
+      "note": "2027年度日程は見込み"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年11月14日（見込み）",
+      "note": "毎年11月第2日曜日"
+    },
+    "fee": "10,400円",
+    "detail": "",
+    "srcUrl": "https://dokugaku-navi.com/gyoseishoshi-nittei/",
+    "srcLabel": "日程ページ"
   }
 ];

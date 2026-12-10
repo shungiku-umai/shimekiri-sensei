@@ -87,6 +87,8 @@
     <button class="chip" data-filter="it">IT系</button>
     <button class="chip" data-filter="kaikei">会計・金融系</button>
     <button class="chip" data-filter="fudosan">不動産・建築系</button>
+    <button class="chip" data-filter="fukushi">福祉・保育系</button>
+    <button class="chip" data-filter="komuin">公務員・法律系</button>
     <button class="chip" data-filter="sonota">教養・その他</button>
     <button class="chip" data-filter="saved">★ ブックマーク</button>
   </div>
@@ -132,7 +134,16 @@
         + (b.note ? '<div class="note">' + esc(b.note) + '</div>' : '')
         + '</div>';
     }
-    wrap.innerHTML = EXAMS.map(function(e) {
+    var now = new Date();
+    var sorted = EXAMS.slice().sort(function(a, b) {
+      var da = a.deadline ? new Date(a.deadline) : null;
+      var db = b.deadline ? new Date(b.deadline) : null;
+      var pa = (!da || da < now), pb = (!db || db < now);
+      if (pa !== pb) return pa ? 1 : -1;
+      if (da && db) return da - db;
+      return 0;
+    });
+    wrap.innerHTML = sorted.map(function(e) {
       return '<div class="card"'
         + (e.deadline ? ' data-deadline="' + esc(e.deadline) + '"' : '')
         + ' data-id="' + esc(e.id) + '"'
