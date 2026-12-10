@@ -883,5 +883,2205 @@ var EXAMS = [
     "detail": "",
     "srcUrl": "https://fudousan-shikaku.com/kangyo-mousikomi/",
     "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kyoin-tokyo",
+    "cat": "komuin",
+    "name": "東京都公立学校教員採用候補者選考 2027年実施",
+    "search": "教員採用試験 東京都",
+    "deadline": "",
+    "exam": "2027-07-04",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年は3月27日〜5月7日・詳細は2027年3月ごろ要綱公表",
+      "value": "例年3月下旬〜5月上旬"
+    },
+    "examBox": {
+      "label": "第一次選考",
+      "note": "東京都・日程は自治体ごとに異なる",
+      "value": "2027年7月4日（予定）"
+    },
+    "fee": "未発表",
+    "detail": "教員免許状の所有または取得見込みが必要です。",
+    "srcUrl": "https://ronsaku-ai.jp/column/tokyo-teacher-exam",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "sougoushoku",
+    "cat": "komuin",
+    "name": "国家公務員総合職試験 2027年春",
+    "search": "国家公務員総合職 国家総合職",
+    "deadline": "2027-02-08T23:59:00",
+    "exam": "2027-02-28",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は1月20日・インターネットのみ",
+      "value": "2月8日"
+    },
+    "examBox": {
+      "label": "第1次試験",
+      "note": "第2次筆記は3月21日",
+      "value": "2027年2月28日"
+    },
+    "fee": "無料",
+    "detail": "教養区分は秋にも実施されます。",
+    "srcUrl": "https://komuin-buddy.co.jp/kokka-sougoushoku/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "zeirishi",
+    "cat": "kaikei",
+    "name": "税理士試験 第77回（2027年度・予定）",
+    "search": "税理士試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "官報公告で確定・前年より前倒し予定",
+      "value": "2027年4月2日〜4月20日（予定）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "科目ごとに3日間",
+      "value": "2027年8月3日〜5日（予定）"
+    },
+    "fee": "1科目4,000円〜5科目10,000円",
+    "detail": "科目合格制で1科目ずつ受験できます。",
+    "srcUrl": "https://www.alc.co.jp/license/zeirishi/nanido/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kaikeishi",
+    "cat": "kaikei",
+    "name": "公認会計士試験 2027年 第II回短答式",
+    "search": "公認会計士試験 短答式 論文式",
+    "deadline": "2027-02-24T23:59:00",
+    "exam": "2027-05-23",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は2月1日・インターネットのみ",
+      "value": "2月24日"
+    },
+    "examBox": {
+      "label": "短答式試験",
+      "note": "論文式は8月20日〜22日",
+      "value": "2027年5月23日"
+    },
+    "fee": "19,500円",
+    "detail": "第I回短答式は2026年12月13日に実施済みです。",
+    "srcUrl": "https://cpa-net.jp/blog/cpa-test/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shihoshiken",
+    "cat": "komuin",
+    "name": "司法試験 2027年",
+    "search": "司法試験",
+    "deadline": "2027-04-01T23:59:00",
+    "exam": "2027-07-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "電子出願は3月8日〜・郵送出願は3月18日〜",
+      "value": "4月1日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "論文式3日間＋短答式1日",
+      "value": "2027年7月14日〜18日の4日間"
+    },
+    "fee": "電子出願31,000円・郵送出願32,000円",
+    "detail": "受験資格（法科大学院修了・予備試験合格等）が必要です。",
+    "srcUrl": "https://shihousiken-5kakuproject.com/shihoushiken-nittei/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "yobishiken",
+    "cat": "komuin",
+    "name": "司法試験予備試験 2027年",
+    "search": "予備試験 司法試験予備試験",
+    "deadline": "2027-03-12T23:59:00",
+    "exam": "2027-07-18",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "電子出願は2月15日〜・郵送出願は3月1日〜",
+      "value": "3月12日"
+    },
+    "examBox": {
+      "label": "短答式試験",
+      "note": "論文式は9月11日・12日",
+      "value": "2027年7月18日"
+    },
+    "fee": "電子出願20,000円・郵送出願21,000円",
+    "detail": "受験資格の制限はなく誰でも受験できます。",
+    "srcUrl": "https://www.agaroot.jp/shiho/column/yobi-application/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "benrishi",
+    "cat": "komuin",
+    "name": "弁理士試験 2027年度",
+    "search": "弁理士試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "郵送のみ・日程は例年1月中旬に公告",
+      "value": "例年3月上旬〜4月上旬"
+    },
+    "examBox": {
+      "label": "短答式試験",
+      "note": "論文式は6月下旬〜7月下旬",
+      "value": "例年5月中旬〜下旬"
+    },
+    "fee": "12,000円（特許印紙）",
+    "detail": "",
+    "srcUrl": "https://www.agaroot.jp/benri/column/exam/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kanteishi",
+    "cat": "fudosan",
+    "name": "不動産鑑定士試験 2027年",
+    "search": "不動産鑑定士試験",
+    "deadline": "2027-03-05T23:59:00",
+    "exam": "2027-05-16",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "願書受付開始は2月4日",
+      "value": "3月5日"
+    },
+    "examBox": {
+      "label": "短答式試験",
+      "note": "論文式は8月7日〜9日",
+      "value": "2027年5月16日"
+    },
+    "fee": "電子申請12,800円・書面申請13,000円",
+    "detail": "",
+    "srcUrl": "https://www.agaroot.jp/kanteishi/column/exam-outline/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "chosashi",
+    "cat": "fudosan",
+    "name": "土地家屋調査士試験 2027年度",
+    "search": "土地家屋調査士試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は7月27日〜8月7日・受付は約2週間",
+      "value": "例年7月下旬〜8月上旬"
+    },
+    "examBox": {
+      "label": "筆記試験",
+      "note": "2026年度は10月18日・口述は翌年1月",
+      "value": "例年10月第3日曜日"
+    },
+    "fee": "8,300円",
+    "detail": "",
+    "srcUrl": "https://gyosyo-fastpass.com/chosashi/shiken/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "sokuryo",
+    "cat": "gijutsu",
+    "name": "測量士・測量士補試験 2027年",
+    "search": "測量士 測量士補",
+    "deadline": "2027-01-14T23:59:00",
+    "exam": "2027-05-16",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "願書受付開始は2026年12月14日",
+      "value": "1月14日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "測量士・測量士補とも同日",
+      "value": "2027年5月16日"
+    },
+    "fee": "測量士補2,850円（電子申請2,800円）・測量士4,250円",
+    "detail": "",
+    "srcUrl": "https://license-shift.com/sokuryoshiho-shiken-nittei-2027/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kenchiku1",
+    "cat": "fudosan",
+    "name": "一級建築士試験 2027年度",
+    "search": "一級建築士",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は4月1日〜14日16:00・インターネット申込",
+      "value": "例年4月上旬の約2週間"
+    },
+    "examBox": {
+      "label": "学科試験",
+      "note": "設計製図は例年10月中旬",
+      "value": "例年7月下旬の日曜日"
+    },
+    "fee": "17,000円",
+    "detail": "学歴・二級建築士等の受験資格が必要です。",
+    "srcUrl": "https://www.tac-school.co.jp/kouza_kenchiku/kenchiku_sk_exam.html",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kenchiku2",
+    "cat": "fudosan",
+    "name": "二級建築士試験 2027年度",
+    "search": "二級建築士",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は4月1日〜14日16:00・インターネット申込",
+      "value": "例年4月上旬の約2週間"
+    },
+    "examBox": {
+      "label": "学科試験",
+      "note": "設計製図は例年9月中旬",
+      "value": "例年7月上旬の日曜日"
+    },
+    "fee": "18,500円",
+    "detail": "",
+    "srcUrl": "https://www.tac-school.co.jp/kouza_kenchiku/kenchiku_sk_exam2.html",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "doboku1",
+    "cat": "gijutsu",
+    "name": "1級土木施工管理技士 2027年度",
+    "search": "1級土木施工管理技士",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は3月23日〜4月6日",
+      "value": "例年3月下旬〜4月上旬"
+    },
+    "examBox": {
+      "label": "第一次検定",
+      "note": "第二次検定は例年10月上旬",
+      "value": "例年7月上旬"
+    },
+    "fee": "第一次・第二次各12,000円",
+    "detail": "第二次検定には実務経験等の受検資格が必要です。",
+    "srcUrl": "https://shikaku-no-chizu.pages.dev/blog/doboku-sekou-kanri-1kyu/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kenchiku-seko1",
+    "cat": "gijutsu",
+    "name": "1級建築施工管理技士 2027年度",
+    "search": "1級建築施工管理技士",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "第一次検定のみは例年4月上旬まで",
+      "value": "例年2月中旬の約2週間"
+    },
+    "examBox": {
+      "label": "第一次検定",
+      "note": "第二次検定は例年10月第3日曜日",
+      "value": "例年7月第3日曜日"
+    },
+    "fee": "第一次・第二次各12,300円",
+    "detail": "第二次検定には実務経験等の受検資格が必要です。",
+    "srcUrl": "https://www.shiken-techo.com/exams/ex-t12",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "boiler2",
+    "cat": "gijutsu",
+    "name": "二級ボイラー技士試験",
+    "search": "二級ボイラー技士 ボイラー技士",
+    "deadline": "2026-12-29T23:59:00",
+    "exam": "2027-01-12",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "1月12日の回・オンライン・郵送は試験日の14日前まで",
+      "value": "12月29日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "全国の安全衛生技術センターでほぼ毎月実施",
+      "value": "2027年1月12日"
+    },
+    "fee": "8,800円",
+    "detail": "免許取得には別途ボイラー実技講習の修了等が必要です。",
+    "srcUrl": "https://www.shiken-techo.com/exams/e42",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "chorishi-tokyo",
+    "cat": "sonota",
+    "name": "調理師試験 2027年度（東京都）",
+    "search": "調理師試験 東京都",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "東京都・2026年度は5月7日〜6月3日",
+      "value": "例年5月上旬〜6月上旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "東京都・日程は都道府県ごとに異なる",
+      "value": "例年10月下旬"
+    },
+    "fee": "6,400円（東京都・2026年度）",
+    "detail": "飲食店等での調理業務の実務経験が必要です。",
+    "srcUrl": "https://itamae.fun/chorishi-shiken-nittei-todofuken/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "biyoshi",
+    "cat": "sonota",
+    "name": "美容師国家試験 第55回",
+    "search": "美容師国家試験 美容師試験",
+    "deadline": "2026-11-30T23:59:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "年2回実施・次回は夏の回",
+      "value": "2026年11月30日（終了）"
+    },
+    "examBox": {
+      "label": "筆記試験",
+      "note": "実技試験は2月1日から各地で実施",
+      "value": "2027年3月7日"
+    },
+    "fee": "実技・筆記両方で34,700円",
+    "detail": "美容師養成施設の修了が必要です。",
+    "srcUrl": "https://koeba.jp/salon/column/biyoushi-naru/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kanri-eiyoshi",
+    "cat": "fukushi",
+    "name": "管理栄養士国家試験 第41回",
+    "search": "管理栄養士国家試験",
+    "deadline": "2026-12-04T23:59:00",
+    "exam": "2027-02-28",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "願書受付は11月2日〜12月4日",
+      "value": "2026年12月4日（終了）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "",
+      "value": "2027年2月28日"
+    },
+    "fee": "6,800円",
+    "detail": "養成施設の卒業または栄養士としての実務経験が必要です。",
+    "srcUrl": "https://bestcalendar.jp/guides/kurashi/kanri-eiyoshi-kokushi",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kangoshi",
+    "cat": "fukushi",
+    "name": "看護師国家試験 第116回",
+    "search": "看護師国家試験",
+    "deadline": "2026-11-27T23:59:00",
+    "exam": "2027-02-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "願書受付は11月6日〜11月27日",
+      "value": "2026年11月27日（終了）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "",
+      "value": "2027年2月14日"
+    },
+    "fee": "5,400円",
+    "detail": "看護師養成課程の修了または修了見込みが必要です。",
+    "srcUrl": "https://kanzemi.jp/column/kokushi",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "yakuzaishi",
+    "cat": "fukushi",
+    "name": "薬剤師国家試験 第112回",
+    "search": "薬剤師国家試験",
+    "deadline": "2027-01-14T23:59:00",
+    "exam": "2027-02-20",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "願書受付開始は1月4日・受付は約2週間",
+      "value": "1月14日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "2日間実施",
+      "value": "2027年2月20日・21日"
+    },
+    "fee": "6,800円",
+    "detail": "6年制薬学課程の卒業または卒業見込み等が必要です。",
+    "srcUrl": "https://bestcalendar.jp/guides/kurashi/yakuzaishi-kokushi",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "rigaku-ryouhoushi",
+    "cat": "fukushi",
+    "name": "理学療法士国家試験 第62回",
+    "search": "理学療法士 国家試験 PT",
+    "deadline": "2027-01-04T23:59:00",
+    "exam": "2027-02-21",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月4日",
+      "note": "申込開始は2026年12月14日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月21日",
+      "note": "筆記試験（口述・実技は2月22日）"
+    },
+    "fee": "10,100円",
+    "detail": "指定学校・養成施設で3年以上修得した人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rigakuryouhoushi/index.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "sagyou-ryouhoushi",
+    "cat": "fukushi",
+    "name": "作業療法士国家試験 第62回",
+    "search": "作業療法士 国家試験 OT",
+    "deadline": "2027-01-04T23:59:00",
+    "exam": "2027-02-21",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月4日",
+      "note": "申込開始は2026年12月14日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月21日",
+      "note": "筆記試験（口述・実技は2月22日）"
+    },
+    "fee": "10,100円",
+    "detail": "指定学校・養成施設で3年以上修得した人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/sagyouryouhoushi/index.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "gengo-choukakushi",
+    "cat": "fukushi",
+    "name": "言語聴覚士国家試験 第29回",
+    "search": "言語聴覚士 国家試験 ST",
+    "deadline": "2026-12-04T23:59:00",
+    "exam": "2027-02-20",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月4日",
+      "note": "申込開始は2026年11月16日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月20日",
+      "note": ""
+    },
+    "fee": "38,400円",
+    "detail": "指定学校・養成所の修了者など受験資格が必要です。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/gengochoukakushi/index.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "shinou-kunrenshi",
+    "cat": "fukushi",
+    "name": "視能訓練士国家試験 第57回",
+    "search": "視能訓練士 国家試験 CO",
+    "deadline": "2027-01-04T23:59:00",
+    "exam": "2027-02-18",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月4日",
+      "note": "申込開始は2026年12月14日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月18日",
+      "note": "試験地は東京都・大阪府"
+    },
+    "fee": "15,800円",
+    "detail": "指定学校・養成所で3年以上修得した人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shinoukunrenshi/index.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "rinshou-kensa-gishi",
+    "cat": "fukushi",
+    "name": "臨床検査技師国家試験 第73回",
+    "search": "臨床検査技師 国家試験 検査技師",
+    "deadline": "2027-01-04T23:59:00",
+    "exam": "2027-02-17",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月4日",
+      "note": "申込開始は2026年12月14日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月17日",
+      "note": ""
+    },
+    "fee": "11,300円",
+    "detail": "指定学校・養成所で3年以上修得した人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rinshoukensagishi/index.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "shinryou-houshasen-gishi",
+    "cat": "fukushi",
+    "name": "診療放射線技師国家試験 第79回",
+    "search": "診療放射線技師 国家試験 放射線技師",
+    "deadline": "2027-01-04T23:59:00",
+    "exam": "2027-02-18",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月4日",
+      "note": "申込開始は2026年12月14日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月18日",
+      "note": ""
+    },
+    "fee": "11,400円",
+    "detail": "指定学校・養成所で3年以上修習した人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shinryouhoushasengishi/",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "rinshou-kougaku-gishi",
+    "cat": "fukushi",
+    "name": "臨床工学技士国家試験 第40回",
+    "search": "臨床工学技士 国家試験 CE",
+    "deadline": "2026-12-18T23:59:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月18日",
+      "note": "申込開始は2026年12月1日・医療機器センターへ提出"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月7日",
+      "note": ""
+    },
+    "fee": "30,800円",
+    "detail": "指定学校・養成所の修了者など受験資格が必要です。",
+    "srcUrl": "https://topics.smt.docomo.ne.jp/article/job_medley/bizskills/job_medley-30859",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kyuukyuu-kyuumeishi",
+    "cat": "fukushi",
+    "name": "救急救命士国家試験 第50回",
+    "search": "救急救命士 国家試験",
+    "deadline": "2027-01-22T23:59:00",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月22日",
+      "note": "申込開始は2027年1月4日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月14日",
+      "note": ""
+    },
+    "fee": "未発表",
+    "detail": "指定学校・養成所の卒業生や所定の講習修了者など受験資格が必要です。",
+    "srcUrl": "https://qqqmeisi.com/2026/11/22/kokushi-benkyo-schedule/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shika-eiseishi",
+    "cat": "fukushi",
+    "name": "歯科衛生士国家試験 第36回",
+    "search": "歯科衛生士 国家試験 DH",
+    "deadline": "2027-01-14T23:59:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月14日",
+      "note": "申込開始は2027年1月5日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月7日",
+      "note": ""
+    },
+    "fee": "14,300円",
+    "detail": "指定学校・養成所の卒業生など受験資格が必要です。",
+    "srcUrl": "https://sala-money.com/qualifications-march-2027/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shika-gikoushi",
+    "cat": "fukushi",
+    "name": "歯科技工士国家試験 第12回",
+    "search": "歯科技工士 国家試験",
+    "deadline": "2026-12-07T23:59:00",
+    "exam": "2027-02-21",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月7日",
+      "note": "申込開始は2026年12月1日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月21日",
+      "note": "学説試験・実地試験"
+    },
+    "fee": "30,000円",
+    "detail": "指定学校・養成所の卒業生など受験資格が必要です。",
+    "srcUrl": "http://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikagikoushi/index.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "seishin-hoken-fukushishi",
+    "cat": "fukushi",
+    "name": "精神保健福祉士国家試験 第29回（令和8年度）",
+    "search": "精神保健福祉士 国家試験 PSW",
+    "deadline": "2026-10-02T23:59:00",
+    "exam": "2027-02-06",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "10月2日",
+      "note": "申込開始は2026年9月3日・インターネット申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月6日・7日",
+      "note": "専門科目は6日、共通科目は7日"
+    },
+    "fee": "28,910円",
+    "detail": "単独受験の金額です（共通科目免除は22,950円、社会福祉士と同時受験は45,020円）。",
+    "srcUrl": "https://www.sssc.or.jp/seishin/tetsuzuki.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "kounin-shinrishi",
+    "cat": "fukushi",
+    "name": "公認心理師試験 第10回",
+    "search": "公認心理師 国家試験 心理師",
+    "deadline": "2026-12-25T23:59:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月25日",
+      "note": "申込開始は2026年12月1日・消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月7日",
+      "note": "試験地は東京都・大阪府"
+    },
+    "fee": "28,700円",
+    "detail": "大学・大学院の所定科目修了など受験資格が必要です。",
+    "srcUrl": "https://koeba.jp/comedical/column/kounin-shinrishi-shiken/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "care-manager",
+    "cat": "fukushi",
+    "name": "介護支援専門員実務研修受講試験 令和9年度（東京都・見込み）",
+    "search": "ケアマネジャー ケアマネ 介護支援専門員",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "value": "例年6月",
+      "note": "次回日程は未発表・東京都の令和8年度は2026年6月1日〜6月30日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "例年10月",
+      "note": "次回日程は未発表・東京都の令和8年度は2026年10月11日"
+    },
+    "fee": "未発表",
+    "detail": "都道府県ごとに実施され、保健・福祉・医療分野で原則5年以上かつ900日以上の実務経験が必要です（東京都の例）。",
+    "srcUrl": "https://www.fukushi.metro.tokyo.lg.jp/kourei/shikaku/r8shikenjisshi",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "jun-kangoshi-tokyo",
+    "cat": "fukushi",
+    "name": "准看護師試験 令和8年度（東京都）",
+    "search": "准看護師試験 東京都",
+    "deadline": "2026-12-04T23:59:00",
+    "exam": "2027-02-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月4日",
+      "note": "東京都の例・郵送は2026年11月27日から当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月7日",
+      "note": "東京都の例・都道府県ごとに日程が異なります"
+    },
+    "fee": "6,900円",
+    "detail": "都道府県ごとに実施され、日程・手数料は受験地で確認してください（東京都の例）。",
+    "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/shikaku/jyunkan_t/youkou08",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "josanshi",
+    "cat": "fukushi",
+    "name": "助産師国家試験 第110回",
+    "search": "助産師 国家試験",
+    "deadline": "2026-11-27T23:59:00",
+    "exam": "2027-02-11",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "11月27日",
+      "note": "申込開始は2026年11月6日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月11日",
+      "note": ""
+    },
+    "fee": "5,400円",
+    "detail": "指定学校・養成所で1年以上助産に関する学科を修めた人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/josanpu/",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "hokenshi",
+    "cat": "fukushi",
+    "name": "保健師国家試験 第113回",
+    "search": "保健師 国家試験",
+    "deadline": "2026-11-27T23:59:00",
+    "exam": "2027-02-12",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "11月27日",
+      "note": "申込開始は2026年11月6日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月12日",
+      "note": ""
+    },
+    "fee": "5,400円",
+    "detail": "指定学校・養成所の修了者など受験資格が必要です。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/hokenshi/",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "juudou-seifukushi",
+    "cat": "fukushi",
+    "name": "柔道整復師国家試験 第35回",
+    "search": "柔道整復師 国家試験 接骨院 整骨院",
+    "deadline": "2027-01-13T23:59:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "1月13日",
+      "note": "申込開始は2026年12月21日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月7日",
+      "note": ""
+    },
+    "fee": "23,900円",
+    "detail": "指定学校・養成施設で3年以上修得した人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/judouseihukushi/",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "anma-massage-shiatsushi",
+    "cat": "fukushi",
+    "name": "あん摩マッサージ指圧師国家試験 第35回",
+    "search": "あん摩マッサージ指圧師 国家試験 あはき",
+    "deadline": "2026-12-18T23:59:00",
+    "exam": "2027-02-27",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月18日",
+      "note": "申込開始は2026年12月1日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月27日",
+      "note": ""
+    },
+    "fee": "19,500円",
+    "detail": "認定学校・養成施設で3年以上修得した人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/anma/index.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "hari-kyuu-shi",
+    "cat": "fukushi",
+    "name": "はり師・きゅう師国家試験 第35回",
+    "search": "はり師 きゅう師 鍼灸師 国家試験",
+    "deadline": "2026-12-18T23:59:00",
+    "exam": "2027-02-28",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "12月18日",
+      "note": "申込開始は2026年12月1日・郵送は当日消印有効"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月28日",
+      "note": ""
+    },
+    "fee": "各19,500円",
+    "detail": "はり師・きゅう師はそれぞれ別試験で、認定学校・養成施設で3年以上修得した人などが受験できます。",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/harishi/",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "denki-koujishi-1",
+    "cat": "gijutsu",
+    "name": "第一種電気工事士試験 令和9年度上期",
+    "search": "第一種電気工事士 一種電工",
+    "deadline": "2027-03-01T17:00:00",
+    "exam": "2027-04-01",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "3月1日17時",
+      "note": "申込開始は2027年2月12日・インターネット申込"
+    },
+    "examBox": {
+      "label": "学科試験",
+      "value": "2027年4月1日〜5月8日",
+      "note": "学科試験（CBT方式）・技能試験は7月3日"
+    },
+    "fee": "未発表",
+    "detail": "令和9年度の受験手数料は未発表です（令和8年度はインターネット申込13,000円）。",
+    "srcUrl": "https://www.shiken.or.jp/construction/first/",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "energy-kanrishi",
+    "cat": "gijutsu",
+    "name": "エネルギー管理士試験（2027年度・見込み）",
+    "search": "エネルギー管理士 エネ管",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は4月6日〜6月22日・2027年度は未発表",
+      "value": "例年4月上旬〜6月下旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回・8月上旬の日曜日に実施",
+      "value": "2027年8月上旬（見込み）"
+    },
+    "fee": "17,000円",
+    "detail": "受験料は2026年度の実績で、2027年度の日程・金額は未発表です。",
+    "srcUrl": "https://www.eccj.or.jp/mgr1/pdf/plan26.pdf",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "kogai-taiki-1",
+    "cat": "gijutsu",
+    "name": "公害防止管理者試験（大気関係第一種）2027年度・見込み",
+    "search": "公害防止管理者 大気関係第1種",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は7月1日9時〜7月31日17時・インターネットのみ",
+      "value": "例年7月"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回・10月第1日曜日が例年",
+      "value": "2027年10月上旬（見込み）"
+    },
+    "fee": "12,300円",
+    "detail": "受験料は2026年度の実績で、2027年度の日程は未発表です。",
+    "srcUrl": "https://www.city.sapporo.jp/s074/230050.html",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kankyo-keiryoshi-nodo",
+    "cat": "gijutsu",
+    "name": "環境計量士試験（濃度関係）第77回",
+    "search": "環境計量士 濃度関係 計量士国家試験",
+    "deadline": "2026-08-03T23:59:00",
+    "exam": "2026-12-13",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込は7月1日〜8月3日・郵送のみ当日消印有効（受付終了）",
+      "value": "8月3日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "第77回計量士国家試験",
+      "value": "2026年12月13日"
+    },
+    "fee": "8,500円",
+    "detail": "受験手数料は収入印紙で納付します。",
+    "srcUrl": "https://www.meti.go.jp/information/license/data/pdf/c260619aj_01.pdf",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "gijutsushi-1ji",
+    "cat": "gijutsu",
+    "name": "技術士第一次試験（2027年度・見込み）",
+    "search": "技術士第一次試験 技術士一次",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は6月10日〜6月24日（郵送）・WEBは6月23日17時まで",
+      "value": "例年6月中旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年度は11月22日に実施",
+      "value": "2027年11月下旬（見込み）"
+    },
+    "fee": "13,000円",
+    "detail": "受験料は2026年度の実績で、2027年度の日程は未発表です。",
+    "srcUrl": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413549_00010.htm",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "zenkoku-tsuyaku-annaishi",
+    "cat": "eigo",
+    "name": "全国通訳案内士試験（2027年度・見込み）",
+    "search": "全国通訳案内士 通訳ガイド",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は6月1日〜7月9日・電子申請のみ",
+      "value": "例年6月〜7月上旬"
+    },
+    "examBox": {
+      "label": "筆記試験",
+      "note": "口述試験は例年11月下旬〜12月",
+      "value": "2027年8月中旬（見込み）"
+    },
+    "fee": "14,850円",
+    "detail": "受験料は1言語分（2026年度実績）で、2027年度の日程は未発表です。",
+    "srcUrl": "https://atsoho.com/blog/japan-tourism-agency-national-guide-interpreter",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kokunai-ryoko-kanrisha",
+    "cat": "sonota",
+    "name": "国内旅行業務取扱管理者試験（2027年度・見込み）",
+    "search": "国内旅行業務取扱管理者 国内旅行",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "受付期限は例年7月上旬",
+      "value": "例年6月上旬〜7月上旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "CBT方式で9月上旬〜下旬に受験日を選択",
+      "value": "2027年9月（見込み）"
+    },
+    "fee": "8,000円",
+    "detail": "別途システム利用料660円がかかる場合があります。",
+    "srcUrl": "https://www.mlit.go.jp/kankocho/seisaku_seido/ryokogyoho/kanrisha.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "unkan-kanrisha-ryokaku",
+    "cat": "sonota",
+    "name": "運行管理者試験（旅客）令和8年度第2回",
+    "search": "運行管理者試験 旅客 運行管理者",
+    "deadline": "2027-01-20T23:59:00",
+    "exam": "2027-02-20",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申請は12月14日〜1月20日・インターネットのみ",
+      "value": "1月20日"
+    },
+    "examBox": {
+      "label": "試験期間",
+      "note": "CBT方式・会場予約は2月19日まで",
+      "value": "2027年2月20日〜3月20日"
+    },
+    "fee": "6,000円＋システム利用料660円",
+    "detail": "受験には実務経験1年以上または基礎講習修了が必要です。",
+    "srcUrl": "https://www.shikaku-mondai.com/unkanryokaku",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "nikyuu-gasoline-seibishi",
+    "cat": "gijutsu",
+    "name": "二級ガソリン自動車整備士技能検定（令和8年度第2回登録試験）",
+    "search": "二級ガソリン自動車整備士 自動車整備士",
+    "deadline": "2026-12-18T23:59:00",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申請受付は12月14日〜12月18日の5日間",
+      "value": "12月18日"
+    },
+    "examBox": {
+      "label": "学科試験",
+      "note": "実技試験は2027年8月22日予定",
+      "value": "2027年3月14日"
+    },
+    "fee": "学科12,500円・実技18,000円",
+    "detail": "2027年1月から二級自動車（総合）へ移行し、旧区分の試験も併行して実施されます。",
+    "srcUrl": "https://www.hasp.or.jp/system/wp-content/uploads/2026/04/令和8年度自動車整備士登録・検定試験実施計画.pdf",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "kisho-yohoshi",
+    "cat": "gijutsu",
+    "name": "気象予報士試験 第67回",
+    "search": "気象予報士試験 気象予報士",
+    "deadline": "2026-12-04T23:59:00",
+    "exam": "2027-01-31",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受験申請は11月16日〜12月4日・郵送のみ当日消印有効（受付終了）",
+      "value": "12月4日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度第2回（通算第67回）",
+      "value": "2027年1月31日"
+    },
+    "fee": "11,400円",
+    "detail": "学科試験の免除がある場合は受験料が減額されます。",
+    "srcUrl": "https://sala-money.com/weather-forecaster-exam-date/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "bousaishi",
+    "cat": "sonota",
+    "name": "防災士資格取得試験",
+    "search": "防災士 防災士資格取得試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "各地の防災士養成研修の募集期間に申し込む",
+      "value": "随時（研修ごと）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "養成研修の最終日に研修会場で実施",
+      "value": "研修最終日（随時）"
+    },
+    "fee": "3,000円",
+    "detail": "別途教本代4,000円・認証登録料5,000円と研修参加費がかかる場合があります。",
+    "srcUrl": "https://www.pref.shiga.lg.jp/as00/press-release/24730.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "shoken-gaiin-1",
+    "cat": "kaikei",
+    "name": "証券外務員一種（一種外務員資格試験）",
+    "search": "証券外務員一種 一種外務員 外務員資格",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "予約は試験日の60日前から5営業日前まで",
+      "value": "随時（通年）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "土日・祝日・年末年始を除きテストセンターで実施",
+      "value": "随時（CBT・通年）"
+    },
+    "fee": "12,169円",
+    "detail": "不合格の場合は受験日の翌日から30日間再受験できません。",
+    "srcUrl": "https://atsoho.com/blog/securities-professional-certification",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kashikin-shunin",
+    "cat": "kaikei",
+    "name": "貸金業務取扱主任者資格試験（2027年度・見込み）",
+    "search": "貸金業務取扱主任者 貸金主任者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は7月1日〜9月10日",
+      "value": "例年7月〜9月上旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回・11月の日曜日に実施",
+      "value": "2027年11月（見込み）"
+    },
+    "fee": "8,500円",
+    "detail": "2027年度の日程は未発表で、受験料は2026年度の実績です。",
+    "srcUrl": "https://mamcamp.com/shikaku/kashikin-schedule/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "jutaku-loan-adviser",
+    "cat": "kaikei",
+    "name": "住宅ローンアドバイザー認定試験（住宅金融普及協会・2027年度第1回見込み）",
+    "search": "住宅ローンアドバイザー 住宅ローン",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度第2回の募集は11月13日に締切済み",
+      "value": "2027年4月下旬ごろ（見込み）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "基礎編・応用編の受講後に効果測定を受ける",
+      "value": "養成講座の効果測定（年2回募集）"
+    },
+    "fee": "23,100円",
+    "detail": "金額はAコースの受講料（テキスト・映像視聴・効果測定料込み）です。",
+    "srcUrl": "https://fp-tokushima.com/homeloan-adviser-6273.html",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "souzoku-adviser-3",
+    "cat": "kaikei",
+    "name": "相続アドバイザー3級（銀行業務検定・CBT方式）",
+    "search": "相続アドバイザー3級 銀行業務検定",
+    "deadline": "2027-03-28T23:59:00",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "CBT方式の申込は2026年4月24日〜2027年3月28日",
+      "value": "3月28日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年4月27日〜2027年3月31日の期間内に受験日を選択",
+      "value": "随時（CBT）"
+    },
+    "fee": "5,500円＋事務手数料330円",
+    "detail": "全国一斉公開試験は年2回（7月・12月）で、2026年12月6日実施分の申込は終了しています。",
+    "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "ielts",
+    "cat": "eigo",
+    "name": "IELTS（IELTS on Computer）",
+    "search": "IELTS アイエルツ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "公式テストセンターで随時受付",
+      "value": "試験日の3日前午前9時"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "会場ごとに試験日が設定される",
+      "value": "随時（通年）"
+    },
+    "fee": "29,700円",
+    "detail": "受験料・締切は申込窓口や試験の種類により異なる場合があります。",
+    "srcUrl": "https://www.britishcouncil.jp/en/exam/ielts/test-dates-fees-locations/paper-computer",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "eiken-s-cbt",
+    "cat": "eigo",
+    "name": "英検S-CBT",
+    "search": "英検S-CBT 英検 CBT",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2026年12月実施分は試験日により10月27日〜11月11日10時締切でした",
+      "value": "実施月ごとに設定"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "準1級〜3級を全国のテストセンターで実施",
+      "value": "原則毎週土日（随時）"
+    },
+    "fee": "7,700円〜10,500円",
+    "detail": "検定料は級別（3級7,700円〜準1級10,500円・2026年度）です。",
+    "srcUrl": "https://english-coaching-rank.com/articles/eiken-s-cbt",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "topik",
+    "cat": "eigo",
+    "name": "韓国語能力試験（TOPIK）第111回",
+    "search": "TOPIK 韓国語能力試験",
+    "deadline": "2027-01-26T17:00:00",
+    "exam": "2027-04-11",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "日本国内の申込は1月12日〜1月26日17時",
+      "value": "1月26日17時"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "PBT方式・全国で実施",
+      "value": "2027年4月11日"
+    },
+    "fee": "TOPIK I 5,000円・TOPIK II 7,700円",
+    "detail": "会場は先着順で埋まるため早めの申込が推奨されています。",
+    "srcUrl": "https://asiacc.com/blog/9230/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "chuken",
+    "cat": "eigo",
+    "name": "中国語検定 第120回",
+    "search": "中国語検定 中検",
+    "deadline": "",
+    "exam": "2027-03-28",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "第120回の申込期間は未発表・例年どおりの見込み",
+      "value": "例年1月中旬〜2月中旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "年3回（3月・6月・11月の第4日曜日）実施",
+      "value": "2027年3月28日"
+    },
+    "fee": "3,800円〜13,800円",
+    "detail": "受験料は級別（準4級3,800円〜1級13,800円）で、1級は11月のみ実施されます。",
+    "srcUrl": "https://www.shikenwatch.com/en/articles/taisaku-chuken3/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "hsk",
+    "cat": "eigo",
+    "name": "HSK 2027年1月実施",
+    "search": "HSK 漢語水平考試",
+    "deadline": "2026-12-23T23:59:00",
+    "exam": "2027-01-23",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込は11月25日〜12月23日（予定）",
+      "value": "12月23日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "日本ではこの回からHSK3.0で実施",
+      "value": "2027年1月23日"
+    },
+    "fee": "3,850円〜11,550円",
+    "detail": "受験料は筆記試験の級別（1級3,850円〜6級11,550円）で、口語試験は別料金です。",
+    "srcUrl": "https://mainichi-tyuugokugo.co.jp/blog/hsk/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shuwa-tsuyakushi",
+    "cat": "fukushi",
+    "name": "手話通訳士試験（第38回・2027年度見込み）",
+    "search": "手話通訳士 手話通訳技能認定試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は4月21日〜5月20日・当日消印有効",
+      "value": "例年4月下旬〜5月下旬"
+    },
+    "examBox": {
+      "label": "学科試験",
+      "note": "実技試験は例年9月下旬",
+      "value": "2027年7月下旬（見込み）"
+    },
+    "fee": "22,000円",
+    "detail": "受験料は2026年度の実績で、2027年度の日程は例年3月下旬ごろ公表されます。",
+    "srcUrl": "https://www.mhlw.go.jp/stf/newpage_71765.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "soroban",
+    "cat": "kaikei",
+    "name": "珠算能力検定試験（日商珠算検定）第239回",
+    "search": "珠算能力検定 日商珠算 そろばん検定",
+    "deadline": "2027-01-14T23:59:00",
+    "exam": "2027-02-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は2026年12月21日・受付期間は各地の商工会議所で異なる場合あり",
+      "value": "1月14日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "統一試験（年3回実施）",
+      "value": "2027年2月14日"
+    },
+    "fee": "1級2,800円・2級2,000円・3級1,800円",
+    "detail": "申込は受験する地域の商工会議所・珠算連盟で受け付けます。",
+    "srcUrl": "https://www.beppu-cci.or.jp/cms/wp-content/uploads/2026/04/2026年度-珠算検定試験施行一覧表.pdf",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "anzan",
+    "cat": "kaikei",
+    "name": "暗算能力検定試験（日商暗算検定）第303回",
+    "search": "暗算能力検定 日商暗算 暗算検定",
+    "deadline": "2027-01-14T23:59:00",
+    "exam": "2027-02-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は2026年12月21日・受付期間は各地で異なる場合あり",
+      "value": "1月14日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "珠算検定と同日に実施",
+      "value": "2027年2月14日"
+    },
+    "fee": "1〜3級1,200円・4〜6級1,100円・7〜10級1,000円",
+    "detail": "そろばんを使わず頭の中で計算する検定です。",
+    "srcUrl": "https://www.beppu-cci.or.jp/cms/wp-content/uploads/2026/04/2026年度-珠算検定試験施行一覧表.pdf",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "toukei2",
+    "cat": "sonota",
+    "name": "統計検定2級",
+    "search": "統計検定2級 統計検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "CBT方式・会場予約制で通年実施",
+      "value": "随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "会場が指定する日時から選択",
+      "value": "随時（CBT）"
+    },
+    "fee": "7,000円（学割5,000円）",
+    "detail": "申込後の日程変更・キャンセルはできません。",
+    "srcUrl": "https://www.shikenwatch.com/exams/toukei-kentei/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "suken",
+    "cat": "sonota",
+    "name": "実用数学技能検定（数学検定）第471回",
+    "search": "実用数学技能検定 数学検定 数検",
+    "deadline": "2027-01-08T23:59:00",
+    "exam": "2027-02-12",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は2026年12月7日・個人受検",
+      "value": "1月8日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "2月13日実施の回もあり（準1級は13日）",
+      "value": "2027年2月12日"
+    },
+    "fee": "3級4,900円（級により異なる）",
+    "detail": "個人受検は年17回程度実施され、回ごとに受けられる級が異なります。",
+    "srcUrl": "https://seiseki-up-labo.com/suken-schedule-2026-2027/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "rekiken",
+    "cat": "sonota",
+    "name": "歴史能力検定 第46回（未発表）",
+    "search": "歴史能力検定 歴検 歴史検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "第45回は2026年11月15日に実施済み",
+      "value": "未発表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回実施・次回日程は未発表",
+      "value": "例年11月（見込み）"
+    },
+    "fee": "3級5,000円・2級7,000円・1級8,000円（1科目）",
+    "detail": "日本史か世界史のどちらか一方を選んで受験します。",
+    "srcUrl": "https://shikakui-shikaku.jp/blog/rekishi-nouryoku-kentei-japan-history-exam-explained.html",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "news-kentei",
+    "cat": "sonota",
+    "name": "ニュース時事能力検定 2026年度第3回",
+    "search": "ニュース時事能力検定 ニュース検定 N検",
+    "deadline": "2027-01-13T18:00:00",
+    "exam": "2027-02-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は2026年11月16日正午・公式サイトから",
+      "value": "1月13日18時"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "オンライン（IBT）試験のみ・2〜3級対象",
+      "value": "2027年2月14日"
+    },
+    "fee": "2級5,500円・準2級4,500円・3級4,000円",
+    "detail": "2月検定はマークシート試験がなく、1級・5級は実施されません。",
+    "srcUrl": "https://www.nnn.co.jp/articles/print/830446",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "retail2",
+    "cat": "sonota",
+    "name": "リテールマーケティング検定2級（販売士）",
+    "search": "リテールマーケティング検定 販売士 2級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "ネット試験会場の空き日時を予約",
+      "value": "随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "施行日は各試験会場が決定",
+      "value": "随時（ネット試験）"
+    },
+    "fee": "6,600円（事務手数料550円が別途）",
+    "detail": "2028年7月から2級の科目体系が4科目に変わる予定です。",
+    "srcUrl": "https://www.kentei.ne.jp/wp/wp-content/uploads/2026/02/2026RML.pdf",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "color-coordinator",
+    "cat": "sonota",
+    "name": "カラーコーディネーター検定試験（次回未発表）",
+    "search": "カラーコーディネーター検定 東商検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度第1シーズンは5月15日〜26日・次回は未発表",
+      "value": "例年5月中旬〜下旬"
+    },
+    "examBox": {
+      "label": "試験期間",
+      "note": "年2シーズン実施・2026年度第2シーズンは10月22日〜11月9日に実施済み",
+      "value": "例年6月中旬〜7月上旬（見込み）"
+    },
+    "fee": "アドバンス7,700円・スタンダード5,500円",
+    "detail": "IBT方式の受験料で、CBT方式は利用料2,200円が別途かかります。",
+    "srcUrl": "https://kashihara-cci.or.jp/wp/wp-content/uploads/2026/03/各種検定日程表2026.pdf",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "fukushi-jukankyo2",
+    "cat": "fukushi",
+    "name": "福祉住環境コーディネーター検定試験2級 第58回",
+    "search": "福祉住環境コーディネーター 2級 東商検定",
+    "deadline": "2027-06-15T23:59:00",
+    "exam": "2027-07-08",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は2027年6月4日（IBT・CBT共通）",
+      "value": "6月15日"
+    },
+    "examBox": {
+      "label": "試験期間",
+      "note": "IBT・CBT方式で期間内の日時を選択",
+      "value": "2027年7月8日〜7月29日"
+    },
+    "fee": "7,700円（CBTは利用料2,200円が別途）",
+    "detail": "受験資格の制限はなく、2級から直接受験できます。",
+    "srcUrl": "https://www.shikenwatch.com/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "mental-health2",
+    "cat": "fukushi",
+    "name": "メンタルヘルス・マネジメント検定II種 第42回",
+    "search": "メンタルヘルス・マネジメント検定 II種 ラインケア",
+    "deadline": "2027-02-04T23:59:00",
+    "exam": "2027-03-21",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "一般受付は1月22日〜・コンビニ決済は1月31日まで",
+      "value": "2月4日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "II種・III種を実施",
+      "value": "2027年3月21日"
+    },
+    "fee": "7,480円（申込システム利用料495円が別途）",
+    "detail": "受験地・コースごとに定員があり、期間途中でも受付が終了する場合があります。",
+    "srcUrl": "https://www.mental-health.ne.jp/procedure/pdf/guidance2026.pdf",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "mos-excel",
+    "cat": "it",
+    "name": "MOS Excel（Microsoft Office Specialist）",
+    "search": "MOS Excel Microsoft Office Specialist",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "随時試験は試験会場へ直接申込",
+      "value": "随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "全国一斉試験は2026年12月で終了し、以降は随時試験のみ",
+      "value": "随時（CBT）"
+    },
+    "fee": "12,980円（学割9,680円）",
+    "detail": "一般レベル・エキスパートとも同額で、50分の実技試験です。",
+    "srcUrl": "https://atsoho.com/blog/mos-excel-exam",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "aws-clf",
+    "cat": "it",
+    "name": "AWS認定クラウドプラクティショナー",
+    "search": "AWS認定 クラウドプラクティショナー CLF-C02",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "Pearson VUEで日時を予約",
+      "value": "随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "テストセンターまたはオンライン受験",
+      "value": "随時"
+    },
+    "fee": "100 USD（日本円では15,000円）",
+    "detail": "認定の有効期間は3年間です。",
+    "srcUrl": "https://aws.amazon.com/jp/certification/certified-cloud-practitioner/",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "sc",
+    "cat": "it",
+    "name": "情報処理安全確保支援士試験 令和8年度後期",
+    "search": "情報処理安全確保支援士 SC IPA",
+    "deadline": "2027-02-27T23:59:00",
+    "exam": "2027-02-20",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は1月27日・終了時刻は未発表",
+      "value": "2月27日"
+    },
+    "examBox": {
+      "label": "試験期間",
+      "note": "CBT方式・科目A群は2月20日〜3月2日、科目Bは3月16日〜28日",
+      "value": "2027年2月20日〜3月28日"
+    },
+    "fee": "7,500円",
+    "detail": "申込時に試験日時と会場を自分で選択します。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "nw",
+    "cat": "it",
+    "name": "ネットワークスペシャリスト試験（次回未発表）",
+    "search": "ネットワークスペシャリスト NW ネスペ IPA",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は前期のみ実施で申込は終了済み",
+      "value": "未発表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "現行制度は2026年度で終了し、2027年度から新制度へ移行予定",
+      "value": "未発表"
+    },
+    "fee": "7,500円（2026年度）",
+    "detail": "2027年度の制度再編で区分が変わる可能性があるため、IPAの発表を確認してください。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/mousikomi/schedule.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "db",
+    "cat": "it",
+    "name": "データベーススペシャリスト試験 令和8年度後期",
+    "search": "データベーススペシャリスト DB IPA",
+    "deadline": "2027-02-27T23:59:00",
+    "exam": "2027-02-20",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込開始は1月27日・終了時刻は未発表",
+      "value": "2月27日"
+    },
+    "examBox": {
+      "label": "試験期間",
+      "note": "CBT方式・科目A群は2月20日〜3月2日、科目B群は3月16日〜28日",
+      "value": "2027年2月20日〜3月28日"
+    },
+    "fee": "7,500円",
+    "detail": "申込時に科目A群と科目B群の日時・会場を同時に予約します。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "ccna",
+    "cat": "it",
+    "name": "CCNA（200-301）",
+    "search": "CCNA Cisco 200-301",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "Pearson VUEで日時を予約",
+      "value": "随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "テストセンターまたはオンライン受験・2027年2月3日から新版（v2.0）に切替予定",
+      "value": "随時"
+    },
+    "fee": "300 USD（税別・日本円では46,860円税込が目安）",
+    "detail": "認定の有効期間は取得日から3年間です。",
+    "srcUrl": "https://tech-go.jp/it-engineer/skill/network/certification/ccna",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "lpic1",
+    "cat": "it",
+    "name": "LPIC-1",
+    "search": "LPIC-1 LPIC Linux",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "Pearson VUEで日時を予約",
+      "value": "随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "101試験と102試験の2科目に合格が必要",
+      "value": "随時（CBT）"
+    },
+    "fee": "各16,500円（2科目合計33,000円）",
+    "detail": "セット割はなく、科目ごとに受験料を支払います。",
+    "srcUrl": "https://infla-lab.com/blog/lpic-linuc-meaningless/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "interior-coordinator",
+    "cat": "fudosan",
+    "name": "インテリアコーディネーター資格試験（次回未発表）",
+    "search": "インテリアコーディネーター資格試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は7月15日〜8月31日・次回は未発表",
+      "value": "例年7月中旬〜8月下旬"
+    },
+    "examBox": {
+      "label": "一次試験",
+      "note": "CBT方式で期間内の日時を選択・二次試験は例年12月上旬",
+      "value": "例年9月中旬〜10月中旬（見込み）"
+    },
+    "fee": "基本タイプ14,850円（一次のみ・二次のみは各11,550円）",
+    "detail": "合格後は初回登録料14,300円を払って登録する必要があります。",
+    "srcUrl": "https://www.interior.or.jp/assets-before/examination/ic/apply/pdf/IC_exreq.pdf",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "drone",
+    "cat": "gijutsu",
+    "name": "無人航空機操縦者技能証明（ドローン操縦士）",
+    "search": "無人航空機操縦者技能証明 ドローン操縦士 一等 二等",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "学科試験は試験日の60日前〜3営業日前まで予約可",
+      "value": "随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "通年実施・2027年1月5日から新申込システムへ切替予定",
+      "value": "随時（CBT・学科試験）"
+    },
+    "fee": "学科試験 二等8,800円・一等9,900円（実地・身体検査は別途）",
+    "detail": "技能証明には学科試験のほか実地試験（講習修了で免除可）と身体検査が必要です。",
+    "srcUrl": "https://www.prometric-jp.com/en/examinee/test_list/archives/30",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "bouka-kanrisha",
+    "cat": "gijutsu",
+    "name": "甲種防火管理者講習（甲種防火管理新規講習）",
+    "search": "甲種防火管理者講習 甲種防火管理新規講習 防火管理者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "例：新潟市オンデマンド第5回は2026年12月8日〜21日申込",
+      "value": "地域・実施機関ごとに異なる"
+    },
+    "examBox": {
+      "label": "講習日",
+      "note": "会場講習は2日間・オンライン（オンデマンド）講習を実施する自治体もあり",
+      "value": "地域ごとに随時開催"
+    },
+    "fee": "地域により異なる（例：新潟市 一般8,000円）",
+    "detail": "日程・受講料は実施する消防機関・自治体ごとに異なるため、地元の案内を確認してください。",
+    "srcUrl": "http://www.city.niigata.lg.jp/kurashi/bohan/shobo/kohoibentokousyukai/kousyukai/boukakanrikousyuu.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "boki1",
+    "cat": "kaikei",
+    "name": "日商簿記検定1級 第176回",
+    "search": "日商簿記 簿記1級 簿記検定",
+    "deadline": "",
+    "exam": "2027-06-13",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "申込期間は商工会議所ごとに異なる",
+      "value": "例年4月下旬〜5月中旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "1級は年2回（6月・11月）実施",
+      "value": "2027年6月13日"
+    },
+    "fee": "8,800円",
+    "detail": "商工会議所によっては別途事務手数料がかかる場合があります。",
+    "srcUrl": "https://tool-erabi.com/articles/boki-net-toitsu.html",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "kensetsu-keirishi2",
+    "cat": "kaikei",
+    "name": "建設業経理士検定2級 2027年度上期（見込み）",
+    "search": "建設業経理士 建設業経理検定 経理士2級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2027年3月14日試験は2026年12月10日に申込締切済み",
+      "value": "例年5月中旬〜6月中旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "年2回（9月・3月）実施",
+      "value": "例年9月中旬（見込み）"
+    },
+    "fee": "7,120円",
+    "detail": "申込はインターネットのみです。",
+    "srcUrl": "https://middle-license.com/kensetsugyo-keirishi-2/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "tokyo-shokuin-1b",
+    "cat": "komuin",
+    "name": "東京都職員採用試験I類B（一般方式）2027年度実施・未発表",
+    "search": "東京都職員採用試験 都庁 I類B 1類B 地方公務員",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年は2月16日〜3月10日（一般方式）",
+      "value": "例年2月中旬〜3月上旬"
+    },
+    "examBox": {
+      "label": "第1次試験",
+      "note": "新方式（SPI3）は例年3月に実施",
+      "value": "例年4月中旬（見込み）"
+    },
+    "fee": "未発表",
+    "detail": "一般方式と新方式（SPI3）があり、申込期間・試験日が異なります。",
+    "srcUrl": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121916",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "kankoji-seko1",
+    "cat": "gijutsu",
+    "name": "1級管工事施工管理技士 令和9年度（見込み）",
+    "search": "1級管工事施工管理技士 管工事 施工管理",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "令和8年度は5月7日〜5月21日",
+      "value": "例年5月上旬〜中旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "第二次は例年12月上旬",
+      "value": "第一次 例年9月上旬（見込み）"
+    },
+    "fee": "第一次・第二次 各12,700円",
+    "detail": "第二次検定には実務経験などの受検資格が必要です。",
+    "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_fr1_000001_00055.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "denki-koji-seko1",
+    "cat": "gijutsu",
+    "name": "1級電気工事施工管理技士 令和9年度（見込み）",
+    "search": "1級電気工事施工管理技士 電気工事 施工管理",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "令和8年度は2月13日〜2月27日（第一次のみはネット申請で4月7日まで）",
+      "value": "例年2月中旬〜下旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "第二次は例年10月中旬",
+      "value": "第一次 例年7月中旬（見込み）"
+    },
+    "fee": "第一次・第二次 各15,800円",
+    "detail": "第二次検定には実務経験などの受検資格が必要です。",
+    "srcUrl": "https://elecareer.com/articles/column/staff%2Dcolumn/8",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "crane-derrick",
+    "cat": "gijutsu",
+    "name": "クレーン・デリック運転士免許試験",
+    "search": "クレーン・デリック運転士 クレーン運転士 免許試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "希望する安全衛生技術センターの日程を確認",
+      "value": "随時（センターごとに日程設定）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "例：近畿センター（クレーン限定）2027年1月20日・2月26日",
+      "value": "随時実施"
+    },
+    "fee": "学科8,800円・実技14,000円",
+    "detail": "登録教習機関の実技教習修了で実技試験が免除される場合があります。",
+    "srcUrl": "https://particlesandwaves.org/ja/qualifications/reading/crane1-dates-db4cccb46/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "forklift-koshu",
+    "cat": "gijutsu",
+    "name": "フォークリフト運転技能講習",
+    "search": "フォークリフト 運転技能講習 フォークリフト免許",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "登録教習機関ごとに開講日程が異なる",
+      "value": "随時申込"
+    },
+    "examBox": {
+      "label": "講習",
+      "note": "普通免許所持者は31時間コースが中心",
+      "value": "4日間程度"
+    },
+    "fee": "36,500円前後（機関により異なる）",
+    "detail": "所持免許によって講習時間と受講料が変わります。",
+    "srcUrl": "https://www.tsukinowa.co.jp/en/course/page-1400/",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "tamagake-koshu",
+    "cat": "gijutsu",
+    "name": "玉掛け技能講習",
+    "search": "玉掛け 技能講習 玉掛け資格",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "登録教習機関ごとに開講日程が異なる",
+      "value": "随時申込"
+    },
+    "examBox": {
+      "label": "講習",
+      "note": "免除対象者は16時間コース",
+      "value": "3日間（19時間）"
+    },
+    "fee": "28,200円前後（機関により異なる）",
+    "detail": "つり上げ荷重1トン以上のクレーン等の玉掛け業務に必要です。",
+    "srcUrl": "https://column.live-teachers.com/a00224/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "gas-yosetsu-koshu",
+    "cat": "gijutsu",
+    "name": "ガス溶接技能講習",
+    "search": "ガス溶接 技能講習 ガス溶接資格",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "登録教習機関ごとに年に数回〜毎月開講",
+      "value": "随時申込"
+    },
+    "examBox": {
+      "label": "講習",
+      "note": "学科8時間・実技5時間",
+      "value": "2日間（13時間）"
+    },
+    "fee": "14,500円前後＋テキスト代（機関により異なる）",
+    "detail": "可燃性ガスと酸素を用いる金属の溶接・溶断・加熱業務に必要です。",
+    "srcUrl": "http://atsoho.com/blog/gas-cutting-certification",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "sensuishi",
+    "cat": "gijutsu",
+    "name": "潜水士免許試験",
+    "search": "潜水士 免許試験 国家資格",
+    "deadline": "2027-01-25T23:59:00",
+    "exam": "2027-02-08",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "オンライン・郵送は試験日の14日前まで、受付開始は試験日の2か月前から",
+      "value": "1月25日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "全国の安全衛生技術センター等で実施（センターにより日程が異なる）",
+      "value": "2027年2月8日"
+    },
+    "fee": "8,800円",
+    "detail": "学科試験のみで、受験資格の制限はありません。",
+    "srcUrl": "https://atsoho.com/blog/national-certification-diver",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "seika-eiseishi-tokyo",
+    "cat": "sonota",
+    "name": "製菓衛生師試験（東京都・令和9年度見込み）",
+    "search": "製菓衛生師 試験 東京都 パティシエ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "東京都の令和8年度は4月1日〜4月30日",
+      "value": "例年4月中"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "都道府県ごとに日程・手数料が異なる（東京都の例）",
+      "value": "例年6月中旬〜下旬（見込み）"
+    },
+    "fee": "9,500円（東京都）",
+    "detail": "養成施設で1年以上学ぶか、菓子製造業に2年以上従事するなどの受験資格が必要です。",
+    "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/anzen/shikaku/csh_menkyo/chori_seika/seika/shiken",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "riyoshi",
+    "cat": "sonota",
+    "name": "理容師国家試験（2027年夏・見込み）",
+    "search": "理容師 国家試験 理容師免許",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年夏の回は5月28日締切、2027年冬の回は2026年11月30日締切済み",
+      "value": "例年5月中"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "年2回（夏・冬）実施",
+      "value": "実技 例年8月〜・筆記 例年9月上旬（見込み）"
+    },
+    "fee": "実技・筆記両方 34,700円",
+    "detail": "指定理容師養成施設の課程修了（見込み含む）が必要です。",
+    "srcUrl": "https://koeba.jp/salon/column/biyoushi-shiken/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "shokuhin-eisei-sekininsha",
+    "cat": "sonota",
+    "name": "食品衛生責任者養成講習会（東京都）",
+    "search": "食品衛生責任者 養成講習会 講習",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "東京都では毎月数回開催、eラーニング型もある",
+      "value": "随時申込"
+    },
+    "examBox": {
+      "label": "講習",
+      "note": "会場集合型またはeラーニング型",
+      "value": "1日（6時間程度）"
+    },
+    "fee": "12,000円（東京都）",
+    "detail": "調理師・製菓衛生師・栄養士などの資格保有者は講習が免除されます。",
+    "srcUrl": "https://lesson-challenge.com/sweets-qualifications-guide/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "fugu-tokyo",
+    "cat": "sonota",
+    "name": "ふぐ調理師試験（東京都ふぐ取扱責任者試験・令和9年度見込み）",
+    "search": "ふぐ調理師 ふぐ取扱責任者 東京都 ふぐ免許",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "東京都の令和8年度は5月11日〜6月12日",
+      "value": "例年5月中旬〜6月中旬"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "学科と実技があり、都道府県ごとに名称・日程が異なる",
+      "value": "例年8月〜9月頃（見込み）"
+    },
+    "fee": "19,700円（東京都）",
+    "detail": "東京都では令和5年度から「ふぐ取扱責任者試験」に名称が変わり、受験資格の制限がなくなりました。",
+    "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/anzen/shikaku/csh_menkyo/hugu/siken_qa",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "sommelier",
+    "cat": "sonota",
+    "name": "ソムリエ呼称資格認定試験（2027年度・見込み）",
+    "search": "ソムリエ 呼称資格認定試験 JSA 日本ソムリエ協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は3月2日〜7月10日",
+      "value": "例年3月上旬〜7月上旬"
+    },
+    "examBox": {
+      "label": "第一次試験",
+      "note": "二次試験は例年9月下旬、三次（実技）は11月頃",
+      "value": "例年7月中旬〜8月下旬（CBT・見込み）"
+    },
+    "fee": "一般32,900円・会員23,700円（一次1回受験）",
+    "detail": "飲食サービス業等での職務経験通算3年以上などの受験資格が必要です。",
+    "srcUrl": "http://atsoho.com/blog/wine-certification",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "wine-expert",
+    "cat": "sonota",
+    "name": "ワインエキスパート呼称資格認定試験（2027年度・見込み）",
+    "search": "ワインエキスパート 呼称資格認定試験 JSA 日本ソムリエ協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "2026年度は3月2日〜7月10日",
+      "value": "例年3月上旬〜7月上旬"
+    },
+    "examBox": {
+      "label": "第一次試験",
+      "note": "二次試験（テイスティング）は例年9月下旬",
+      "value": "例年7月中旬〜8月下旬（CBT・見込み）"
+    },
+    "fee": "一般32,900円・会員23,700円（一次1回受験）",
+    "detail": "職務経験は問われず、20歳以上であれば受験できます。",
+    "srcUrl": "http://atsoho.com/blog/wine-certification",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "aroma1",
+    "cat": "sonota",
+    "name": "アロマテラピー検定1級 第56回",
+    "search": "アロマテラピー検定 AEAJ アロマ検定",
+    "deadline": "2027-05-10T23:59:00",
+    "exam": "2027-06-13",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込は4月1日から・インターネット受験",
+      "value": "5月10日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "第55回（2027年1月17日）は申込締切済み",
+      "value": "2027年6月13日"
+    },
+    "fee": "6,600円",
+    "detail": "年齢・経験などの受験制限はありません。",
+    "srcUrl": "https://koeba.jp/salon/column/aroma-shikaku/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "yasai-sommelier",
+    "cat": "sonota",
+    "name": "野菜ソムリエ（初級・基礎コース）",
+    "search": "野菜ソムリエ 初級 ジュニア野菜ソムリエ 日本野菜ソムリエ協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "note": "通学制・半通学制は受付状況を公式サイトで確認",
+      "value": "随時申込"
+    },
+    "examBox": {
+      "label": "修了試験",
+      "note": "全7科目受講後にWEB試験または会場試験",
+      "value": "講座受講後、入金確認日から1年以内"
+    },
+    "fee": "148,000円（入会金・初回試験料含む）",
+    "detail": "独学で試験だけを受けることはできず、協会の講座受講が必須です。",
+    "srcUrl": "https://shikaku-step.com/veg-sommelier-guide/",
+    "srcLabel": "日程ページ"
+  },
+  {
+    "id": "aigan-dobutsu-kangoshi",
+    "cat": "sonota",
+    "name": "愛玩動物看護師国家試験（2028年2月実施見込み）",
+    "search": "愛玩動物看護師 国家試験 動物看護師",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "第5回（2027年2月14日試験）は2026年11月19日に申込締切済み",
+      "value": "例年11月中"
+    },
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回実施",
+      "value": "例年2月中旬（見込み）"
+    },
+    "fee": "27,200円",
+    "detail": "指定の大学・養成所の修了や予備試験合格などの受験資格が必要です。",
+    "srcUrl": "https://www.pref.hokkaido.lg.jp/ks/skn/aigo/kangoshi.html",
+    "srcLabel": "公式サイト"
+  },
+  {
+    "id": "kaiji-dairishi",
+    "cat": "komuin",
+    "name": "海事代理士試験（令和9年・見込み）",
+    "search": "海事代理士 試験 国土交通省",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "次回申込",
+      "note": "令和8年は8月1日〜8月31日",
+      "value": "例年8月中"
+    },
+    "examBox": {
+      "label": "筆記試験",
+      "note": "口述試験は例年11月下旬に東京都で実施",
+      "value": "例年9月下旬（見込み）"
+    },
+    "fee": "6,800円",
+    "detail": "学歴・年齢などの受験資格の制限はありません。",
+    "srcUrl": "https://www.mlit.go.jp/about/file000049.html",
+    "srcLabel": "公式サイト"
   }
 ];
