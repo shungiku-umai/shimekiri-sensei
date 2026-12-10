@@ -48,7 +48,9 @@ var EXAMS = [
     "srcUrl": "http://www.eiken.or.jp/eiken/",
     "srcLabel": "公式ページ（日本英語検定協会）",
     "studyHours": 125,
-    "studyText": "約100〜150時間"
+    "studyText": "約100〜150時間",
+    "salaryText": "年収への直接効果は限定的",
+    "salaryNote": "2級は履歴書で英語力をアピールできる水準"
   },
   {
     "id": "kihon",
@@ -72,7 +74,9 @@ var EXAMS = [
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
     "srcLabel": "公式ページ（IPA）",
     "studyHours": 175,
-    "studyText": "約150〜200時間"
+    "studyText": "約150〜200時間",
+    "salaryText": "約400〜550万円",
+    "salaryNote": "IT職での保有者の目安"
   },
   {
     "id": "itpassport",
@@ -96,7 +100,9 @@ var EXAMS = [
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
     "srcLabel": "公式ページ（IPA）",
     "studyHours": 125,
-    "studyText": "約100〜150時間"
+    "studyText": "約100〜150時間",
+    "salaryText": "約362万円",
+    "salaryNote": "関連求人の平均年収"
   },
   {
     "id": "toeic",
@@ -120,7 +126,9 @@ var EXAMS = [
     "srcUrl": "https://www.iibc-global.org/toeic/test/lr/guide01/schedule.html",
     "srcLabel": "公式ページ（IIBC）",
     "studyHours": 250,
-    "studyText": "約200〜300時間（500点→600点の目安）"
+    "studyText": "約200〜300時間（500点→600点の目安）",
+    "salaryText": "約436万円（600点台）〜487万円（800点台）",
+    "salaryNote": "doda調査のスコア別平均年収"
   },
   {
     "id": "kanken",
@@ -144,7 +152,9 @@ var EXAMS = [
     "srcUrl": "https://bestcalendar.jp/topics/kanken",
     "srcLabel": "日程ページ",
     "studyHours": 70,
-    "studyText": "約60〜80時間"
+    "studyText": "約60〜80時間",
+    "salaryText": "年収への直接効果は限定的",
+    "salaryNote": "2級は履歴書に書ける水準"
   },
   {
     "id": "hisho",
@@ -168,7 +178,9 @@ var EXAMS = [
     "srcUrl": "https://bestcalendar.jp/topics/hisho-kentei",
     "srcLabel": "日程ページ",
     "studyHours": 45,
-    "studyText": "約20〜70時間"
+    "studyText": "約20〜70時間",
+    "salaryText": "約337万円",
+    "salaryNote": "秘書／受付職の平均年収（doda調査）"
   },
   {
     "id": "boki",
@@ -192,7 +204,9 @@ var EXAMS = [
     "srcUrl": "https://www.8cci.or.jp/seminars/seminar-kt-jp-boki.html",
     "srcLabel": "商工会議所の案内ページ（例：八戸）",
     "studyHours": 300,
-    "studyText": "約250〜350時間"
+    "studyText": "約250〜350時間",
+    "salaryText": "約450〜490万円",
+    "salaryNote": "経理職など簿記2級保有者の目安"
   },
   {
     "id": "toefl",
@@ -240,7 +254,9 @@ var EXAMS = [
     "srcUrl": "https://www.pref.chiba.lg.jp/kenfudou/shikaku/takken/shiken.html",
     "srcLabel": "案内ページ（例：千葉県）",
     "studyHours": 400,
-    "studyText": "約300〜500時間"
+    "studyText": "約300〜500時間",
+    "salaryText": "約350〜550万円",
+    "salaryNote": "不動産業界で働く宅建士の目安。資格手当は月2万〜3万円が相場"
   },
   {
     "id": "kaigo",
@@ -264,7 +280,9 @@ var EXAMS = [
     "srcUrl": "https://www.sssc.or.jp/kaigo/tetsuzuki.html",
     "srcLabel": "公式ページ（社会福祉振興・試験センター）",
     "studyHours": 250,
-    "studyText": "約200〜300時間"
+    "studyText": "約200〜300時間",
+    "salaryText": "約400〜420万円",
+    "salaryNote": "介護福祉士有資格者の目安"
   },
   {
     "id": "shakai",
@@ -288,7 +306,9 @@ var EXAMS = [
     "srcUrl": "https://www.mhlw.go.jp/stf/newpage_75098.html",
     "srcLabel": "公式ページ（厚生労働省）",
     "studyHours": 300,
-    "studyText": "約300時間"
+    "studyText": "約300時間",
+    "salaryText": "約426〜442万円",
+    "salaryNote": "福祉ソーシャルワーカー等の関連職種の平均年収"
   },
   {
     "id": "hoiku",
@@ -312,7 +332,9 @@ var EXAMS = [
     "srcUrl": "https://www.hoyokyo.or.jp/exam/",
     "srcLabel": "公式ページ（全国保育士養成協議会）",
     "studyHours": 125,
-    "studyText": "約100〜150時間"
+    "studyText": "約100〜150時間",
+    "salaryText": "約428万円",
+    "salaryNote": "保育士（一般労働者）の平均年収"
   },
   {
     "id": "komuin",
@@ -358,7 +380,9 @@ var EXAMS = [
     "srcUrl": "https://dokugaku-navi.com/gyoseishoshi-nittei/",
     "srcLabel": "日程ページ",
     "studyHours": 900,
-    "studyText": "約800〜1,000時間"
+    "studyText": "約800〜1,000時間",
+    "salaryText": "約583万円",
+    "salaryNote": "厚生労働省job tagの平均年収。独立・勤務で個人差が大きい"
   },
   {
     "id": "kikenbutsu",
@@ -382,7 +406,9 @@ var EXAMS = [
     "srcUrl": "https://bestcalendar.jp/guides/kurashi/kikenbutsu-otsu4",
     "srcLabel": "日程ページ",
     "studyHours": 50,
-    "studyText": "約40〜60時間"
+    "studyText": "約40〜60時間",
+    "salaryText": "約511万円",
+    "salaryNote": "乙種第4類を求める求人の提示年収平均"
   },
   {
     "id": "eisei",
@@ -406,7 +432,9 @@ var EXAMS = [
     "srcUrl": "https://www.shiken-techo.com/exams/e41",
     "srcLabel": "日程ページ",
     "studyHours": 150,
-    "studyText": "約100〜200時間（第一種）"
+    "studyText": "約100〜200時間（第一種）",
+    "salaryText": "約450〜600万円",
+    "salaryNote": "安全衛生部門等で勤務した場合の目安"
   },
   {
     "id": "denken",
@@ -430,7 +458,9 @@ var EXAMS = [
     "srcUrl": "https://bestcalendar.jp/guides/kurashi/denken-3shu",
     "srcLabel": "日程ページ",
     "studyHours": 750,
-    "studyText": "約500〜1,000時間"
+    "studyText": "約500〜1,000時間",
+    "salaryText": "約400〜500万円",
+    "salaryNote": "電気主任技術者として働く場合の目安"
   },
   {
     "id": "sharoshi",
@@ -454,7 +484,9 @@ var EXAMS = [
     "srcUrl": "https://test-note.com/sharoushi-nittei-2027/",
     "srcLabel": "日程ページ",
     "studyHours": 900,
-    "studyText": "約800〜1,000時間"
+    "studyText": "約800〜1,000時間",
+    "salaryText": "約817万円（勤務）",
+    "salaryNote": "賃金構造基本統計調査ベース。開業は二極化"
   },
   {
     "id": "shihoshoshi",
@@ -478,7 +510,9 @@ var EXAMS = [
     "srcUrl": "https://www.tac-school.co.jp/kouza_shisho/shisho_sk_idx/shisho_sk_exam.html",
     "srcLabel": "日程ページ",
     "studyHours": 3000,
-    "studyText": "約3,000時間"
+    "studyText": "約3,000時間",
+    "salaryText": "約300〜600万円",
+    "salaryNote": "勤務司法書士のボリュームゾーン"
   },
   {
     "id": "shindanshi",
@@ -502,7 +536,9 @@ var EXAMS = [
     "srcUrl": "https://shigyo-get.com/shindanshi-shiken-2027-schedule-nitei/",
     "srcLabel": "日程ページ",
     "studyHours": 1000,
-    "studyText": "約800〜1,200時間"
+    "studyText": "約800〜1,200時間",
+    "salaryText": "中央値501〜800万円",
+    "salaryNote": "コンサルティング業務を中心に活動する診断士の目安"
   },
   {
     "id": "fp2",
@@ -526,7 +562,9 @@ var EXAMS = [
     "srcUrl": "https://tool-erabi.com/articles/fp-cbt-yoyaku.html",
     "srcLabel": "日程ページ",
     "studyHours": 225,
-    "studyText": "約150〜300時間"
+    "studyText": "約150〜300時間",
+    "salaryText": "約450〜500万円",
+    "salaryNote": "金融・保険・不動産業界で活躍する場合の目安"
   },
   {
     "id": "fp3",
@@ -550,7 +588,9 @@ var EXAMS = [
     "srcUrl": "https://tool-erabi.com/articles/fp-cbt-yoyaku.html",
     "srcLabel": "日程ページ",
     "studyHours": 115,
-    "studyText": "約80〜150時間"
+    "studyText": "約80〜150時間",
+    "salaryText": "年収への直接効果は限定的",
+    "salaryNote": "実務では2級以上が歓迎されやすい"
   },
   {
     "id": "shobo",
@@ -574,7 +614,9 @@ var EXAMS = [
     "srcUrl": "https://www.shiken-techo.com/exams/e40",
     "srcLabel": "日程ページ",
     "studyHours": 60,
-    "studyText": "約40〜80時間"
+    "studyText": "約40〜80時間",
+    "salaryText": "約350〜450万円",
+    "salaryNote": "消防設備の工事・整備・点検業務で勤務した場合の相場"
   },
   {
     "id": "oyo",
@@ -598,7 +640,9 @@ var EXAMS = [
     "srcUrl": "https://column.live-teachers.com/a00244/",
     "srcLabel": "日程ページ",
     "studyHours": 350,
-    "studyText": "約200〜500時間"
+    "studyText": "約200〜500時間",
+    "salaryText": "約500〜700万円",
+    "salaryNote": "ITエンジニアとして勤務した場合の目安"
   },
   {
     "id": "denkikouji",
@@ -622,7 +666,9 @@ var EXAMS = [
     "srcUrl": "https://www.agaroot.jp/2denki/column/2nd-class-qualified-certified-electrician/",
     "srcLabel": "日程ページ",
     "studyHours": 150,
-    "studyText": "約100〜200時間"
+    "studyText": "約100〜200時間",
+    "salaryText": "約400〜550万円",
+    "salaryNote": "電気工事士として勤務した場合の目安"
   },
   {
     "id": "shikisai",
@@ -668,7 +714,9 @@ var EXAMS = [
     "srcUrl": "https://piyopass.com/blog/tourokuhanbaisha-shiken-tokyo",
     "srcLabel": "日程ページ",
     "studyHours": 325,
-    "studyText": "約250〜400時間"
+    "studyText": "約250〜400時間",
+    "salaryText": "約300〜400万円",
+    "salaryNote": "正社員としてドラッグストア等で勤務した場合の目安"
   },
   {
     "id": "tsukanshi",
@@ -692,7 +740,9 @@ var EXAMS = [
     "srcUrl": "https://www.shiken-techo.com/exams/e47",
     "srcLabel": "日程ページ",
     "studyHours": 450,
-    "studyText": "約400〜500時間"
+    "studyText": "約400〜500時間",
+    "salaryText": "約583万円",
+    "salaryNote": "通関士として勤務した場合の平均（厚生労働省job tag）"
   },
   {
     "id": "chintai",
@@ -716,7 +766,9 @@ var EXAMS = [
     "srcUrl": "https://www.chintaikanrishi.com/entry/test-day-property-manager-exam",
     "srcLabel": "日程ページ",
     "studyHours": 175,
-    "studyText": "約100〜250時間"
+    "studyText": "約100〜250時間",
+    "salaryText": "約400〜600万円",
+    "salaryNote": "不動産管理会社等で勤務した場合の目安"
   },
   {
     "id": "mankan",
@@ -740,7 +792,9 @@ var EXAMS = [
     "srcUrl": "https://fudousan-shikaku.com/mankan-mousikomi/",
     "srcLabel": "日程ページ",
     "studyHours": 500,
-    "studyText": "約500時間"
+    "studyText": "約500時間",
+    "salaryText": "約450〜550万円",
+    "salaryNote": "企業勤務やコンサルタントとして活動した場合の目安"
   },
   {
     "id": "iryojimu",
@@ -764,7 +818,9 @@ var EXAMS = [
     "srcUrl": "https://www.shiken-techo.com/exams/e29",
     "srcLabel": "日程ページ",
     "studyHours": 175,
-    "studyText": "約150〜200時間"
+    "studyText": "約150〜200時間",
+    "salaryText": "約220〜320万円",
+    "salaryNote": "医療事務・医療クラークとして勤務した場合の目安"
   },
   {
     "id": "toeicsw",
@@ -942,7 +998,9 @@ var EXAMS = [
     "srcUrl": "https://fudousan-shikaku.com/kangyo-mousikomi/",
     "srcLabel": "日程ページ",
     "studyHours": 350,
-    "studyText": "約300〜400時間"
+    "studyText": "約300〜400時間",
+    "salaryText": "約400〜550万円",
+    "salaryNote": "マンション管理会社で勤務した場合の目安"
   },
   {
     "id": "kyoin-tokyo",
