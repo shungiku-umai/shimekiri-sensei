@@ -1,4 +1,4 @@
-// シメキリ先生 試験データ（最終更新: 2026-12-10）
+// シメキリ先生 試験データ（最終更新: 2026-12-11）
 // 追加・修正はこのファイルだけ編集すればOK。index.htmlは触らない。
 // cat: eigo=英語系 / it=IT系 / kaikei=会計・金融系 / fudosan=不動産・建築系 / sonota=教養・その他
 // deadline: 申込締切の日時（カウントダウン用）。なければ ""
@@ -24,7 +24,11 @@ var EXAMS = [
     "fee": "",
     "detail": "学科試験（2027年1月24日）の申込は12月1日で終了済み。",
     "srcUrl": "https://www.kinzai.or.jp/fp",
-    "srcLabel": "公式ページ（きんざい）"
+    "srcLabel": "公式ページ（きんざい）",
+    "studyHours": 525,
+    "studyText": "約450〜600時間",
+    "salaryText": "約350〜500万円",
+    "salaryNote": "企業勤務FPの平均年収目安。FP1級保有者だけの平均ではなく、勤務先・営業実績・独立の有無で大きく変わる"
   },
   {
     "id": "eiken",
@@ -356,7 +360,11 @@ var EXAMS = [
     "fee": "無料",
     "detail": "例年より約1か月前倒し。申込開始は2月1日。",
     "srcUrl": "https://bestcalendar.jp/guides/kurashi/komuin-shiken-kokka",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 1000,
+    "studyText": "約800〜1,200時間",
+    "salaryText": "約690〜739万円",
+    "salaryNote": "国家公務員・行政職全体の平均年間給与の目安（平均年齢約42歳前後）。初任給ではなく、年齢・手当・俸給改定で変わる"
   },
   {
     "id": "gyosei",
@@ -690,7 +698,9 @@ var EXAMS = [
     "fee": "3級7,000円・2級10,000円",
     "detail": "冬期は11月14日（全級）、申込8月16日〜10月7日。",
     "srcUrl": "https://www.shiken-techo.com/exams/ex-t06",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 65,
+    "studyText": "約50〜80時間（2級）"
   },
   {
     "id": "tohan",
@@ -842,7 +852,9 @@ var EXAMS = [
     "fee": "10,450円",
     "detail": "Speakingのみは6,930円。",
     "srcUrl": "https://manabi-terrace.com/toeic-sw-2027-nittei-moushikomi-jukenryou-shutsudai-keishiki-lr-chigai/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 45,
+    "studyText": "約30〜60時間（1日1時間×1〜2か月換算）"
   },
   {
     "id": "chizai",
@@ -864,7 +876,9 @@ var EXAMS = [
     "fee": "3級 学科・実技各6,100円",
     "detail": "2級は学科・実技各8,200円。",
     "srcUrl": "https://www.shiken-techo.com/fields/horitsu",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 150,
+    "studyText": "約30〜60時間（3級）／約100〜200時間（2級）"
   },
   {
     "id": "sekaiisan",
@@ -886,7 +900,9 @@ var EXAMS = [
     "fee": "3級5,400円・2級6,500円",
     "detail": "CBTは2月28日〜3月21日、申込は3月17日まで。",
     "srcUrl": "https://manabi-terrace.com/sekai-isan-kentei-3kyu-dokugaku-2027-nittei-goukakuritsu-benkyoujikan-text-cbt/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 55,
+    "studyText": "約20〜40時間（3級）／約40〜70時間（2級）"
   },
   {
     "id": "nenkin",
@@ -908,7 +924,9 @@ var EXAMS = [
     "fee": "5,500円",
     "detail": "CBTは別途事務手数料330円。",
     "srcUrl": "https://piyopass.com/blog/ginkogyomu-nenkin-3kyu-toha",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 80,
+    "studyText": "約60〜100時間"
   },
   {
     "id": "bizhou",
@@ -930,7 +948,9 @@ var EXAMS = [
     "fee": "3級5,500円・2級7,700円",
     "detail": "CBTは別途利用料2,200円。",
     "srcUrl": "https://techstudywork.jp/articles/bijihou-3kyu-shiken-2027",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 150,
+    "studyText": "約60〜100時間（3級）／約100〜200時間（2級・初学者）"
   },
   {
     "id": "eco",
@@ -952,7 +972,9 @@ var EXAMS = [
     "fee": "5,500円",
     "detail": "CBTは別途利用料2,200円。",
     "srcUrl": "https://atsoho.com/blog/eco-exam-skills",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 40,
+    "studyText": "約30〜50時間"
   },
   {
     "id": "ryoko",
@@ -974,7 +996,11 @@ var EXAMS = [
     "fee": "13,000円",
     "detail": "国内旅行業務取扱管理者はCBT方式で9月実施、申込は6月中旬〜7月中旬。",
     "srcUrl": "https://mamcamp.com/shikaku/travel-agency-manager-schedule/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 255,
+    "studyText": "約230〜280時間",
+    "salaryText": "約496〜525万円",
+    "salaryNote": "関連職種である旅行代理店スタッフ／旅行会社カウンター係の平均年収目安。資格保有者だけの平均ではない"
   },
   {
     "id": "kangyo",
@@ -3201,5 +3227,401 @@ var EXAMS = [
     "detail": "学歴・年齢などの受験資格の制限はありません。",
     "srcUrl": "https://www.mlit.go.jp/about/file000049.html",
     "srcLabel": "公式サイト"
+  },
+  {
+    "id": "information-security-management",
+    "cat": "it",
+    "name": "情報セキュリティマネジメント試験",
+    "search": "情報セキュリティマネジメント セキュマネ SG IPA",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "CBT随時申込（試験日の3日前まで）",
+      "note": "2026年12月27日まで受験可能ですが、12月28日から一時休止し、2027年1月下旬に再開予定です。再開後の申込受付は2027年1月中旬以降に開始予定です。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "CBT方式で随時実施（2026年12月27日まで／2027年1月下旬再開予定）",
+      "note": "会場により開催日が異なるため、希望する試験日は申込時に選択してください。"
+    },
+    "fee": "7,500円",
+    "detail": "組織の情報セキュリティを計画・運用・評価・改善する基本スキルを認定する国家試験です。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/kubun/sg/about.html",
+    "srcLabel": "公式ページ（IPA）"
+  },
+  {
+    "id": "g-kentei",
+    "cat": "it",
+    "name": "G検定",
+    "search": "G検定 ジェネラリスト検定 JDLA AI ディープラーニング",
+    "deadline": "2027-01-08T23:59:00",
+    "exam": "2027-01-16",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月8日23:59（オンライン試験・個人）",
+      "note": "2027年第1回のオンライン試験です。団体申込は2026年12月25日23:59まで、会場試験は受験日の3日前23:59までです。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月16日13:00〜14:40（オンライン試験）",
+      "note": "会場試験は2027年1月15日〜17日に実施されます。"
+    },
+    "fee": "一般13,200円・学生5,500円",
+    "detail": "AI・ディープラーニングを事業に活用するための基礎知識を問うJDLA実施の検定です。",
+    "srcUrl": "https://www.jdla.org/certificate/general/",
+    "srcLabel": "公式ページ（日本ディープラーニング協会）"
+  },
+  {
+    "id": "career-consultant",
+    "cat": "sonota",
+    "name": "キャリアコンサルタント国家試験",
+    "search": "キャリアコンサルタント キャリコン 国家資格",
+    "deadline": "2026-12-22T23:59:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2026年12月22日（キャリアコンサルティング協議会）／12月23日（JCDA）",
+      "note": "第34回です。協議会は12月11日〜22日でWEB申請は最終日23:59:59まで、JCDAは12月9日〜23日でWeb＋郵送申請のWeb手続きは最終日17:00までです。カウントダウンは早い方の協議会締切に合わせています。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月7日（学科・実技論述）",
+      "note": "実技面接は実施団体により2027年3月中の指定日に実施されます。"
+    },
+    "fee": "学科8,900円・実技29,900円（両方38,800円）",
+    "detail": "働く人のキャリア形成や職業選択を支援する専門家を認定する国家資格です。",
+    "srcUrl": "https://www.mhlw.go.jp/content/11800000/001710918.pdf",
+    "srcLabel": "公式ページ（厚生労働省）"
+  },
+  {
+    "id": "futsuken",
+    "cat": "sonota",
+    "name": "実用フランス語技能検定（仏検）3級",
+    "search": "仏検 フランス語検定 3級",
+    "deadline": "",
+    "exam": "2027-06-20",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "2027年度春季は未発表（例年4月〜5月）",
+      "note": "2026年度は郵送4月1日〜5月20日、インターネット4月1日〜5月27日でした"
+    },
+    "examBox": {
+      "label": "試験日（1次）",
+      "value": "2027年6月20日（日）",
+      "note": "2027年度春季。3級は1次試験のみ"
+    },
+    "fee": "8,000円（3級・単願、インターネット申込は別途300円）",
+    "detail": "フランス語教育振興協会が実施する、5級から1級までの7段階のフランス語検定です（代表級として3級を掲載）。",
+    "srcUrl": "https://apefdapf.org/dapf/info/calendrier",
+    "srcLabel": "公式ページ（フランス語教育振興協会）"
+  },
+  {
+    "id": "dokken",
+    "cat": "sonota",
+    "name": "ドイツ語技能検定（独検）3級",
+    "search": "独検 ドイツ語検定 3級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "出願期間",
+      "value": "2027年4月1日〜5月20日（インターネット・予定）",
+      "note": "郵送は2027年5月21日消印有効の予定。いずれも予定のため確定後に要確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年6月27日（日）予定",
+      "note": "2027年夏期は2〜5級を実施。1級・準1級は冬期のみ"
+    },
+    "fee": "7,500円（3級・単願、税込）",
+    "detail": "ドイツ語学文学振興会が実施する、5級から1級までのドイツ語検定です（代表級として3級を掲載）。",
+    "srcUrl": "https://dokken.or.jp/",
+    "srcLabel": "公式ページ（ドイツ語学文学振興会）"
+  },
+  {
+    "id": "seiken-spanish",
+    "cat": "sonota",
+    "name": "スペイン語技能検定（西検）3級",
+    "search": "西検 スペイン語検定 3級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "2027年度は未発表（例年4月〜5月中旬）",
+      "note": "2026年度夏季は4月1日〜5月13日。2026年度冬季（12月13日試験）は申込終了"
+    },
+    "examBox": {
+      "label": "試験日（1次）",
+      "value": "2027年度夏季は未発表（例年6月）",
+      "note": "年2回（夏季・冬季）実施。1級は冬季のみ"
+    },
+    "fee": "11,000円（3級、2026年度・決済手数料別）",
+    "detail": "日本スペイン協会が実施する、6級から1級までのスペイン語検定です（代表級として3級を掲載）。",
+    "srcUrl": "https://casa-esp.com/?page_id=1800",
+    "srcLabel": "公式ページ（日本スペイン協会）"
+  },
+  {
+    "id": "iken-italian",
+    "cat": "sonota",
+    "name": "実用イタリア語検定（伊検）3級",
+    "search": "伊検 イタリア語検定 3級",
+    "deadline": "2027-01-20T23:59:00",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "出願締切",
+      "value": "2027年1月20日（水）23:59",
+      "note": "出願期間は2026年12月1日12:00〜。Web申込のみ"
+    },
+    "examBox": {
+      "label": "試験日（1次）",
+      "value": "2027年3月14日（日）",
+      "note": "2027年春季・全級実施。2次試験は1級・2級のみ4月25日"
+    },
+    "fee": "8,220円（3級・単願、事務手数料220円含む）",
+    "detail": "イタリア語検定協会が実施する、5級から1級までのイタリア語検定です（代表級として3級を掲載）。",
+    "srcUrl": "https://www.iken.gr.jp/news/20261201-exam-2027spring.html",
+    "srcLabel": "公式ページ（イタリア語検定協会）"
+  },
+  {
+    "id": "boeki-jitsumu",
+    "cat": "sonota",
+    "name": "貿易実務検定 C級",
+    "search": "貿易実務検定 C級 貿易検定",
+    "deadline": "2027-02-22T12:00:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年2月22日（月）正午12:00",
+      "note": "申込期間は2026年12月24日正午〜。第117回C級"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月7日（日）",
+      "note": "Web試験。C級は年5回、B級は年3回、A級は年1回実施"
+    },
+    "fee": "6,270円（C級、税込）",
+    "detail": "日本貿易実務検定協会が実施する、貿易取引の流れや書類・決済・貿易英語を問う検定です（代表級としてC級を掲載）。",
+    "srcUrl": "https://www.boujitsu.com/info/schedule",
+    "srcLabel": "公式ページ（日本貿易実務検定協会）"
+  },
+  {
+    "id": "doboku-seko-2",
+    "cat": "gijutsu",
+    "name": "2級土木施工管理技士",
+    "search": "2級土木施工管理技士 土木施工管理技術検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "次回未発表（例年3月・7月申込）",
+      "note": "令和8年度は前期3月4日〜18日、後期7月8日〜22日。令和9年度日程は2026年12月11日時点で未発表のため見込み表記。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年6月・10月）",
+      "note": "令和8年度は前期第一次検定6月7日、後期第一次・第二次検定10月25日。"
+    },
+    "fee": "第一次・第二次 各6,000円（同時受検12,000円、令和8年度）",
+    "detail": "土木工事の主任技術者になるための国家資格で、第一次検定は17歳以上なら実務経験なしで受けられます。",
+    "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001850493.pdf",
+    "srcLabel": "公式ページ（国土交通省）"
+  },
+  {
+    "id": "kenchiku-seko-2",
+    "cat": "fudosan",
+    "name": "2級建築施工管理技士",
+    "search": "2級建築施工管理技士 建築施工管理技術検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "次回未発表（例年2月・6〜7月申込）",
+      "note": "令和8年度は前期2月6日〜27日、後期インターネット申請6月29日〜7月27日。令和9年度日程は2026年12月11日時点で未発表のため見込み表記。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年6月・11月）",
+      "note": "令和8年度は前期第一次検定6月14日、後期第一次・第二次検定11月8日。"
+    },
+    "fee": "第一次・第二次 各6,150円（同時受検12,300円、令和8年度）",
+    "detail": "建築工事の主任技術者になるための国家資格で、建築・躯体・仕上げの3種別があります。",
+    "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001850495.pdf",
+    "srcLabel": "公式ページ（国土交通省）"
+  },
+  {
+    "id": "zouen-seko-1",
+    "cat": "gijutsu",
+    "name": "1級造園施工管理技士",
+    "search": "1級造園施工管理技士 造園施工管理技術検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "次回未発表（例年5月申込）",
+      "note": "令和8年度は第一次・第二次とも5月7日〜21日。令和9年度日程は2026年12月11日時点で未発表のため見込み表記。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年9月・12月）",
+      "note": "令和8年度は第一次検定9月6日、第二次検定12月6日。"
+    },
+    "fee": "第一次・第二次 各17,200円（令和8年度）",
+    "detail": "造園工事の監理技術者・主任技術者になるための国家資格です。",
+    "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001850503.pdf",
+    "srcLabel": "公式ページ（国土交通省）"
+  },
+  {
+    "id": "denkitsushin-seko-1",
+    "cat": "gijutsu",
+    "name": "1級電気通信工事施工管理技士",
+    "search": "1級電気通信工事施工管理技士 電気通信工事施工管理技術検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "次回未発表（例年5月申込）",
+      "note": "令和8年度は第一次・第二次とも5月7日〜21日。令和9年度日程は2026年12月11日時点で未発表のため見込み表記。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年9月・12月）",
+      "note": "令和8年度は第一次検定9月6日、第二次検定12月6日。"
+    },
+    "fee": "第一次・第二次 各14,300円（令和8年度）",
+    "detail": "電気通信工事の監理技術者・主任技術者になるための国家資格です。",
+    "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001850501.pdf",
+    "srcLabel": "公式ページ（国土交通省）"
+  },
+  {
+    "id": "reito3",
+    "cat": "gijutsu",
+    "name": "第三種冷凍機械責任者",
+    "search": "第三種冷凍機械責任者 冷凍三種 高圧ガス",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "次回未発表（例年8〜9月申込）",
+      "note": "令和8年度は電子申請8月17日〜9月2日、書面申請8月17日〜31日。次回日程は2026年12月11日時点で未発表のため見込み表記。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年11月）",
+      "note": "令和8年度は11月8日実施済み。"
+    },
+    "fee": "電子申請9,800円・書面申請10,300円（令和8年度）",
+    "detail": "1日の冷凍能力100トン未満の冷凍設備の保安を担当できる国家資格で、受験資格の制限はありません。",
+    "srcUrl": "https://web.pref.hyogo.lg.jp/sr12/pa19_000000001.html",
+    "srcLabel": "公式ページ（兵庫県）"
+  },
+  {
+    "id": "ginkou-houmu-3",
+    "cat": "kaikei",
+    "name": "銀行業務検定 法務3級",
+    "search": "銀行業務検定 法務3級 銀検 法務",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切（CBT）",
+      "value": "2027年3月28日まで申込可",
+      "note": "2026年度CBT方式の申込日程は2026年4月24日〜2027年3月28日（締切時刻は未確認のためカウントダウン用deadlineは空）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "CBT方式・随時（2027年3月31日まで）",
+      "note": "全国一斉公開試験は2026年12月6日実施済みのため、次に受けられるのはCBT方式（2026年4月27日〜2027年3月31日、日時・会場を選択）"
+    },
+    "fee": "5,500円（税込、CBT方式は事務手数料330円が別途必要）",
+    "detail": "預金・融資などの銀行実務に必要な法務知識を問う、金融機関職員向けの検定です。",
+    "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
+    "srcLabel": "公式ページ（銀行業務検定協会）"
+  },
+  {
+    "id": "ginkou-zaimu-3",
+    "cat": "kaikei",
+    "name": "銀行業務検定 財務3級",
+    "search": "銀行業務検定 財務3級 銀検 財務",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切（CBT）",
+      "value": "2027年3月28日まで申込可",
+      "note": "2026年度CBT方式の申込日程は2026年4月24日〜2027年3月28日（締切時刻は未確認のためカウントダウン用deadlineは空）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "CBT方式・随時（2027年3月31日まで）",
+      "note": "全国一斉公開試験は2026年12月6日実施済みのため、次に受けられるのはCBT方式（2026年4月27日〜2027年3月31日、日時・会場を選択）"
+    },
+    "fee": "5,500円（税込、CBT方式は事務手数料330円が別途必要）",
+    "detail": "取引先企業の決算書を読み、収益性や返済能力を判断する財務知識を問う検定です。",
+    "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
+    "srcLabel": "公式ページ（銀行業務検定協会）"
+  },
+  {
+    "id": "ginkou-zeimu-3",
+    "cat": "kaikei",
+    "name": "銀行業務検定 税務3級",
+    "search": "銀行業務検定 税務3級 銀検 税務",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切（CBT）",
+      "value": "2027年3月28日まで申込可",
+      "note": "2026年度CBT方式の申込日程は2026年4月24日〜2027年3月28日（締切時刻は未確認のためカウントダウン用deadlineは空）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "CBT方式・随時（2027年3月31日まで）",
+      "note": "全国一斉公開試験は2026年12月6日実施済みのため、次に受けられるのはCBT方式（税務3級は2026年6月1日〜2027年3月31日、日時・会場を選択）"
+    },
+    "fee": "5,500円（税込、CBT方式は事務手数料330円が別途必要）",
+    "detail": "所得税・相続税など、金融機関の窓口・渉外業務に関わる税務知識を問う検定です。",
+    "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
+    "srcLabel": "公式ページ（銀行業務検定協会）"
+  },
+  {
+    "id": "dc-planner-2",
+    "cat": "kaikei",
+    "name": "DCプランナー2級",
+    "search": "DCプランナー 2級 企業年金総合プランナー 確定拠出年金",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "value": "随時申込可（CBT方式）",
+      "note": "通年実施のため固定の申込締切なし"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "CBT方式・通年実施",
+      "note": "テストセンターで日時を選んで受験"
+    },
+    "fee": "7,700円（税込、2027年4月1日以降の受験申込からは8,250円）",
+    "detail": "確定拠出年金を中心に年金制度全般と投資知識を問う、日本商工会議所・金融財政事情研究会の認定試験です。",
+    "srcUrl": "https://shikakusagashi.com/list/anytime/",
+    "srcLabel": "日程ページ（資格さがし図鑑）"
+  },
+  {
+    "id": "business-kaikei-2",
+    "cat": "kaikei",
+    "name": "ビジネス会計検定2級",
+    "search": "ビジネス会計検定 2級 大阪商工会議所 財務諸表",
+    "deadline": "",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月28日（一般申込・クレジットカード決済）",
+      "note": "第40回。一般申込は2027年1月8日開始、コンビニ店頭決済は1月24日締切（締切時刻は未確認のためカウントダウン用deadlineは空）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月14日（日）",
+      "note": "第40回（1級・2級・3級実施）"
+    },
+    "fee": "7,480円（税込、申込システム利用手数料440円が別途必要）",
+    "detail": "連結財務諸表やキャッシュフローなど、財務諸表を読み解き分析する力を問う大阪商工会議所主催の検定です。",
+    "srcUrl": "https://sala-money.com/business-kaikei-exam-date/",
+    "srcLabel": "日程ページ（サラリーマンのための資格試験情報）"
   }
 ];
