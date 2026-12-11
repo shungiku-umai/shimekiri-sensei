@@ -239,7 +239,7 @@
       el.textContent = n > 0 ? '★ ' + n + '人がブックマーク中　' : '';
     });
   }
-  fetch('/api/counts').then(function(r){return r.json();}).then(function(counts){
+  fetch('/api/counts', {cache:'no-store'}).then(function(r){return r.json();}).then(function(counts){
     Object.keys(counts).forEach(function(id){ paintCount(id, counts[id]); });
   }).catch(function(){});
   var PAGE_SIZE = 30;

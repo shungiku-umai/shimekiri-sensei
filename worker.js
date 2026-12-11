@@ -6,7 +6,7 @@ export default {
       const { results } = await env.DB.prepare('SELECT exam_id, count FROM bookmarks WHERE count > 0').all();
       const counts = {};
       for (const r of results) counts[r.exam_id] = r.count;
-      return Response.json(counts, { headers: { 'Cache-Control': 'public, max-age=60' } });
+      return Response.json(counts, { headers: { 'Cache-Control': 'no-store' } });
     }
     if (url.pathname === '/api/bookmark' && request.method === 'POST') {
       let body;
