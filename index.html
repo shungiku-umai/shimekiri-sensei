@@ -37,6 +37,7 @@
   .bookmark { float: right; border: none; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: #ccc; padding: 0 0 0 8px; }
   .bookmark.saved { color: #f5a623; }
   .bm-count { color: #f5a623; font-weight: bold; font-size: 12px; }
+  .next-est { color: #123a6d; font-weight: bold; margin-top: 6px; font-size: 13px; }
   .days { float: right; font-size: 13px; font-weight: 700; background: #fdecea; color: #c0392b; border-radius: 999px; padding: 2px 10px; }
   .days.calm { background: #e8eef7; color: #123a6d; }
   .name { font-size: 17px; font-weight: 700; margin: 0 0 10px; }
@@ -108,6 +109,7 @@
     <button class="chip" data-filter="gijutsu">技術・設備系</button>
     <button class="chip" data-filter="sonota">教養・その他</button>
     <button class="chip" data-filter="saved">★ ブックマーク</button>
+    <button class="chip" data-filter="past">締切済み（次回予想）</button>
   </div>
   <div style="margin-bottom:14px; font-size:14px;">
     並び順：
@@ -172,7 +174,7 @@
         + '<button class="bookmark" title="ブックマーク">☆</button>'
         + '<div class="name">' + esc(e.name) + '</div>'
         + '<div class="dates">' + box('deadline', e.deadlineBox) + box('exam', e.examBox, '<span class="exam-days"></span>') + '</div>'
-        + '<div class="detail">' + (e.fee ? '<span class="tag">' + esc(e.fee) + '</span>' : '') + esc(e.detail) + '</div>'
+        + '<div class="detail">' + (e.fee ? '<span class="tag">' + esc(e.fee) + '</span>' : '') + esc(e.detail) + (e.deadline && new Date(e.deadline) < new Date() ? '<div class="next-est">次回申込は例年' + (new Date(e.deadline).getMonth()+1) + '月ごろの見込みです（過去の日程からの目安）</div>' : '') + '</div>'
         + '<div class="src"><span class="bm-count" data-count-for="' + esc(e.id) + '"></span><a href="exams/' + esc(e.id) + '.html">詳細ページ</a>　<a href="' + esc(e.srcUrl) + '" target="_blank" rel="noopener">' + esc(e.srcLabel) + '</a></div>'
         + '</div>';
     }).join('');
@@ -251,7 +253,7 @@
     document.querySelectorAll('.card').forEach(function(card) {
       var hay = (card.dataset.name + ' ' + card.textContent).toLowerCase();
       var okSearch = (!q || hay.indexOf(q) !== -1);
-      var okCat = (currentFilter === 'all' || (currentFilter === 'saved' ? savedIds.indexOf(card.dataset.id) !== -1 : card.dataset.cat === currentFilter));
+      var okCat = (currentFilter === 'all' || (currentFilter === 'saved' ? savedIds.indexOf(card.dataset.id) !== -1 : currentFilter === 'past' ? (card.dataset.deadline && new Date(card.dataset.deadline) < new Date()) : card.dataset.cat === currentFilter));
       if (okSearch && okCat) matched.push(card);
       card.style.display = 'none';
     });
