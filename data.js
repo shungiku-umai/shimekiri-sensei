@@ -54,7 +54,13 @@ var EXAMS = [
     "studyHours": 125,
     "studyText": "約100〜150時間",
     "salaryText": "年収への直接効果は限定的",
-    "salaryNote": "2級は履歴書で英語力をアピールできる水準"
+    "salaryNote": "2級は履歴書で英語力をアピールできる水準",
+    "materials": [
+      {
+        "label": "2026年度版 英検2級 過去6回全問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18472570%2F"
+      }
+    ]
   },
   {
     "id": "kihon",
@@ -144,7 +150,13 @@ var EXAMS = [
     "studyHours": 250,
     "studyText": "約200〜300時間（500点→600点の目安）",
     "salaryText": "約436万円（600点台）〜487万円（800点台）",
-    "salaryNote": "doda調査のスコア別平均年収"
+    "salaryNote": "doda調査のスコア別平均年収",
+    "materials": [
+      {
+        "label": "公式TOEIC Listening & Reading 問題集 13",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18763389%2F"
+      }
+    ]
   },
   {
     "id": "kanken",
@@ -170,7 +182,13 @@ var EXAMS = [
     "studyHours": 70,
     "studyText": "約60〜80時間",
     "salaryText": "年収への直接効果は限定的",
-    "salaryNote": "2級は履歴書に書ける水準"
+    "salaryNote": "2級は履歴書に書ける水準",
+    "materials": [
+      {
+        "label": "漢検 2級 過去問題集【公式】",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17405125%2F"
+      }
+    ]
   },
   {
     "id": "hisho",
@@ -196,7 +214,13 @@ var EXAMS = [
     "studyHours": 45,
     "studyText": "約20〜70時間",
     "salaryText": "約337万円",
-    "salaryNote": "秘書／受付職の平均年収（doda調査）"
+    "salaryNote": "秘書／受付職の平均年収（doda調査）",
+    "materials": [
+      {
+        "label": "秘書検定2級 クイックマスター 改訂2版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17793806%2F"
+      }
+    ]
   },
   {
     "id": "boki",
@@ -310,7 +334,13 @@ var EXAMS = [
     "studyHours": 250,
     "studyText": "約200〜300時間",
     "salaryText": "約400〜420万円",
-    "salaryNote": "介護福祉士有資格者の目安"
+    "salaryNote": "介護福祉士有資格者の目安",
+    "materials": [
+      {
+        "label": "わかる！受かる！介護福祉士国家試験合格テキスト2027",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18550402%2F"
+      }
+    ]
   },
   {
     "id": "shakai",
@@ -336,7 +366,13 @@ var EXAMS = [
     "studyHours": 300,
     "studyText": "約300時間",
     "salaryText": "約426〜442万円",
-    "salaryNote": "福祉ソーシャルワーカー等の関連職種の平均年収"
+    "salaryNote": "福祉ソーシャルワーカー等の関連職種の平均年収",
+    "materials": [
+      {
+        "label": "わかる！受かる！社会福祉士国家試験合格テキスト2027",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18532080%2F"
+      }
+    ]
   },
   {
     "id": "hoiku",
@@ -362,7 +398,13 @@ var EXAMS = [
     "studyHours": 125,
     "studyText": "約100〜150時間",
     "salaryText": "約428万円",
-    "salaryNote": "保育士（一般労働者）の平均年収"
+    "salaryNote": "保育士（一般労働者）の平均年収",
+    "materials": [
+      {
+        "label": "2027年版 ユーキャンの保育士 速習テキスト（上）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18767480%2F"
+      }
+    ]
   },
   {
     "id": "komuin",
@@ -446,7 +488,13 @@ var EXAMS = [
     "studyHours": 50,
     "studyText": "約40〜60時間",
     "salaryText": "約511万円",
-    "salaryNote": "乙種第4類を求める求人の提示年収平均"
+    "salaryNote": "乙種第4類を求める求人の提示年収平均",
+    "materials": [
+      {
+        "label": "乙種4類 危険物取扱者試験 合格テキスト 令和7年版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18192717%2F"
+      }
+    ]
   },
   {
     "id": "eisei",
@@ -498,7 +546,13 @@ var EXAMS = [
     "studyHours": 750,
     "studyText": "約500〜1,000時間",
     "salaryText": "約400〜500万円",
-    "salaryNote": "電気主任技術者として働く場合の目安"
+    "salaryNote": "電気主任技術者として働く場合の目安",
+    "materials": [
+      {
+        "label": "みんなが欲しかった！電験三種 理論の教科書＆問題集 第3版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17755845%2F"
+      }
+    ]
   },
   {
     "id": "sharoshi",
@@ -524,7 +578,13 @@ var EXAMS = [
     "studyHours": 900,
     "studyText": "約800〜1,000時間",
     "salaryText": "約817万円（勤務）",
-    "salaryNote": "賃金構造基本統計調査ベース。開業は二極化"
+    "salaryNote": "賃金構造基本統計調査ベース。開業は二極化",
+    "materials": [
+      {
+        "label": "2026年度版 みんなが欲しかった！社労士の教科書",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18306627%2F"
+      }
+    ]
   },
   {
     "id": "shihoshoshi",
@@ -550,7 +610,13 @@ var EXAMS = [
     "studyHours": 3000,
     "studyText": "約3,000時間",
     "salaryText": "約300〜600万円",
-    "salaryNote": "勤務司法書士のボリュームゾーン"
+    "salaryNote": "勤務司法書士のボリュームゾーン",
+    "materials": [
+      {
+        "label": "山本浩司のオートマシステム 1 民法1＜第13版＞",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17968119%2F"
+      }
+    ]
   },
   {
     "id": "shindanshi",
@@ -576,7 +642,13 @@ var EXAMS = [
     "studyHours": 1000,
     "studyText": "約800〜1,200時間",
     "salaryText": "中央値501〜800万円",
-    "salaryNote": "コンサルティング業務を中心に活動する診断士の目安"
+    "salaryNote": "コンサルティング業務を中心に活動する診断士の目安",
+    "materials": [
+      {
+        "label": "中小企業診断士 速修テキスト 企業経営理論 2026年版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18371975%2F"
+      }
+    ]
   },
   {
     "id": "fp2",
@@ -634,7 +706,13 @@ var EXAMS = [
     "studyHours": 115,
     "studyText": "約80〜150時間",
     "salaryText": "年収への直接効果は限定的",
-    "salaryNote": "実務では2級以上が歓迎されやすい"
+    "salaryNote": "実務では2級以上が歓迎されやすい",
+    "materials": [
+      {
+        "label": "FP3級 合格のトリセツ 速習テキスト 2026-27年版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18592291%2F"
+      }
+    ]
   },
   {
     "id": "shobo",
@@ -686,7 +764,13 @@ var EXAMS = [
     "studyHours": 350,
     "studyText": "約200〜500時間",
     "salaryText": "約500〜700万円",
-    "salaryNote": "ITエンジニアとして勤務した場合の目安"
+    "salaryNote": "ITエンジニアとして勤務した場合の目安",
+    "materials": [
+      {
+        "label": "情報処理教科書 応用情報技術者 テキスト＆問題集 2026年版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18381050%2F"
+      }
+    ]
   },
   {
     "id": "denkikouji",
@@ -712,7 +796,13 @@ var EXAMS = [
     "studyHours": 150,
     "studyText": "約100〜200時間",
     "salaryText": "約400〜550万円",
-    "salaryNote": "電気工事士として勤務した場合の目安"
+    "salaryNote": "電気工事士として勤務した場合の目安",
+    "materials": [
+      {
+        "label": "ぜんぶ絵で見て覚える 第2種電気工事士 学科試験 すい〜っと合格 2026年版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18437446%2F"
+      }
+    ]
   },
   {
     "id": "shikisai",
@@ -762,7 +852,13 @@ var EXAMS = [
     "studyHours": 325,
     "studyText": "約250〜400時間",
     "salaryText": "約300〜400万円",
-    "salaryNote": "正社員としてドラッグストア等で勤務した場合の目安"
+    "salaryNote": "正社員としてドラッグストア等で勤務した場合の目安",
+    "materials": [
+      {
+        "label": "改訂4版 この1冊で合格！石川達也の登録販売者 テキスト＆問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18421069%2F"
+      }
+    ]
   },
   {
     "id": "tsukanshi",
@@ -788,7 +884,13 @@ var EXAMS = [
     "studyHours": 450,
     "studyText": "約400〜500時間",
     "salaryText": "約583万円",
-    "salaryNote": "通関士として勤務した場合の平均（厚生労働省job tag）"
+    "salaryNote": "通関士として勤務した場合の平均（厚生労働省job tag）",
+    "materials": [
+      {
+        "label": "2026年度版 通関士 スピードテキスト",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18444085%2F"
+      }
+    ]
   },
   {
     "id": "chintai",
@@ -814,7 +916,13 @@ var EXAMS = [
     "studyHours": 175,
     "studyText": "約100〜250時間",
     "salaryText": "約400〜600万円",
-    "salaryNote": "不動産管理会社等で勤務した場合の目安"
+    "salaryNote": "不動産管理会社等で勤務した場合の目安",
+    "materials": [
+      {
+        "label": "どこでも！学ぶ 賃貸不動産経営管理士 基本テキスト 2026年度版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18563729%2F"
+      }
+    ]
   },
   {
     "id": "mankan",
@@ -840,7 +948,13 @@ var EXAMS = [
     "studyHours": 500,
     "studyText": "約500時間",
     "salaryText": "約450〜550万円",
-    "salaryNote": "企業勤務やコンサルタントとして活動した場合の目安"
+    "salaryNote": "企業勤務やコンサルタントとして活動した場合の目安",
+    "materials": [
+      {
+        "label": "2026年版 出る順マンション管理士・管理業務主任者 合格テキスト",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18484796%2F"
+      }
+    ]
   },
   {
     "id": "iryojimu",
@@ -1062,7 +1176,13 @@ var EXAMS = [
     "studyHours": 350,
     "studyText": "約300〜400時間",
     "salaryText": "約400〜550万円",
-    "salaryNote": "マンション管理会社で勤務した場合の目安"
+    "salaryNote": "マンション管理会社で勤務した場合の目安",
+    "materials": [
+      {
+        "label": "ゼロからわかる！平柳将人の管理業務主任者 きほんの教科書 2026年度版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18557139%2F"
+      }
+    ]
   },
   {
     "id": "kyoin-tokyo",
