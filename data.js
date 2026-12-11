@@ -60,7 +60,9 @@ var EXAMS = [
         "label": "2026年度版 英検2級 過去6回全問題集",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18472570%2F"
       }
-    ]
+    ],
+    "passRate": "約18〜20%（2024年度・推定、公式非公表）",
+    "applyMethod": "インターネット申込またはコンビニ申込"
   },
   {
     "id": "kihon",
@@ -92,7 +94,9 @@ var EXAMS = [
         "label": "情報処理教科書 出るとこだけ！基本情報技術者 テキスト＆問題集",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17649981%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21078618%2F"
       }
-    ]
+    ],
+    "passRate": "38.3%（2025年度）",
+    "applyMethod": "インターネット申込（CBT方式・通年）"
   },
   {
     "id": "itpassport",
@@ -124,7 +128,9 @@ var EXAMS = [
         "label": "令和8年度 いちばんやさしいITパスポート 絶対合格の教科書＋出る順問題集",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18432510%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21788381%2F"
       }
-    ]
+    ],
+    "passRate": "48.6%（2025年度）",
+    "applyMethod": "インターネット申込（CBT方式・通年）"
   },
   {
     "id": "toeic",
@@ -156,7 +162,8 @@ var EXAMS = [
         "label": "公式TOEIC Listening & Reading 問題集 13",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18763389%2F"
       }
-    ]
+    ],
+    "applyMethod": "インターネット申込（TOEIC申込サイトで会員登録）"
   },
   {
     "id": "kanken",
@@ -188,7 +195,9 @@ var EXAMS = [
         "label": "漢検 2級 過去問題集【公式】",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17405125%2F"
       }
-    ]
+    ],
+    "passRate": "29.8%（2026年度第1回・2級）",
+    "applyMethod": "インターネット申込（受検者マイページ）"
   },
   {
     "id": "hisho",
@@ -220,7 +229,9 @@ var EXAMS = [
         "label": "秘書検定2級 クイックマスター 改訂2版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17793806%2F"
       }
-    ]
+    ],
+    "passRate": "56.3%（第139回・2026年6月・2級）",
+    "applyMethod": "インターネット申込／郵送申込も可（CBTは専用サイトから申込）"
   },
   {
     "id": "boki",
@@ -252,7 +263,9 @@ var EXAMS = [
         "label": "合格テキスト 日商簿記2級 商業簿記 Ver.17.0（TAC）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17724794%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21141131%2F"
       }
-    ]
+    ],
+    "passRate": "ネット試験32.9%（2025年4月〜2026年3月）",
+    "applyMethod": "インターネット申込（統一試験は各地商工会議所で受付、ネット試験はCBT-Solutions）"
   },
   {
     "id": "toefl",
@@ -308,7 +321,9 @@ var EXAMS = [
         "label": "2026年度版 わかって合格る宅建士 基本テキスト（TAC）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18336729%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21698558%2F"
       }
-    ]
+    ],
+    "passRate": "18.6%（2026年度）",
+    "applyMethod": "インターネット申込または郵送"
   },
   {
     "id": "kaigo",
@@ -340,7 +355,9 @@ var EXAMS = [
         "label": "わかる！受かる！介護福祉士国家試験合格テキスト2027",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18550402%2F"
       }
-    ]
+    ],
+    "passRate": "70.1%（第38回・2025年度）",
+    "applyMethod": "インターネット申込（試験センターホームページ）"
   },
   {
     "id": "shakai",
@@ -404,7 +421,9 @@ var EXAMS = [
         "label": "2027年版 ユーキャンの保育士 速習テキスト（上）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18767480%2F"
       }
-    ]
+    ],
+    "passRate": "19.4%（2025年度）",
+    "applyMethod": "オンライン申請または郵送申請"
   },
   {
     "id": "komuin",
@@ -462,7 +481,9 @@ var EXAMS = [
         "label": "2027年度版 合格革命 行政書士 基本テキスト",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18847410%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F22126835%2F"
       }
-    ]
+    ],
+    "passRate": "14.54%（2025年度）",
+    "applyMethod": "インターネット申込または郵送"
   },
   {
     "id": "kikenbutsu",
@@ -494,7 +515,9 @@ var EXAMS = [
         "label": "乙種4類 危険物取扱者試験 合格テキスト 令和7年版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18192717%2F"
       }
-    ]
+    ],
+    "passRate": "31.9%（令和7年度）",
+    "applyMethod": "電子申請または書面申請（郵送）"
   },
   {
     "id": "eisei",
@@ -552,7 +575,9 @@ var EXAMS = [
         "label": "みんなが欲しかった！電験三種 理論の教科書＆問題集 第3版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17755845%2F"
       }
-    ]
+    ],
+    "passRate": "12.8%（令和8年度上期）",
+    "applyMethod": "インターネット申込（原則）／郵送の書面申込も可"
   },
   {
     "id": "sharoshi",
@@ -584,7 +609,9 @@ var EXAMS = [
         "label": "2026年度版 みんなが欲しかった！社労士の教科書",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18306627%2F"
       }
-    ]
+    ],
+    "passRate": "9.3%（2026年度）",
+    "applyMethod": "インターネット申込または郵送"
   },
   {
     "id": "shihoshoshi",
@@ -648,7 +675,9 @@ var EXAMS = [
         "label": "中小企業診断士 速修テキスト 企業経営理論 2026年版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18371975%2F"
       }
-    ]
+    ],
+    "passRate": "1次23.0%（令和8年度）・2次17.6%（令和7年度）",
+    "applyMethod": "インターネット申込のみ"
   },
   {
     "id": "fp2",
@@ -680,7 +709,9 @@ var EXAMS = [
         "label": "FP2級・AFP 合格のトリセツ 速習テキスト 2026-27年版（LEC）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18592289%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21923952%2F"
       }
-    ]
+    ],
+    "passRate": "学科47.18%・実技56.47%（日本FP協会、2025年10月〜2026年2月）",
+    "applyMethod": "インターネット申込（CBT方式、日本FP協会またはきんざい）"
   },
   {
     "id": "fp3",
@@ -712,7 +743,9 @@ var EXAMS = [
         "label": "FP3級 合格のトリセツ 速習テキスト 2026-27年版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18592291%2F"
       }
-    ]
+    ],
+    "passRate": "日本FP協会 学科86.45%・実技85.13%（2025年度）／きんざい 学科50.96%・実技51.68%（2025年度）",
+    "applyMethod": "Web申込のみ（CBT予約）"
   },
   {
     "id": "shobo",
@@ -770,7 +803,9 @@ var EXAMS = [
         "label": "情報処理教科書 応用情報技術者 テキスト＆問題集 2026年版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18381050%2F"
       }
-    ]
+    ],
+    "passRate": "24.5%（令和7年度秋期）",
+    "applyMethod": "インターネット申込のみ"
   },
   {
     "id": "denkikouji",
@@ -802,7 +837,9 @@ var EXAMS = [
         "label": "ぜんぶ絵で見て覚える 第2種電気工事士 学科試験 すい〜っと合格 2026年版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18437446%2F"
       }
-    ]
+    ],
+    "passRate": "学科62.2%・技能73.4%（令和8年度上期）",
+    "applyMethod": "インターネット申込（原則）／郵送の書面申込も可"
   },
   {
     "id": "shikisai",
@@ -858,7 +895,9 @@ var EXAMS = [
         "label": "改訂4版 この1冊で合格！石川達也の登録販売者 テキスト＆問題集",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18421069%2F"
       }
-    ]
+    ],
+    "passRate": "40.7%（令和7年度・全国平均）",
+    "applyMethod": "願書を郵送提出（都道府県ごとに異なる）"
   },
   {
     "id": "tsukanshi",
