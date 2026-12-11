@@ -1,8 +1,17 @@
 {
   "name": "shimekiri-sensei",
+  "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "assets": {
-    "directory": "."
-  }
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "shimekiri-db",
+      "database_id": "c90444a2-3df9-4b1e-a431-4c3e2d7d4567"
+    }
+  ]
 }
