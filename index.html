@@ -38,6 +38,7 @@
   .bookmark.saved { color: #f5a623; }
   .bm-count { color: #f5a623; font-weight: bold; font-size: 12px; }
   .next-est { color: #123a6d; font-weight: bold; margin-top: 6px; font-size: 13px; }
+  .card.past { opacity: .55; filter: grayscale(.7); }
   .days { float: right; font-size: 13px; font-weight: 700; background: #fdecea; color: #c0392b; border-radius: 999px; padding: 2px 10px; }
   .days.calm { background: #e8eef7; color: #123a6d; }
   .name { font-size: 17px; font-weight: 700; margin: 0 0 10px; }
@@ -165,7 +166,7 @@
       return 0;
     });
     wrap.innerHTML = sorted.map(function(e) {
-      return '<div class="card"'
+      return '<div class="card' + (e.deadline && new Date(e.deadline) < new Date() ? ' past' : '') + '"'
         + (e.deadline ? ' data-deadline="' + esc(e.deadline) + '"' : '')
         + ' data-id="' + esc(e.id) + '"'
         + (e.exam ? ' data-exam="' + esc(e.exam) + '"' : '')
