@@ -254,7 +254,8 @@
     document.querySelectorAll('.card').forEach(function(card) {
       var hay = (card.dataset.name + ' ' + card.textContent).toLowerCase();
       var okSearch = (!q || hay.indexOf(q) !== -1);
-      var okCat = (currentFilter === 'all' || (currentFilter === 'saved' ? savedIds.indexOf(card.dataset.id) !== -1 : currentFilter === 'past' ? (card.dataset.deadline && new Date(card.dataset.deadline) < new Date()) : card.dataset.cat === currentFilter));
+      var isPast = card.dataset.deadline && new Date(card.dataset.deadline) < new Date();
+      var okCat = (currentFilter === 'past' ? isPast : currentFilter === 'saved' ? savedIds.indexOf(card.dataset.id) !== -1 : !isPast && (currentFilter === 'all' || card.dataset.cat === currentFilter));
       if (okSearch && okCat) matched.push(card);
       card.style.display = 'none';
     });
