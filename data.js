@@ -80,7 +80,13 @@ var EXAMS = [
     "studyHours": 175,
     "studyText": "約150〜200時間",
     "salaryText": "約400〜550万円",
-    "salaryNote": "IT職での保有者の目安"
+    "salaryNote": "IT職での保有者の目安",
+    "materials": [
+      {
+        "label": "情報処理教科書 出るとこだけ！基本情報技術者 テキスト＆問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17649981%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21078618%2F"
+      }
+    ]
   },
   {
     "id": "itpassport",
@@ -106,7 +112,13 @@ var EXAMS = [
     "studyHours": 125,
     "studyText": "約100〜150時間",
     "salaryText": "約362万円",
-    "salaryNote": "関連求人の平均年収"
+    "salaryNote": "関連求人の平均年収",
+    "materials": [
+      {
+        "label": "令和8年度 いちばんやさしいITパスポート 絶対合格の教科書＋出る順問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18432510%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21788381%2F"
+      }
+    ]
   },
   {
     "id": "toeic",
@@ -210,7 +222,13 @@ var EXAMS = [
     "studyHours": 300,
     "studyText": "約250〜350時間",
     "salaryText": "約450〜490万円",
-    "salaryNote": "経理職など簿記2級保有者の目安"
+    "salaryNote": "経理職など簿記2級保有者の目安",
+    "materials": [
+      {
+        "label": "合格テキスト 日商簿記2級 商業簿記 Ver.17.0（TAC）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17724794%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21141131%2F"
+      }
+    ]
   },
   {
     "id": "toefl",
@@ -260,7 +278,13 @@ var EXAMS = [
     "studyHours": 400,
     "studyText": "約300〜500時間",
     "salaryText": "約350〜550万円",
-    "salaryNote": "不動産業界で働く宅建士の目安。資格手当は月2万〜3万円が相場"
+    "salaryNote": "不動産業界で働く宅建士の目安。資格手当は月2万〜3万円が相場",
+    "materials": [
+      {
+        "label": "2026年度版 わかって合格る宅建士 基本テキスト（TAC）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18336729%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21698558%2F"
+      }
+    ]
   },
   {
     "id": "kaigo",
@@ -390,7 +414,13 @@ var EXAMS = [
     "studyHours": 900,
     "studyText": "約800〜1,000時間",
     "salaryText": "約583万円",
-    "salaryNote": "厚生労働省job tagの平均年収。独立・勤務で個人差が大きい"
+    "salaryNote": "厚生労働省job tagの平均年収。独立・勤務で個人差が大きい",
+    "materials": [
+      {
+        "label": "2027年度版 合格革命 行政書士 基本テキスト",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18847410%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F22126835%2F"
+      }
+    ]
   },
   {
     "id": "kikenbutsu",
@@ -572,7 +602,13 @@ var EXAMS = [
     "studyHours": 225,
     "studyText": "約150〜300時間",
     "salaryText": "約450〜500万円",
-    "salaryNote": "金融・保険・不動産業界で活躍する場合の目安"
+    "salaryNote": "金融・保険・不動産業界で活躍する場合の目安",
+    "materials": [
+      {
+        "label": "FP2級・AFP 合格のトリセツ 速習テキスト 2026-27年版（LEC）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18592289%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21923952%2F"
+      }
+    ]
   },
   {
     "id": "fp3",
