@@ -1,4 +1,4 @@
-// シメキリ先生 試験データ（最終更新: 2026-12-11）
+// シメキリ先生 試験データ（最終更新: 2026-12-12）
 // 追加・修正はこのファイルだけ編集すればOK。index.htmlは触らない。
 // cat: eigo=英語系 / it=IT系 / kaikei=会計・金融系 / fudosan=不動産・建築系 / sonota=教養・その他
 // deadline: 申込締切の日時（カウントダウン用）。なければ ""
@@ -289,7 +289,13 @@ var EXAMS = [
     "srcUrl": "https://www.shiken-techo.com/exams/toefl-ibt",
     "srcLabel": "受験料・申込ページ",
     "studyHours": 550,
-    "studyText": "約400〜700時間（80点目標）"
+    "studyText": "約400〜700時間（80点目標）",
+    "materials": [
+      {
+        "label": "TOEFL iBT公式総合対策（旺文社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18576888%2F"
+      }
+    ]
   },
   {
     "id": "takken",
@@ -449,7 +455,13 @@ var EXAMS = [
     "studyHours": 1000,
     "studyText": "約800〜1,200時間",
     "salaryText": "約690〜739万円",
-    "salaryNote": "国家公務員・行政職全体の平均年間給与の目安（平均年齢約42歳前後）。初任給ではなく、年齢・手当・俸給改定で変わる"
+    "salaryNote": "国家公務員・行政職全体の平均年間給与の目安（平均年齢約42歳前後）。初任給ではなく、年齢・手当・俸給改定で変わる",
+    "materials": [
+      {
+        "label": "2027年度版 国家一般職［大卒］基礎能力・専門試験 過去問500（実務教育出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18371561%2F"
+      }
+    ]
   },
   {
     "id": "gyosei",
@@ -543,7 +555,13 @@ var EXAMS = [
     "studyHours": 150,
     "studyText": "約100〜200時間（第一種）",
     "salaryText": "約450〜600万円",
-    "salaryNote": "安全衛生部門等で勤務した場合の目安"
+    "salaryNote": "安全衛生部門等で勤務した場合の目安",
+    "materials": [
+      {
+        "label": "改訂3版 この1冊で合格！ 村中一英の第1種衛生管理者 テキスト＆問題集（KADOKAWA）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18459384%2F"
+      }
+    ]
   },
   {
     "id": "denken",
@@ -771,7 +789,13 @@ var EXAMS = [
     "studyHours": 60,
     "studyText": "約40〜80時間",
     "salaryText": "約350〜450万円",
-    "salaryNote": "消防設備の工事・整備・点検業務で勤務した場合の相場"
+    "salaryNote": "消防設備の工事・整備・点検業務で勤務した場合の相場",
+    "materials": [
+      {
+        "label": "ラクラクわかる！ 6類消防設備士 集中ゼミ（改訂4版）（オーム社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18699470%2F"
+      }
+    ]
   },
   {
     "id": "oyo",
@@ -1043,7 +1067,13 @@ var EXAMS = [
     "srcUrl": "https://manabi-terrace.com/toeic-sw-2027-nittei-moushikomi-jukenryou-shutsudai-keishiki-lr-chigai/",
     "srcLabel": "日程ページ",
     "studyHours": 45,
-    "studyText": "約30〜60時間（1日1時間×1〜2か月換算）"
+    "studyText": "約30〜60時間（1日1時間×1〜2か月換算）",
+    "materials": [
+      {
+        "label": "改訂版 はじめてのTOEIC S&Wテスト 完全攻略（アルク）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17638471%2F"
+      }
+    ]
   },
   {
     "id": "chizai",
@@ -1067,7 +1097,13 @@ var EXAMS = [
     "srcUrl": "https://www.shiken-techo.com/fields/horitsu",
     "srcLabel": "日程ページ",
     "studyHours": 150,
-    "studyText": "約30〜60時間（3級）／約100〜200時間（2級）"
+    "studyText": "約30〜60時間（3級）／約100〜200時間（2級）",
+    "materials": [
+      {
+        "label": "CBT模擬試験付き 2025〜2026年版 知的財産管理技能検定®3級 テキスト&過去問題集（秀和システム）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18122047%2F"
+      }
+    ]
   },
   {
     "id": "sekaiisan",
@@ -1091,7 +1127,13 @@ var EXAMS = [
     "srcUrl": "https://manabi-terrace.com/sekai-isan-kentei-3kyu-dokugaku-2027-nittei-goukakuritsu-benkyoujikan-text-cbt/",
     "srcLabel": "日程ページ",
     "studyHours": 55,
-    "studyText": "約20〜40時間（3級）／約40〜70時間（2級）"
+    "studyText": "約20〜40時間（3級）／約40〜70時間（2級）",
+    "materials": [
+      {
+        "label": "くわしく学ぶ世界遺産300＜第6版＞ 世界遺産検定2級公式テキスト（マイナビ出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18132521%2F"
+      }
+    ]
   },
   {
     "id": "nenkin",
@@ -1115,7 +1157,13 @@ var EXAMS = [
     "srcUrl": "https://piyopass.com/blog/ginkogyomu-nenkin-3kyu-toha",
     "srcLabel": "日程ページ",
     "studyHours": 80,
-    "studyText": "約60〜100時間"
+    "studyText": "約60〜100時間",
+    "materials": [
+      {
+        "label": "公式テキスト 年金アドバイザー3級 2026年度受験用（経済法令研究会）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18612315%2F"
+      }
+    ]
   },
   {
     "id": "bizhou",
@@ -1163,7 +1211,13 @@ var EXAMS = [
     "srcUrl": "https://atsoho.com/blog/eco-exam-skills",
     "srcLabel": "日程ページ",
     "studyHours": 40,
-    "studyText": "約30〜50時間"
+    "studyText": "約30〜50時間",
+    "materials": [
+      {
+        "label": "環境社会教科書 eco検定 テキスト＆問題集 改訂10版公式テキスト対応版（翔泳社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18182744%2F"
+      }
+    ]
   },
   {
     "id": "ryoko",
@@ -1243,7 +1297,11 @@ var EXAMS = [
     "fee": "未発表",
     "detail": "教員免許状の所有または取得見込みが必要です。",
     "srcUrl": "https://ronsaku-ai.jp/column/tokyo-teacher-exam",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "東京都公立学校教員採用ポータルサイトでマイページ登録し、受験申込期間中にオンラインで申し込みます。受験票もマイページからダウンロードして印刷します。",
+    "passRate": "約51.1%（令和8年度実施・令和9年度採用、受験者8,966人中名簿登載者4,586人、受験倍率2.0倍）",
+    "studyHours": 600,
+    "studyText": "教職教養・専門教養・論文・面接対策を含め600時間以上が目安とされ、校種・教科や既有の専門知識により大きく変わります。"
   },
   {
     "id": "sougoushoku",
@@ -1265,7 +1323,11 @@ var EXAMS = [
     "fee": "無料",
     "detail": "教養区分は秋にも実施されます。",
     "srcUrl": "https://komuin-buddy.co.jp/kokka-sougoushoku/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "人事院の国家公務員試験採用情報NAVI等から、申込受付期間中にインターネットで申し込みます。区分により春試験と秋の教養区分があります。",
+    "passRate": "約20.3%（2026年度春試験、第1次試験受験者9,940人中最終合格者2,021人）",
+    "studyHours": 1500,
+    "studyText": "春試験の専門区分では1,500時間以上、教養区分では1,000〜1,500時間が目安とされ、専門科目の既習状況により変わります。"
   },
   {
     "id": "zeirishi",
@@ -1287,7 +1349,13 @@ var EXAMS = [
     "fee": "1科目4,000円〜5科目10,000円",
     "detail": "科目合格制で1科目ずつ受験できます。",
     "srcUrl": "https://www.alc.co.jp/license/zeirishi/nanido/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "税理士試験WEB申請オフィシャルサイトからオンラインで申し込むか、受験地を管轄する国税局等へ申込書類を郵送します。直接持参による申込みは受理されません。",
+    "passRate": "21.6%（令和7年度、受験者36,320人中1科目以上合格者7,847人。5科目到達者は527人で受験者の約1.5%）",
+    "salaryNote": "厚生労働省「令和7年賃金構造基本統計調査」の「公認会計士，税理士」区分（税理士単体ではない）をもとにした勤務者ベースの推計",
+    "salaryText": "約811万円",
+    "studyHours": 4000,
+    "studyText": "5科目合格まで合計2,000〜6,000時間、平均約4,000時間が目安とされ、選択科目や簿記の基礎により数年かかることが一般的です。"
   },
   {
     "id": "kaikeishi",
@@ -1309,7 +1377,13 @@ var EXAMS = [
     "fee": "19,500円",
     "detail": "第I回短答式は2026年12月13日に実施済みです。",
     "srcUrl": "https://cpa-net.jp/blog/cpa-test/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "公認会計士・監査審査会のインターネット出願サイトからオンラインのみで出願します。受験案内の冊子配布や郵送請求はありません。",
+    "passRate": "7.4%（令和8年、出願者22,657人中合格者1,687人）",
+    "salaryNote": "厚生労働省「令和7年賃金構造基本統計調査」の「公認会計士，税理士」区分（公認会計士単体ではない）をもとにした勤務者ベースの推計",
+    "salaryText": "約811万円",
+    "studyHours": 4000,
+    "studyText": "短答式・論文式を通じ3,000〜5,000時間が目安とされ、会計・簿記の基礎や学習に充てられる時間により変わります。"
   },
   {
     "id": "shihoshiken",
@@ -1331,7 +1405,13 @@ var EXAMS = [
     "fee": "電子出願31,000円・郵送出願32,000円",
     "detail": "受験資格（法科大学院修了・予備試験合格等）が必要です。",
     "srcUrl": "https://shihousiken-5kakuproject.com/shihoushiken-nittei/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "マイナポータルを利用する電子出願、または受験願書を取り寄せて司法試験委員会へ郵送する郵送出願のいずれかで申し込みます。電子出願には有効な電子証明書付きマイナンバーカードが必要です。",
+    "passRate": "41.2%（令和8年、受験者3,871人中合格者1,595人。ただし受験資格取得者に限った合格率です）",
+    "salaryNote": "厚生労働省「令和7年賃金構造基本統計調査」の「法務従事者」区分（弁護士単体ではなく弁護士等を含む）をもとにした勤務者ベースの推計",
+    "salaryText": "約981万円",
+    "studyHours": 5000,
+    "studyText": "予備試験または法科大学院での学習を含め約3,000〜8,000時間が目安とされ、法律の既習状況や受験ルートにより大きく変わります。"
   },
   {
     "id": "yobishiken",
@@ -1353,7 +1433,11 @@ var EXAMS = [
     "fee": "電子出願20,000円・郵送出願21,000円",
     "detail": "受験資格の制限はなく誰でも受験できます。",
     "srcUrl": "https://www.agaroot.jp/shiho/column/yobi-application/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "法務省の受験案内を確認し、令和8年からはマイナポータルによる電子出願、または受験願書を取り寄せて司法試験委員会へ送る郵送出願で申し込みます。電子出願には有効な電子証明書のあるマイナンバーカードが必要です。",
+    "passRate": "約3.6%（令和7年、短答式受験者12,432人に対して最終合格者452人）",
+    "studyHours": 4000,
+    "studyText": "法律初学者が予備試験合格を目指す場合、一般に3,000〜5,000時間程度が目安とされ、既習状況により大きく変わります。"
   },
   {
     "id": "benrishi",
@@ -1375,7 +1459,11 @@ var EXAMS = [
     "fee": "12,000円（特許印紙）",
     "detail": "",
     "srcUrl": "https://www.agaroot.jp/benri/column/exam/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "特許庁・各経済産業局・日本弁理士会の窓口、郵送請求、またはインターネット請求で受験願書を入手します。受験手数料12,000円分の特許印紙を貼り、受付期間内に工業所有権審議会会長宛てに郵送して申し込みます。",
+    "passRate": "6.6%（令和8年度、受験者3,191人に対して最終合格者211人）",
+    "studyHours": 2500,
+    "studyText": "初学者から合格まで一般に2,000〜3,000時間程度が目安とされ、理工系・法律系の既習状況や論文対策の進み具合で変わります。"
   },
   {
     "id": "kanteishi",
@@ -1397,7 +1485,11 @@ var EXAMS = [
     "fee": "電子申請12,800円・書面申請13,000円",
     "detail": "",
     "srcUrl": "https://www.agaroot.jp/kanteishi/column/exam-outline/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "e-Gov電子申請による電子申請、または受験願書を入手して国土交通省へ送る書面申請（郵送）で申し込みます。受付期間や提出先は当該年の受験案内で確認してください。",
+    "passRate": "短答式37.4%・論文式17.6%（令和8年、国土交通省発表。両段階を通算した最終合格率は公表されていません）",
+    "studyHours": 2500,
+    "studyText": "短答式と論文式の両方に合格するまで一般に2,000〜3,000時間程度が目安とされ、民法・経済学・会計学などの既習状況で変わります。"
   },
   {
     "id": "chosashi",
@@ -1419,7 +1511,11 @@ var EXAMS = [
     "fee": "8,300円",
     "detail": "",
     "srcUrl": "https://gyosyo-fastpass.com/chosashi/shiken/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "全国の法務局・地方法務局総務課の窓口、または郵送請求で受験申請書一式を入手します。受験手数料8,300円分の収入印紙と写真を貼り、受験地の法務局等へ持参するか、書留郵便で送って申し込みます。",
+    "passRate": "約10.1%（令和7年度、受験者4,824人に対して最終合格者489人。法務省公表の人数から算出）",
+    "studyHours": 1250,
+    "studyText": "合格までに1,000〜1,500時間程度が一般的な目安とされ、測量・数学や登記法の既習状況、記述式（作図）の習熟度で変わります。"
   },
   {
     "id": "sokuryo",
@@ -1441,7 +1537,13 @@ var EXAMS = [
     "fee": "測量士補2,850円（電子申請2,800円）・測量士4,250円",
     "detail": "",
     "srcUrl": "https://license-shift.com/sokuryoshiho-shiken-nittei-2027/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "applyMethod": "国土地理院へのオンライン電子申請、または受験願書を国土地理院・地方測量部・都道府県の土木関係部局などで入手して国土地理院へ郵送する方法で申し込みます。",
+    "passRate": "測量士24.2%・測量士補44.4%（令和8年、国土地理院発表）",
+    "salaryNote": "厚生労働省「令和7年賃金構造基本統計調査」の職種「測量技術者」の推定年収。測量士・測量士補の資格保有者だけの平均ではありません",
+    "salaryText": "約543万円",
+    "studyHours": 300,
+    "studyText": "測量士は300〜500時間程度、測量士補は100〜200時間程度が目安とされ、数学や測量の既習状況で変わります（数値は測量士を基準とした目安です）。"
   },
   {
     "id": "kenchiku1",
@@ -3818,5 +3920,401 @@ var EXAMS = [
     "detail": "連結財務諸表やキャッシュフローなど、財務諸表を読み解き分析する力を問う大阪商工会議所主催の検定です。",
     "srcUrl": "https://sala-money.com/business-kaikei-exam-date/",
     "srcLabel": "日程ページ（サラリーマンのための資格試験情報）"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "2026-11-30T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受付は2026年11月2日〜11月30日。郵送は11月30日までの消印有効、持参は平日9時〜12時・13時〜17時。",
+      "value": "2026年11月30日（第121回・受付終了）"
+    },
+    "detail": "医師免許取得のための国家試験で、臨床上必要な医学及び公衆衛生に関する知識・技能が問われます。受験には医学の正規課程卒業等の資格が必要です。",
+    "exam": "2027-02-06",
+    "examBox": {
+      "label": "試験日",
+      "note": "合格発表は2027年3月16日午後2時。",
+      "value": "2027年2月6日・7日（第121回）"
+    },
+    "fee": "15,300円",
+    "id": "ishi-kokka-shiken",
+    "name": "医師国家試験",
+    "search": "医師国家試験 医師 国試 第121回",
+    "srcLabel": "厚生労働省「医師国家試験の施行について」",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/ishi/"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "2026-11-30T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受付は2026年11月2日〜11月30日。郵送は11月30日までの消印有効、持参は平日9時〜12時・13時〜17時。",
+      "value": "2026年11月30日（第120回・受付終了）"
+    },
+    "detail": "歯科医師免許取得のための国家試験で、臨床上必要な歯科医学及び口腔衛生に関する知識・技能が問われます。受験には歯学の正規課程卒業等の資格が必要です。",
+    "exam": "2027-01-30",
+    "examBox": {
+      "label": "試験日",
+      "note": "合格発表は2027年3月16日午後2時。",
+      "value": "2027年1月30日・31日（第120回）"
+    },
+    "fee": "18,900円",
+    "id": "shika-ishi-kokka-shiken",
+    "name": "歯科医師国家試験",
+    "search": "歯科医師国家試験 歯科医師 国試 第120回",
+    "srcLabel": "厚生労働省「歯科医師国家試験の施行について」",
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikaishi/"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "2026-12-31T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "願書受付は2026年12月14日〜12月31日で、12月31日までの通信日付印があるものに限り受け付けます。",
+      "value": "2026年12月31日（第78回）"
+    },
+    "detail": "獣医師免許取得のための国家試験で、必須・学説・実地の各試験で獣医学全般が出題されます。受験には大学の獣医学課程卒業等の資格が必要です。",
+    "exam": "2027-02-16",
+    "examBox": {
+      "label": "試験日",
+      "note": "合格発表は2027年3月11日午前10時。",
+      "value": "2027年2月16日・17日（第78回）"
+    },
+    "fee": "13,900円",
+    "id": "jui-kokka-shiken",
+    "name": "獣医師国家試験",
+    "search": "獣医師国家試験 獣医師 国試 第78回",
+    "srcLabel": "農林水産省「第78回獣医師国家試験の細目」",
+    "srcUrl": "https://www.maff.go.jp/j/syouan/tikusui/zyui/shiken/attach/pdf/shiken-150.pdf"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "CBT方式で、受付は希望する試験日の60日前から開始。オンライン出願です。",
+      "value": "通年受付（単一の締切なし）"
+    },
+    "detail": "日本語教師に必要な基礎的な知識・能力を検定する試験で、受験資格に制限はありません。国家資格である登録日本語教員のための試験ではない点に注意が必要です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "初回は2026年12月1日で、全国47都道府県のテストセンターで受験できます。例年10月の紙試験ではありません。",
+      "value": "通年実施（CBT方式）"
+    },
+    "fee": "13,000円（税込）",
+    "id": "nihongo-kyoiku-noryoku-kentei",
+    "name": "日本語教育能力検定試験",
+    "search": "日本語教育能力検定試験 日本語教師 JEES CBT",
+    "srcLabel": "日本国際教育支援協会「日本語教育能力検定試験（CBT）実施要項」",
+    "srcUrl": "https://www.jees.or.jp/wp-content/uploads/2026/07/R8jisshiyoko.pdf"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2027年度の日程は公式ページで未発表のため、例年の受付時期のみ記載しています。Web申請です。",
+      "value": "未発表（例年7月〜8月末）"
+    },
+    "detail": "消費生活相談員資格試験を兼ねて実施される試験で、合格すると消費生活相談員資格を取得し、登録申請により消費生活アドバイザー資格も取得できます。受験資格に制限はありません。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "第1次試験は例年10月の土日のうち4日程から選択するCBT方式、第2次試験は論文・面接です。",
+      "value": "未発表（例年第1次は10月、第2次は11月下旬〜12月上旬）"
+    },
+    "fee": "16,500円（第1次試験免除は13,200円）",
+    "id": "shohi-seikatsu-adviser",
+    "name": "消費生活アドバイザー試験",
+    "search": "消費生活アドバイザー 消費生活相談員 日本産業協会",
+    "srcLabel": "日本産業協会「消費生活アドバイザー試験」",
+    "srcUrl": "https://www.nissankyo.or.jp/adviser/siken/about-test.html"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "次回日程は公式確認できず。年2回の定期試験で、例年5月・11月実施です。",
+      "value": "未発表（例年2月・8月頃）"
+    },
+    "detail": "アナログ・デジタル両方の伝送路設備に端末設備等を接続する工事を実施・監督できる国家資格です。総合通信は年2回の定期試験で実施されます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度は5月24日・11月22日でした。次回は公式公示を確認してください。",
+      "value": "未発表（例年5月・11月）"
+    },
+    "fee": "14,600円",
+    "id": "kouji-tanninsha-sougou",
+    "name": "工事担任者 総合通信",
+    "search": "工事担任者 総合通信 工担",
+    "srcLabel": "日本データ通信協会 電気通信国家試験センター",
+    "srcUrl": "https://www.dekyo.or.jp/shiken/"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2026-12-20T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "令和9年2月期の受付は2026年12月1日〜12月20日です。",
+      "value": "2026年12月20日"
+    },
+    "detail": "携帯電話基地局などの多重無線設備の技術操作に必要な無線従事者の国家資格です。国家試験は年3回、決まった日に実施されます。",
+    "exam": "2027-02-10",
+    "examBox": {
+      "label": "試験日",
+      "note": "年3回（6月・10月・2月期）実施される筆記試験です。",
+      "value": "2027年2月10日"
+    },
+    "fee": "7,200円（払込手数料220円別）",
+    "id": "rikujou-tokushu-musen-1",
+    "name": "第一級陸上特殊無線技士",
+    "search": "第一級陸上特殊無線技士 一陸特 1陸特",
+    "srcLabel": "日本無線協会 令和8年度国家試験スケジュール",
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "国家試験は各地で随時実施され、申込締切は希望する試験日・試験地ごとに確認が必要です。",
+      "value": "随時（試験地ごとに異なる）"
+    },
+    "detail": "総トン数20トン未満の小型船舶を、陸から5海里以内の水域などで操縦できる国家資格です。国家試験は指定試験機関が各地で随時実施しています。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "身体検査・学科試験・実技試験があり、実施日は試験地ごとに異なります。",
+      "value": "随時（各地で実施）"
+    },
+    "fee": "30,300円（身体検査4,250円・学科4,850円・実技21,200円）",
+    "id": "kogata-senpaku-2",
+    "name": "2級小型船舶操縦士",
+    "search": "2級小型船舶操縦士 二級小型船舶免許 船舶免許",
+    "srcLabel": "国土交通省 小型船舶操縦士 試験の概要",
+    "srcUrl": "https://www.mlit.go.jp/maritime/maritime_mn10_000005.html"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-01-20T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "令和8年度第2回の申請受付は2026年12月14日〜2027年1月20日で、インターネット申請のみです。",
+      "value": "2027年1月20日"
+    },
+    "detail": "貨物自動車運送事業の営業所で運行管理者として選任されるために必要な国家試験です。受験には実務経験1年以上または基礎講習修了などが必要です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "CBT期間内に会場と日時を選んで受験します。",
+      "value": "2027年2月20日〜3月20日（CBT）"
+    },
+    "fee": "6,660円（受験手数料6,000円＋システム利用料660円・新規受験）",
+    "id": "unkan-kanrisha-kamotsu",
+    "name": "運行管理者試験（貨物）",
+    "search": "運行管理者試験 貨物 運行管理者",
+    "srcLabel": "運行管理者試験センター",
+    "srcUrl": "https://www.unkan.or.jp/"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "次回日程は未発表です。令和8年度の電子申請は8月17日〜9月2日でした。",
+      "value": "未発表（例年8月〜9月頃）"
+    },
+    "detail": "高圧ガス製造事業所で保安主任者・保安係員などに選任されるための国家資格で、機械に関する保安管理技術と機械工学が中心に出題されます。受験資格に学歴・経験の制限はありません。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回、例年11月に実施されます。令和8年度は11月8日でした。",
+      "value": "未発表（例年11月）"
+    },
+    "fee": "11,100円（令和8年度・電子申請）",
+    "id": "kouatsu-gas-otsu-kikai",
+    "name": "高圧ガス製造保安責任者 乙種機械",
+    "search": "高圧ガス製造保安責任者 乙種機械 高圧ガス 乙機",
+    "srcLabel": "高圧ガス保安協会 令和8年度受験案内書",
+    "srcUrl": "https://www.khk.or.jp/Portals/0/khk/exam/2026/R8FY_exam_seizouhanbai_%20rev.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "令和9年度日程は令和9年4月以降に発表予定。令和8年度は5月1日〜5月19日受付",
+      "value": "未発表（例年5月頃・見込み）"
+    },
+    "detail": "毒物・劇物を扱う事業所の取扱責任者になるための試験で、一般・農業用品目・特定品目の種別があります。東京都では年1回実施されます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回実施。令和8年度は2026年7月12日実施",
+      "value": "未発表（例年7月頃・見込み）"
+    },
+    "fee": "12,900円（令和8年度）",
+    "id": "dokugeki-tokyo",
+    "name": "毒物劇物取扱者試験（東京都）",
+    "search": "毒物劇物取扱者 試験 東京都 毒劇物",
+    "srcLabel": "東京都保健医療局 毒物劇物取扱者試験",
+    "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/anzen/iyaku/sonota/d_g/shiken"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "令和8年度は7月1日〜8月6日受付。次回日程は未発表",
+      "value": "未発表（例年8月上旬頃・見込み）"
+    },
+    "detail": "浄化槽の保守点検業務に従事する浄化槽管理士の国家試験です。学歴・実務経験は問われません。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度は2026年10月25日実施",
+      "value": "未発表（例年10月頃・見込み）"
+    },
+    "fee": "23,600円（非課税・令和8年度）",
+    "id": "jokaso-kanrishi",
+    "name": "浄化槽管理士試験",
+    "search": "浄化槽管理士 試験",
+    "srcLabel": "日本環境整備教育センター 浄化槽管理士試験のご案内",
+    "srcUrl": "https://www.jeces.or.jp/pages/154/"
+  },
+  {
+    "cat": "it",
+    "deadline": "2027-01-12T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "令和8年度第4回。受検申請期間は2026年12月25日〜2027年1月12日、郵送は最終日消印有効",
+      "value": "2027年1月12日（火）"
+    },
+    "detail": "ウェブ作成・運営に関する知識と技能を問う国家検定の3級です。学科試験と実技試験があります。",
+    "exam": "2027-02-21",
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度第4回。学科・実技を実施",
+      "value": "2027年2月21日（日）"
+    },
+    "fee": "公式サイトで確認",
+    "id": "webdesign-ginou-3",
+    "name": "ウェブデザイン技能検定 3級",
+    "search": "ウェブデザイン技能検定 3級 Webデザイン",
+    "srcLabel": "ウェブデザイン技能検定 受検申請の流れ",
+    "srcUrl": "https://www.webdesign.gr.jp/application/flow/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "通年受験。全国のオデッセイコミュニケーションズCBTテストセンターで申込",
+      "value": "随時（CBT）"
+    },
+    "detail": "Pythonの文法基礎を問う認定試験です。主教材は『Pythonチュートリアル』で、CBT方式で通年受験できます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "受験日は通年。40問・60分、合格ラインは正答率70％",
+      "value": "随時（CBT）"
+    },
+    "fee": "10,000円（税別）、学割5,000円（税別）",
+    "id": "python3-kiso",
+    "name": "Python3エンジニア認定基礎試験",
+    "search": "Python3 エンジニア認定 基礎試験 Python",
+    "srcLabel": "Pythonエンジニア育成推進協会 Python基礎試験",
+    "srcUrl": "https://www.pythonic-exam.com/exam/basic"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "Pearson VUEテストセンターまたはオンライン監督付き試験を予約して受験",
+      "value": "随時"
+    },
+    "detail": "コストとパフォーマンスを最適化したAWSソリューション設計の知識・スキルを検証するAssociate区分の認定試験です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "130分・65問。予約した日時に受験",
+      "value": "随時"
+    },
+    "fee": "150 USD（税の扱いは公式サイトで確認）",
+    "id": "aws-saa-c03",
+    "name": "AWS認定ソリューションアーキテクト アソシエイト (SAA-C03)",
+    "search": "AWS SAA ソリューションアーキテクト アソシエイト SAA-C03",
+    "srcLabel": "AWS Certified Solutions Architect - Associate 公式",
+    "srcUrl": "https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "SE 17対応試験は2027年2月28日配信終了予定",
+      "value": "随時（CBT）"
+    },
+    "detail": "Java SE 17の基本文法やオブジェクト指向など、開発初心者に必要なプログラミング知識を問うOracle認定資格です。対象試験はJava SE 17 Programmer I（1Z0-825-JPN）です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2027年2月28日までに受験。後継のSE 25対応試験も開始済み",
+      "value": "随時（CBT）"
+    },
+    "fee": "48,593円（税込・監督付き試験）",
+    "id": "oracle-java-silver-se17",
+    "name": "Oracle Certified Java Programmer, Silver SE 17",
+    "search": "Java Silver SE17 OCJP 1Z0-825-JPN",
+    "srcLabel": "Oracle University 新着ニュース",
+    "srcUrl": "https://www.oracle.com/jp/education/news/"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "2027-01-01T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "次回在宅試験（紙試験）の申込期間は2026年10月2日〜2027年1月1日。インターネット受験は随時",
+      "value": "2027年1月1日"
+    },
+    "detail": "調剤薬局での受付対応、処方せんの点検、調剤報酬請求（レセプト）の作成に必要な知識とスキルを証明する資格です。在宅の紙試験とインターネット受験から選べます。",
+    "exam": "2027-01-24",
+    "examBox": {
+      "label": "試験日",
+      "note": "次回在宅試験（紙試験）。インターネット受験は好きな時に受験可能",
+      "value": "2027年1月24日（日）"
+    },
+    "fee": "6,500円（税込）",
+    "id": "chozai-jimu-kanrishi",
+    "name": "調剤事務管理士技能認定試験",
+    "search": "調剤事務管理士 JSMA 技能認定振興協会",
+    "srcLabel": "技能認定振興協会（JSMA）公式",
+    "srcUrl": "https://www.ginou.co.jp/qualifications/chozai-jimu.html"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "2027-01-18T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "第69回は団体受験のみ（2級・3級）。申込受付は2026年12月7日〜2027年1月18日",
+      "value": "2027年1月18日"
+    },
+    "detail": "サービス業務に対する心構え、対人心理の理解、応対の技術、言葉づかい、態度・振る舞いなどを審査する検定です。次回の第69回は2級・3級の団体受験のみ実施されます。",
+    "exam": "2027-02-14",
+    "examBox": {
+      "label": "試験日",
+      "note": "第69回・団体受験のみ（2級・3級）。個人受験は対象外",
+      "value": "2027年2月14日（日）"
+    },
+    "fee": "2級5,200円／3級3,800円",
+    "id": "service-setsugu-kentei",
+    "name": "サービス接遇検定",
+    "search": "サービス接遇検定 実務技能検定協会 第69回",
+    "srcLabel": "実務技能検定協会 公式受験要項",
+    "srcUrl": "https://jitsumu-ginou-kentei.jp/SV/guide"
   }
 ];
