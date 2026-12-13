@@ -1,8 +1,3 @@
-// シメキリ先生 試験データ（最終更新: 2026-12-12）
-// 追加・修正はこのファイルだけ編集すればOK。index.htmlは触らない。
-// cat: eigo=英語系 / it=IT系 / kaikei=会計・金融系 / fudosan=不動産・建築系 / sonota=教養・その他
-// deadline: 申込締切の日時（カウントダウン用）。なければ ""
-// exam: 試験日（試験まで○日・並び替え用）。なければ ""
 var EXAMS = [
   {
     "id": "fp1",
@@ -1565,7 +1560,17 @@ var EXAMS = [
     "fee": "17,000円",
     "detail": "学歴・二級建築士等の受験資格が必要です。",
     "srcUrl": "https://www.tac-school.co.jp/kouza_kenchiku/kenchiku_sk_exam.html",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 1250,
+    "studyText": "約1,000〜1,500時間（学科＋設計製図。予備校により700時間程度とする目安もあり）",
+    "passRate": "令和7年 総合11.4%（学科16.5%・設計製図35.0%）",
+    "applyMethod": "公益財団法人建築技術教育普及センターのインターネット申込（例年4月上旬〜中旬。学歴で受験する場合は卒業証明書等の書類提出が必要）",
+    "materials": [
+      {
+        "label": "ラクラク突破の1級建築士スピード学習帳2027",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18834927%2F"
+      }
+    ]
   },
   {
     "id": "kenchiku2",
@@ -1587,7 +1592,17 @@ var EXAMS = [
     "fee": "18,500円",
     "detail": "",
     "srcUrl": "https://www.tac-school.co.jp/kouza_kenchiku/kenchiku_sk_exam2.html",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 850,
+    "studyText": "約700〜1,000時間（学科500〜700時間＋設計製図200〜300時間）",
+    "passRate": "令和8年 総合23.9%（学科42.5%・設計製図47.6%）",
+    "applyMethod": "公益財団法人建築技術教育普及センターのインターネット申込のみ（例年4月上旬〜中旬）",
+    "materials": [
+      {
+        "label": "2027年度版 わかって合格（うか）る二級建築士 基本テキスト",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18804363%2F"
+      }
+    ]
   },
   {
     "id": "doboku1",
@@ -1609,7 +1624,17 @@ var EXAMS = [
     "fee": "第一次・第二次各12,000円",
     "detail": "第二次検定には実務経験等の受検資格が必要です。",
     "srcUrl": "https://shikaku-no-chizu.pages.dev/blog/doboku-sekou-kanri-1kyu/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 550,
+    "studyText": "約450〜650時間（初学者目安）",
+    "passRate": "令和6年度 第一次検定44.4%・第二次検定41.2%",
+    "applyMethod": "一般財団法人全国建設研修センターへ申込。新受検資格はインターネット申込のみ、旧受検資格は書面申込も可（例年3月下旬〜4月上旬）",
+    "materials": [
+      {
+        "label": "1級土木施工管理技術検定 第1次検定 2025年版 （図解でよくわかる）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18069517%2F"
+      }
+    ]
   },
   {
     "id": "kenchiku-seko1",
@@ -1631,7 +1656,15 @@ var EXAMS = [
     "fee": "第一次・第二次各12,300円",
     "detail": "第二次検定には実務経験等の受検資格が必要です。",
     "srcUrl": "https://www.shiken-techo.com/exams/ex-t12",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "passRate": "令和7年度 第一次検定48.5%・第二次検定39.0%",
+    "applyMethod": "一般財団法人建設業振興基金へ申込。第一次のみ・新受検資格はインターネット申請のみ、旧受検資格の新規は願書による書面申請（例年2月中旬〜下旬、第一次のみは4月上旬まで）",
+    "materials": [
+      {
+        "label": "2027年度版 わかって合格（うか）る1級建築施工管理技士 一次検定8年過去問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18804360%2F"
+      }
+    ]
   },
   {
     "id": "boiler2",
@@ -1653,7 +1686,17 @@ var EXAMS = [
     "fee": "8,800円",
     "detail": "免許取得には別途ボイラー実技講習の修了等が必要です。",
     "srcUrl": "https://www.shiken-techo.com/exams/e42",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 150,
+    "studyText": "約100〜200時間（初めて学ぶ場合の目安）",
+    "passRate": "令和7年度 学科52.9%（受験者21,349人・合格者11,303人）",
+    "applyMethod": "公益財団法人安全衛生技術試験協会へオンライン申請（試験日の2か月前〜14日前）または書面を郵送",
+    "materials": [
+      {
+        "label": "詳解 2級ボイラー技士 過去6回問題集 '26年版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18471021%2F"
+      }
+    ]
   },
   {
     "id": "chorishi-tokyo",
@@ -1675,7 +1718,17 @@ var EXAMS = [
     "fee": "6,400円（東京都・2026年度）",
     "detail": "飲食店等での調理業務の実務経験が必要です。",
     "srcUrl": "https://itamae.fun/chorishi-shiken-nittei-todofuken/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 40,
+    "studyText": "約20〜60時間",
+    "passRate": "令和6年度 東京都68.8%（全国平均は令和7年度60.4%）",
+    "applyMethod": "願書を都内保健所等で入手し、公益社団法人調理技術技能センターへ簡易書留で郵送（東京都・例年5月上旬〜6月上旬、当日消印有効）",
+    "materials": [
+      {
+        "label": "調理師試験 過去問題集 '26年版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18463459%2F"
+      }
+    ]
   },
   {
     "id": "biyoshi",
@@ -1697,7 +1750,15 @@ var EXAMS = [
     "fee": "実技・筆記両方で34,700円",
     "detail": "美容師養成施設の修了が必要です。",
     "srcUrl": "https://koeba.jp/salon/column/biyoushi-naru/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "passRate": "第53回（令和7年度）87.0%、第54回（令和8年度）64.9%（回により受験者層が異なり差が大きい）",
+    "applyMethod": "公益財団法人理容師美容師試験研修センターへ受験申込（オンライン申請／願書郵送。卒業見込み者は卒業証明書等の提出期限あり）。受験には指定養成施設の修了（昼間・夜間2年以上、通信3年以上）が必要",
+    "materials": [
+      {
+        "label": "2026-2027年版 美容師国家試験過去問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18368464%2F"
+      }
+    ]
   },
   {
     "id": "kanri-eiyoshi",
@@ -1719,7 +1780,17 @@ var EXAMS = [
     "fee": "6,800円",
     "detail": "養成施設の卒業または栄養士としての実務経験が必要です。",
     "srcUrl": "https://bestcalendar.jp/guides/kurashi/kanri-eiyoshi-kokushi",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 900,
+    "studyText": "約800〜1,000時間",
+    "passRate": "第40回（令和8年）47.6%（管理栄養士養成課程新卒79.3%）／第39回（令和7年）48.1%",
+    "applyMethod": "受験願書等を管理栄養士国家試験運営本部事務所へ原則郵送（書留）（例年11月上旬〜12月上旬、消印有効）。受験手数料6,800円分の収入印紙を貼付",
+    "materials": [
+      {
+        "label": "2026管理栄養士国家試験過去問解説集 ＜第35回〜第39回＞5年分徹底解説",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18222311%2F"
+      }
+    ]
   },
   {
     "id": "kangoshi",
@@ -1741,7 +1812,17 @@ var EXAMS = [
     "fee": "5,400円",
     "detail": "看護師養成課程の修了または修了見込みが必要です。",
     "srcUrl": "https://kanzemi.jp/column/kokushi",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 400,
+    "studyText": "約300〜500時間（養成課程修了前提の国家試験対策）",
+    "passRate": "第114回（2025年）90.1%（新卒95.9%）",
+    "applyMethod": "在学中は学校経由で出願することが多く、個人受験の場合は出願期間（例年11月上旬〜下旬）に受験願書を提出",
+    "materials": [
+      {
+        "label": "N-Navi 2027年版 看護師国家試験問題集［Web電子版付］ 必修問題/過去問題/国試でるでたBOOK",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18556651%2F"
+      }
+    ]
   },
   {
     "id": "yakuzaishi",
@@ -1763,7 +1844,17 @@ var EXAMS = [
     "fee": "6,800円",
     "detail": "6年制薬学課程の卒業または卒業見込み等が必要です。",
     "srcUrl": "https://bestcalendar.jp/guides/kurashi/yakuzaishi-kokushi",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 1750,
+    "studyText": "約1,500〜2,000時間（6年次4月から試験までの国家試験対策。6年制薬学部修了が前提）",
+    "passRate": "第110回（2025年）68.85%（新卒84.96%）",
+    "applyMethod": "受験願書等を薬剤師国家試験運営本部事務所へ書留郵送、または運営臨時事務所へ持参（例年1月上旬〜中旬）。受験手数料6,800円分の収入印紙を貼付",
+    "materials": [
+      {
+        "label": "薬剤師国家試験対策 必須問題集1 2026",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18134927%2F"
+      }
+    ]
   },
   {
     "id": "rigaku-ryouhoushi",
@@ -4316,5 +4407,445 @@ var EXAMS = [
     "search": "サービス接遇検定 実務技能検定協会 第69回",
     "srcLabel": "実務技能検定協会 公式受験要項",
     "srcUrl": "https://jitsumu-ginou-kentei.jp/SV/guide"
+  },
+  {
+    "id": "azure-az900",
+    "cat": "it",
+    "name": "Microsoft Azure Fundamentals（AZ-900）",
+    "search": "AZ-900 Azure Fundamentals Microsoft Azure",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可能",
+      "note": "テストセンターまたはオンラインで随時受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "希望日時を予約して受験"
+    },
+    "fee": "12,180円（税別・日本で受験する場合。2026年11月時点の確認情報、申込経路により異なる）",
+    "detail": "クラウドの概念とAzureのコアサービス、管理・ガバナンスの基礎知識を証明するMicrosoftの入門認定です。",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/azure-fundamentals/",
+    "srcLabel": "Microsoft Learn 公式ページ"
+  },
+  {
+    "id": "comptia-security-plus",
+    "cat": "it",
+    "name": "CompTIA Security+",
+    "search": "CompTIA Security+ セキュリティプラス SY0-701 SY0-801",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可能",
+      "note": "バウチャー購入後、Pearson VUEで予約。日本語版はV7（SY0-701）が2027年8月13日まで、V8（SY0-801）は2026年11月17日開始"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "テストセンターまたはオンラインで受験"
+    },
+    "fee": "58,321円（税込・国内一般価格。2026年11月時点の確認情報）",
+    "detail": "脅威・脆弱性への対応やネットワーク・クラウドの防御など、サイバーセキュリティの基礎スキルを証明するベンダー中立の国際認定です。",
+    "srcUrl": "https://www.comptia.org/en/certifications/security/",
+    "srcLabel": "CompTIA 公式ページ"
+  },
+  {
+    "id": "pmp",
+    "cat": "it",
+    "name": "PMP（プロジェクトマネジメント・プロフェッショナル）",
+    "search": "PMP プロジェクトマネジメント PMI",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可能",
+      "note": "学歴に応じたプロジェクト経験と35時間の研修が受験要件。申請承認後に受験料を支払い予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "Pearson VUEテストセンターまたはオンライン。180問・240分、日本語受験可"
+    },
+    "fee": "PMI会員405米ドル／非会員655米ドル（日本のアカウントでの表示。2026年12月時点の確認情報、地域により異なる）",
+    "detail": "予測型・アジャイル型・ハイブリッド型を問わずプロジェクトを率いる能力を証明する、PMI認定の国際資格です。",
+    "srcUrl": "https://www.pmi.org/certifications/project-management-pmp?https",
+    "srcLabel": "PMI 公式ページ"
+  },
+  {
+    "id": "itil4-foundation",
+    "cat": "it",
+    "name": "ITIL 4 Foundation",
+    "search": "ITIL 4 Foundation ITILファンデーション PeopleCert",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可能",
+      "note": "バウチャー（教材込みバンドル）購入後、オンラインで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "オンライン監督試験。40問・60分、合格ライン65%、日本語受験可"
+    },
+    "fee": "US$690〜（PeopleCert公式ストアの教材込みバンドル価格・税込表示。2026年10月時点の確認情報、地域・バンドル内容により異なる）",
+    "detail": "ITサービスマネジメントの共通言語であるITIL 4の基本概念・原則・プラクティスを証明する入門認定です。",
+    "srcUrl": "https://www.peoplecert.org/jp/browse-certifications/it-governance-and-service-management/itil-1/itil-4-foundation-2565/",
+    "srcLabel": "PeopleCert 公式ページ"
+  },
+  {
+    "id": "pm-ipa",
+    "cat": "it",
+    "name": "プロジェクトマネージャ試験（IPA）",
+    "search": "プロジェクトマネージャ試験 IPA PM 高度試験",
+    "deadline": "2027-02-27T23:59:00",
+    "exam": "2027-02-20",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年2月27日（土）",
+      "note": "令和8年度後期。申込受付は2027年1月27日〜2月27日（終了時刻は未発表、詳細は決まり次第公表）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月20日〜3月28日（CBT方式）",
+      "note": "科目A-1・A-2は2月20日〜3月2日、科目B-1・B-2は3月16日〜28日。申込時に会場・日時を予約"
+    },
+    "fee": "7,500円（税込）",
+    "detail": "システム開発プロジェクトの計画・実行・管理を担うプロジェクトマネージャを対象とした、IPAの高度試験（レベル4）です。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）"
+  },
+  {
+    "id": "it-strategist",
+    "cat": "it",
+    "name": "ITストラテジスト試験（IPA）",
+    "search": "ITストラテジスト試験 IPA ST 高度試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表",
+      "note": "令和8年度前期で実施済み。現行制度は2026年度で終了予定で、2027年度から新制度へ再編予定のため次回日程は未発表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表",
+      "note": "例年は年1回実施だったが、制度見直しのため次回は未定"
+    },
+    "fee": "7,500円（税込・令和8年度の受験手数料）",
+    "detail": "経営戦略に基づくIT戦略の策定・推進を担う人材を対象とした、IPAの高度試験（レベル4）です。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）"
+  },
+  {
+    "id": "system-architect",
+    "cat": "it",
+    "name": "システムアーキテクト試験（IPA）",
+    "search": "システムアーキテクト試験 IPA SA 高度試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表",
+      "note": "令和8年度前期で実施済み。現行制度は2026年度で終了予定で、2027年度から新制度へ再編予定のため次回日程は未発表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表",
+      "note": "例年は年1回実施だったが、制度見直しのため次回は未定"
+    },
+    "fee": "7,500円（税込・令和8年度の受験手数料）",
+    "detail": "要件定義からシステムのアーキテクチャ設計までを主導する人材を対象とした、IPAの高度試験（レベル4）です。",
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）"
+  },
+  {
+    "id": "salesforce-admin",
+    "cat": "it",
+    "name": "Salesforce認定アドミニストレーター（Platform Administrator）",
+    "search": "Salesforce 認定アドミニストレーター Platform Administrator",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可能",
+      "note": "現行の公式名称はSalesforce Certified Platform Administrator"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "テストセンターまたはオンライン監督試験。60問・105分、日本語受験可"
+    },
+    "fee": "30,000円（税別・日本居住者は円払い。再受験は15,000円・税別）",
+    "detail": "Salesforce組織のユーザー・データ・アプリの管理とセキュリティ確保を行う管理者のスキルを証明する認定です。",
+    "srcUrl": "https://trailheadacademy.salesforce.com/certificate/exam-platform-admin---Plat-Admn-201",
+    "srcLabel": "Salesforce Trailhead Academy 公式ページ"
+  },
+  {
+    "id": "cka",
+    "cat": "it",
+    "name": "CKA（Certified Kubernetes Administrator）",
+    "search": "CKA Certified Kubernetes Administrator Kubernetes",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可能",
+      "note": "購入後12か月以内に受験（再受験1回分を含む）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "オンライン監督・実技形式。2時間、コマンドラインで実クラスタの課題を解く"
+    },
+    "fee": "445米ドル（税別扱い、地域の税が加算される場合あり）",
+    "detail": "Kubernetesクラスタの構築・構成・管理とトラブルシューティングの実務能力を証明する、CNCFとLinux Foundationの認定です。",
+    "srcUrl": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
+    "srcLabel": "Linux Foundation 公式ページ"
+  },
+  {
+    "id": "terraform-associate",
+    "cat": "it",
+    "name": "HashiCorp Terraform Associate",
+    "search": "Terraform Associate HashiCorp IaC",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可能",
+      "note": "現行版は004（Terraform 1.12対象）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "オンライン監督試験。1時間、多肢選択式"
+    },
+    "fee": "70.50米ドル（税別、地域の税・手数料が加算される場合あり。再受験は含まれない）",
+    "detail": "Infrastructure as CodeツールTerraformの基礎知識と、構成の読み書き・状態管理などの基本スキルを証明する入門認定です。",
+    "srcUrl": "https://docs.hashicorp.com/certifications",
+    "srcLabel": "HashiCorp Developer 公式ページ"
+  },
+  {
+    "id": "qc2",
+    "cat": "gijutsu",
+    "name": "QC検定（品質管理検定）2級",
+    "search": "QC検定 品質管理検定 2級",
+    "deadline": "2027-01-21T17:00:00",
+    "exam": "2027-03-21",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月21日17:00まで（第43回・個人申込クレジットカード払い）",
+      "note": "コンビニ店頭払いの申込は2027年1月17日まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月21日（第43回）",
+      "note": ""
+    },
+    "fee": "7,150円（税込・個人申込）",
+    "detail": "品質管理の手法と実践に関する知識を問う検定で、2級は職場で品質改善を主導する層を対象としています。",
+    "srcUrl": "https://webdesk.jsa.or.jp/common/W10K0500/index/qc/qc_next_kentei/",
+    "srcLabel": "日本規格協会 QC検定"
+  },
+  {
+    "id": "kojin-joho-hogoshi",
+    "cat": "it",
+    "name": "個人情報保護士認定試験",
+    "search": "個人情報保護士 認定試験",
+    "deadline": "2027-01-28T23:59:00",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月28日まで（第86回）",
+      "note": "締切時刻は公式ページで未確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月14日10:00〜12:45（第86回）",
+      "note": ""
+    },
+    "fee": "14,300円（税込・一般、公開会場）",
+    "detail": "個人情報保護に関する法令や安全管理措置などの知識を認定する試験です。CBT受験は1,500円、オンラインIBT受験は3,000円の追加費用がかかります。",
+    "srcUrl": "https://www.joho-gakushu.or.jp/piip/",
+    "srcLabel": "個人情報保護士認定試験 公式"
+  },
+  {
+    "id": "hangul-kentei",
+    "cat": "eigo",
+    "name": "ハングル能力検定",
+    "search": "ハングル能力検定 韓国語 ハン検",
+    "deadline": "",
+    "exam": "2027-06-06",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "第67回の申込期間は未発表",
+      "note": "オンライン試験（入門級・IBT5級）は2027年1月17日実施、申込は2027年1月6日まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年6月6日（第67回一次試験）",
+      "note": "1級二次試験は6月27日"
+    },
+    "fee": "5級4,300円〜1級11,000円（税込・単願）",
+    "detail": "日本語母語話者向けに韓国語の理解・表現力を級別に測る検定です。",
+    "srcUrl": "https://hangul.or.jp/",
+    "srcLabel": "ハングル能力検定協会"
+  },
+  {
+    "id": "jlpt",
+    "cat": "eigo",
+    "name": "日本語能力試験（JLPT）",
+    "search": "JLPT 日本語能力試験 N1 N2",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回申込期間は未発表",
+      "note": "2026年第2回は2026年12月6日に実施済み"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回試験日は未発表（例年7月・12月実施）",
+      "note": ""
+    },
+    "fee": "7,500円（2026年第2回・国内受験、税込。次回分は未発表）",
+    "detail": "日本語を母語としない人の日本語能力をN1〜N5の5段階で測定する試験です。",
+    "srcUrl": "https://info.jees-jlpt.jp/info/2026-2jisshiannnai.html",
+    "srcLabel": "JEES JLPT公式"
+  },
+  {
+    "id": "nail-kentei",
+    "cat": "sonota",
+    "name": "ネイリスト技能検定試験",
+    "search": "ネイリスト技能検定 ネイル検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年冬期の申込は終了。春期の詳細日程は公式未掲載",
+      "note": ""
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年春期は4月実施予定",
+      "note": "2027年冬期は2級1月16日・3級1月17日（申込終了）"
+    },
+    "fee": "3級6,820円・2級9,900円（税込、2027年冬期。別途システム手数料）",
+    "detail": "ネイルケアやカラーリングなどの実技と筆記で、ネイリストとしての技能と知識を審査する検定です。",
+    "srcUrl": "https://www.nail-kentei.or.jp/guide/#guide_cont_3",
+    "srcLabel": "日本ネイリスト検定試験センター"
+  },
+  {
+    "id": "seiri-shuno2",
+    "cat": "sonota",
+    "name": "整理収納アドバイザー2級",
+    "search": "整理収納アドバイザー 2級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込（希望の講座日程を選択）",
+      "note": "開講スケジュールから日時・場所を選んで申し込む形式"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "固定の試験日なし（1日講座の受講で取得）",
+      "note": ""
+    },
+    "fee": "24,700円（税込、テキスト代・認定料込。会場・オンライン講座）",
+    "detail": "整理収納の基本理論と実践方法を1日講座で学び、認定を受ける資格です。",
+    "srcUrl": "https://housekeeping.or.jp/about_license/grade2/",
+    "srcLabel": "整理収納アドバイザー公式"
+  },
+  {
+    "id": "shokuseikatsu2",
+    "cat": "sonota",
+    "name": "食生活アドバイザー検定2級",
+    "search": "食生活アドバイザー 2級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回申込期間は未発表",
+      "note": "第56回は2026年11月22日に実施済み"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回試験日は未発表（例年6月・11月実施）",
+      "note": ""
+    },
+    "fee": "8,000円（税込、第56回）",
+    "detail": "食を提供する立場から、栄養・衛生・食文化など食生活全般の知識を問う検定です。",
+    "srcUrl": "https://flanet.jp/",
+    "srcLabel": "FLAネットワーク協会"
+  },
+  {
+    "id": "shokuhin-hyoji-chukyu",
+    "cat": "sonota",
+    "name": "食品表示検定 中級",
+    "search": "食品表示検定 中級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "第35回中級の申込期間は公式詳細未発表",
+      "note": ""
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "第35回中級の試験期間は公式詳細未発表（CBT期間実施）",
+      "note": ""
+    },
+    "fee": "公式サイトで確認（中級の受験料は公式確認できず）",
+    "detail": "食品表示を作成し、読み取るための実務知識を問う中級の検定です。",
+    "srcUrl": "https://www.shokuhyoji.jp",
+    "srcLabel": "食品表示検定協会"
+  },
+  {
+    "id": "songai-hoken-boshunin",
+    "cat": "kaikei",
+    "name": "損害保険募集人一般試験",
+    "search": "損害保険募集人 一般試験 損保募集人",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込（希望受験日の3〜10営業日前まで、支払方法による）",
+      "note": "クレジットカード払いは3営業日前20時まで、コンビニ・ペイジー・ゆうちょATMは10営業日前20時まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時実施（月曜〜土曜、祝日を除く）",
+      "note": "希望日を選択"
+    },
+    "fee": "1単位2,700円〜4単位6,100円（税込、申込単位数による）",
+    "detail": "損害保険の募集に必要な基礎知識と商品知識を、基礎単位と商品単位で確認する試験です。",
+    "srcUrl": "https://agt.sonpo-shikaku.jp/",
+    "srcLabel": "損害保険募集人・資格情報システム"
+  },
+  {
+    "id": "hoshasen-1",
+    "cat": "gijutsu",
+    "name": "放射線取扱主任者試験 第一種",
+    "search": "放射線取扱主任者 第一種",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回申込期間は未発表",
+      "note": "令和8年度試験は終了済みで、次年度日程は公式未発表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回試験日は未発表（例年8月実施）",
+      "note": ""
+    },
+    "fee": "19,800円（令和8年度・消費税等込。次回分は未発表）",
+    "detail": "放射性同位元素などの取扱いを監督・管理するための国家資格試験です。",
+    "srcUrl": "https://www.nustec.or.jp/syunin/syunin01.html",
+    "srcLabel": "放射線取扱主任者試験 公式"
   }
 ];
