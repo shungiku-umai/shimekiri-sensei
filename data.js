@@ -23,7 +23,13 @@ var EXAMS = [
     "studyHours": 525,
     "studyText": "約450〜600時間",
     "salaryText": "約350〜500万円",
-    "salaryNote": "企業勤務FPの平均年収目安。FP1級保有者だけの平均ではなく、勤務先・営業実績・独立の有無で大きく変わる"
+    "salaryNote": "企業勤務FPの平均年収目安。FP1級保有者だけの平均ではなく、勤務先・営業実績・独立の有無で大きく変わる",
+    "materials": [
+      {
+        "label": "2025-2026年版 1級FP技能士（学科）合格テキスト",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18218589%2F"
+      }
+    ]
   },
   {
     "id": "eiken",
@@ -882,7 +888,13 @@ var EXAMS = [
     "srcUrl": "https://www.shiken-techo.com/exams/ex-t06",
     "srcLabel": "日程ページ",
     "studyHours": 65,
-    "studyText": "約50〜80時間（2級）"
+    "studyText": "約50〜80時間（2級）",
+    "materials": [
+      {
+        "label": "改訂新版 わかる！ 色彩検定2・3級問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18289044%2F"
+      }
+    ]
   },
   {
     "id": "tohan",
@@ -1019,26 +1031,32 @@ var EXAMS = [
     "cat": "fukushi",
     "name": "医療事務技能審査試験（メディカルクラーク）",
     "search": "医療事務 メディカルクラーク",
-    "deadline": "2026-12-12T23:59:00",
-    "exam": "2026-12-19",
+    "deadline": "2026-12-19T23:59:00",
+    "exam": "2026-12-26",
     "deadlineBox": {
       "label": "申込締切",
-      "value": "12月12日",
-      "note": "12月19日の回・毎週末実施"
+      "value": "12月19日",
+      "note": "12月26日の回・申込は試験日の1か月前〜1週間前まで"
     },
     "examBox": {
       "label": "試験日",
-      "value": "2026年12月19日",
+      "value": "2026年12月26日",
       "note": "自宅PCで受けるIBT方式"
     },
     "fee": "8,800円",
     "detail": "申込は各試験日の1か月前〜1週間前まで。",
-    "srcUrl": "https://www.shiken-techo.com/exams/e29",
-    "srcLabel": "日程ページ",
+    "srcUrl": "https://www.jme.or.jp/exam/schedule/index.html",
+    "srcLabel": "日本医療教育財団 試験日程",
     "studyHours": 175,
     "studyText": "約150〜200時間",
     "salaryText": "約220〜320万円",
-    "salaryNote": "医療事務・医療クラークとして勤務した場合の目安"
+    "salaryNote": "医療事務・医療クラークとして勤務した場合の目安",
+    "materials": [
+      {
+        "label": "改訂2版 初めて学ぶ医療事務",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18794716%2F"
+      }
+    ]
   },
   {
     "id": "toeicsw",
@@ -1182,7 +1200,13 @@ var EXAMS = [
     "srcUrl": "https://techstudywork.jp/articles/bijihou-3kyu-shiken-2027",
     "srcLabel": "日程ページ",
     "studyHours": 150,
-    "studyText": "約60〜100時間（3級）／約100〜200時間（2級・初学者）"
+    "studyText": "約60〜100時間（3級）／約100〜200時間（2級・初学者）",
+    "materials": [
+      {
+        "label": "法務教科書 ビジネス実務法務検定試験(R)3級 テキストいらずの問題集 2026年版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18475959%2F"
+      }
+    ]
   },
   {
     "id": "eco",
@@ -1238,7 +1262,13 @@ var EXAMS = [
     "studyHours": 255,
     "studyText": "約230〜280時間",
     "salaryText": "約496〜525万円",
-    "salaryNote": "関連職種である旅行代理店スタッフ／旅行会社カウンター係の平均年収目安。資格保有者だけの平均ではない"
+    "salaryNote": "関連職種である旅行代理店スタッフ／旅行会社カウンター係の平均年収目安。資格保有者だけの平均ではない",
+    "materials": [
+      {
+        "label": "観光・旅行教科書 旅行業務取扱管理者テキスト＆問題集 第6版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18544609%2F"
+      }
+    ]
   },
   {
     "id": "kangyo",
@@ -1350,7 +1380,13 @@ var EXAMS = [
     "salaryNote": "厚生労働省「令和7年賃金構造基本統計調査」の「公認会計士，税理士」区分（税理士単体ではない）をもとにした勤務者ベースの推計",
     "salaryText": "約811万円",
     "studyHours": 4000,
-    "studyText": "5科目合格まで合計2,000〜6,000時間、平均約4,000時間が目安とされ、選択科目や簿記の基礎により数年かかることが一般的です。"
+    "studyText": "5科目合格まで合計2,000〜6,000時間、平均約4,000時間が目安とされ、選択科目や簿記の基礎により数年かかることが一般的です。",
+    "materials": [
+      {
+        "label": "2027年度版 みんなが欲しかった！ 税理士 簿記論の教科書＆問題集 1 損益会計編",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18669606%2F"
+      }
+    ]
   },
   {
     "id": "kaikeishi",
@@ -1378,7 +1414,13 @@ var EXAMS = [
     "salaryNote": "厚生労働省「令和7年賃金構造基本統計調査」の「公認会計士，税理士」区分（公認会計士単体ではない）をもとにした勤務者ベースの推計",
     "salaryText": "約811万円",
     "studyHours": 4000,
-    "studyText": "短答式・論文式を通じ3,000〜5,000時間が目安とされ、会計・簿記の基礎や学習に充てられる時間により変わります。"
+    "studyText": "短答式・論文式を通じ3,000〜5,000時間が目安とされ、会計・簿記の基礎や学習に充てられる時間により変わります。",
+    "materials": [
+      {
+        "label": "公認会計士試験 財務会計論の重点詳解〈第6版〉",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18280129%2F"
+      }
+    ]
   },
   {
     "id": "shihoshiken",
@@ -1458,7 +1500,13 @@ var EXAMS = [
     "applyMethod": "特許庁・各経済産業局・日本弁理士会の窓口、郵送請求、またはインターネット請求で受験願書を入手します。受験手数料12,000円分の特許印紙を貼り、受付期間内に工業所有権審議会会長宛てに郵送して申し込みます。",
     "passRate": "6.6%（令和8年度、受験者3,191人に対して最終合格者211人）",
     "studyHours": 2500,
-    "studyText": "初学者から合格まで一般に2,000〜3,000時間程度が目安とされ、理工系・法律系の既習状況や論文対策の進み具合で変わります。"
+    "studyText": "初学者から合格まで一般に2,000〜3,000時間程度が目安とされ、理工系・法律系の既習状況や論文対策の進み具合で変わります。",
+    "materials": [
+      {
+        "label": "ケータイ弁理士全科目 第2版 学習初日から試験当日まで",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18538461%2F"
+      }
+    ]
   },
   {
     "id": "kanteishi",
@@ -1510,7 +1558,13 @@ var EXAMS = [
     "applyMethod": "全国の法務局・地方法務局総務課の窓口、または郵送請求で受験申請書一式を入手します。受験手数料8,300円分の収入印紙と写真を貼り、受験地の法務局等へ持参するか、書留郵便で送って申し込みます。",
     "passRate": "約10.1%（令和7年度、受験者4,824人に対して最終合格者489人。法務省公表の人数から算出）",
     "studyHours": 1250,
-    "studyText": "合格までに1,000〜1,500時間程度が一般的な目安とされ、測量・数学や登記法の既習状況、記述式（作図）の習熟度で変わります。"
+    "studyText": "合格までに1,000〜1,500時間程度が一般的な目安とされ、測量・数学や登記法の既習状況、記述式（作図）の習熟度で変わります。",
+    "materials": [
+      {
+        "label": "ここからはじめる 土地家屋調査士速習テキスト",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17895714%2F"
+      }
+    ]
   },
   {
     "id": "sokuryo",
@@ -1538,7 +1592,13 @@ var EXAMS = [
     "salaryNote": "厚生労働省「令和7年賃金構造基本統計調査」の職種「測量技術者」の推定年収。測量士・測量士補の資格保有者だけの平均ではありません",
     "salaryText": "約543万円",
     "studyHours": 300,
-    "studyText": "測量士は300〜500時間程度、測量士補は100〜200時間程度が目安とされ、数学や測量の既習状況で変わります（数値は測量士を基準とした目安です）。"
+    "studyText": "測量士は300〜500時間程度、測量士補は100〜200時間程度が目安とされ、数学や測量の既習状況で変わります（数値は測量士を基準とした目安です）。",
+    "materials": [
+      {
+        "label": "やさしく学ぶ 測量士補試験 合格テキスト（改訂3版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17703226%2F"
+      }
+    ]
   },
   {
     "id": "kenchiku1",
@@ -1876,7 +1936,13 @@ var EXAMS = [
     "fee": "10,100円",
     "detail": "指定学校・養成施設で3年以上修得した人などが受験できます。",
     "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rigakuryouhoushi/index.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 800,
+    "studyText": "約600〜1,000時間（養成課程での学習に加えた国家試験対策の目安）",
+    "passRate": "89.7%（2026年・第61回）",
+    "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参。受験手数料10,100円は収入印紙で納付",
+    "salaryText": "約444万円",
+    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）"
   },
   {
     "id": "sagyou-ryouhoushi",
@@ -1898,7 +1964,13 @@ var EXAMS = [
     "fee": "10,100円",
     "detail": "指定学校・養成施設で3年以上修得した人などが受験できます。",
     "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/sagyouryouhoushi/index.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 800,
+    "studyText": "約600〜1,000時間（養成課程での学習に加えた国家試験対策の目安）",
+    "passRate": "91.2%（2026年・第61回）",
+    "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参。受験手数料10,100円は収入印紙で納付",
+    "salaryText": "約444万円",
+    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）"
   },
   {
     "id": "gengo-choukakushi",
@@ -1920,7 +1992,13 @@ var EXAMS = [
     "fee": "38,400円",
     "detail": "指定学校・養成所の修了者など受験資格が必要です。",
     "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/gengochoukakushi/index.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 900,
+    "studyText": "約800〜1,000時間（養成課程での学習に加えた国家試験対策の目安）",
+    "passRate": "66.4%（2026年・第28回）",
+    "applyMethod": "受験願書等の書類を医療研修推進財団へ書留郵便で郵送、または直接持参。受験手数料38,400円は指定口座へ振込",
+    "salaryText": "約444万円",
+    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）"
   },
   {
     "id": "shinou-kunrenshi",
@@ -1942,7 +2020,11 @@ var EXAMS = [
     "fee": "15,800円",
     "detail": "指定学校・養成所で3年以上修得した人などが受験できます。",
     "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shinoukunrenshi/index.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "passRate": "96.1%（2026年・第56回）",
+    "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参。受験手数料15,800円は収入印紙で納付",
+    "salaryText": "約444万円",
+    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）"
   },
   {
     "id": "rinshou-kensa-gishi",
@@ -1964,7 +2046,11 @@ var EXAMS = [
     "fee": "11,300円",
     "detail": "指定学校・養成所で3年以上修得した人などが受験できます。",
     "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rinshoukensagishi/index.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "passRate": "84.7%（2026年・第72回）",
+    "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参（第73回は2026年12月14日〜2027年1月4日）。受験手数料11,300円は収入印紙で納付",
+    "salaryText": "約482万円",
+    "salaryNote": "臨床検査技師の平均（令和7年賃金構造基本統計調査から推計）"
   },
   {
     "id": "shinryou-houshasen-gishi",
@@ -1986,7 +2072,11 @@ var EXAMS = [
     "fee": "11,400円",
     "detail": "指定学校・養成所で3年以上修習した人などが受験できます。",
     "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shinryouhoushasengishi/",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "passRate": "76.2%（2026年・第78回）",
+    "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参（第79回は2026年12月14日〜2027年1月4日）。受験手数料11,400円は収入印紙で納付",
+    "salaryText": "約557万円",
+    "salaryNote": "診療放射線技師の平均（令和7年賃金構造基本統計調査から推計）"
   },
   {
     "id": "rinshou-kougaku-gishi",
@@ -2008,7 +2098,9 @@ var EXAMS = [
     "fee": "30,800円",
     "detail": "指定学校・養成所の修了者など受験資格が必要です。",
     "srcUrl": "https://topics.smt.docomo.ne.jp/article/job_medley/bizskills/job_medley-30859",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "passRate": "65.7%（2026年・第39回）",
+    "applyMethod": "受験書類を医療機器センターへ書留郵便で郵送（第40回は2026年12月1日〜18日・消印有効）または直接持参。受験手数料30,800円は指定口座へ振込"
   },
   {
     "id": "kyuukyuu-kyuumeishi",
@@ -2030,7 +2122,11 @@ var EXAMS = [
     "fee": "未発表",
     "detail": "指定学校・養成所の卒業生や所定の講習修了者など受験資格が必要です。",
     "srcUrl": "https://qqqmeisi.com/2026/11/22/kokushi-benkyo-schedule/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "passRate": "94.9%（2026年・第49回）",
+    "applyMethod": "受験願書等の書類を日本救急医療財団へ提出（郵送は書留・消印有効）。受験手数料30,300円を郵便局・銀行で振込",
+    "salaryText": "約335万円",
+    "salaryNote": "関連職業分類を含む全国平均。消防機関勤務の場合は自治体の給与体系による"
   },
   {
     "id": "shika-eiseishi",
@@ -2052,7 +2148,11 @@ var EXAMS = [
     "fee": "14,300円",
     "detail": "指定学校・養成所の卒業生など受験資格が必要です。",
     "srcUrl": "https://sala-money.com/qualifications-march-2027/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "passRate": "94.5%（2026年・第35回）",
+    "applyMethod": "受験願書等の書類を歯科医療振興財団へ提出（原則書留郵便・消印有効）。受験手数料14,300円を指定口座へ振込",
+    "salaryText": "約404万円",
+    "salaryNote": "歯科衛生士の平均年収目安。勤務先・地域・雇用形態により異なる"
   },
   {
     "id": "shika-gikoushi",
@@ -2074,7 +2174,11 @@ var EXAMS = [
     "fee": "30,000円",
     "detail": "指定学校・養成所の卒業生など受験資格が必要です。",
     "srcUrl": "http://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikagikoushi/index.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "passRate": "91.2%（2026年・第11回）",
+    "applyMethod": "受験願書等の書類を歯科医療振興財団へ提出（原則書留郵便・消印有効）。受験手数料30,000円を指定口座へ振込",
+    "salaryText": "約459万円",
+    "salaryNote": "歯科技工士の平均（令和7年賃金構造基本統計調査から推計、自営業等は含まない）"
   },
   {
     "id": "seishin-hoken-fukushishi",
@@ -2343,21 +2447,21 @@ var EXAMS = [
   {
     "id": "kankyo-keiryoshi-nodo",
     "cat": "gijutsu",
-    "name": "環境計量士試験（濃度関係）第77回",
+    "name": "環境計量士試験（濃度関係）第78回（次回未発表）",
     "search": "環境計量士 濃度関係 計量士国家試験",
-    "deadline": "2026-08-03T23:59:00",
-    "exam": "2026-12-13",
+    "deadline": "",
+    "exam": "",
     "deadlineBox": {
       "label": "申込締切",
-      "note": "申込は7月1日〜8月3日・郵送のみ当日消印有効（受付終了）",
-      "value": "8月3日"
+      "value": "次回申込期間は未発表（例年7月上旬〜8月上旬）",
+      "note": "第77回は2026年12月13日に実施済み。詳細は例年6月頃に公表"
     },
     "examBox": {
       "label": "試験日",
-      "note": "第77回計量士国家試験",
-      "value": "2026年12月13日"
+      "value": "次回試験日は未発表（例年12月中旬）",
+      "note": "年1回実施"
     },
-    "fee": "8,500円",
+    "fee": "8,500円（第77回・次回分は未発表）",
     "detail": "受験手数料は収入印紙で納付します。",
     "srcUrl": "https://www.meti.go.jp/information/license/data/pdf/c260619aj_01.pdf",
     "srcLabel": "公式サイト"
@@ -4847,5 +4951,445 @@ var EXAMS = [
     "detail": "放射性同位元素などの取扱いを監督・管理するための国家資格試験です。",
     "srcUrl": "https://www.nustec.or.jp/syunin/syunin01.html",
     "srcLabel": "放射線取扱主任者試験 公式"
+  },
+  {
+    "id": "cfp",
+    "cat": "kaikei",
+    "name": "CFP資格審査試験",
+    "search": "CFP 日本FP協会 ファイナンシャルプランナー AFP",
+    "deadline": "2027-05-07T23:59:00",
+    "exam": "2027-06-13",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年5月7日",
+      "note": "2027年度第1回・インターネット出願2027年4月6日〜5月7日（時刻は公式要項で確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年6月13日・20日",
+      "note": "6課目を2日間に分けて実施、課目ごとの受験可"
+    },
+    "fee": "1課目6,600円〜6課目23,100円（税込）",
+    "detail": "AFP認定者等を対象に、金融資産運用・不動産・相続など6課目でFPの専門性を審査する試験です。",
+    "srcUrl": "https://www.jafp.or.jp/info/exam.shtml",
+    "srcLabel": "日本FP協会 試験情報"
+  },
+  {
+    "id": "business-manager",
+    "cat": "sonota",
+    "name": "ビジネスマネジャー検定試験",
+    "search": "ビジネスマネジャー 東京商工会議所 東商検定 管理職 マネジメント",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年6月・9月）",
+      "note": "2026年度第2シーズンは申込・試験期間とも終了"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年7月・10〜11月）",
+      "note": "IBT/CBT方式で試験期間内に日時を選択"
+    },
+    "fee": "7,700円（税込、CBT方式は利用料2,200円が別途）",
+    "detail": "管理職に共通して必要なマネジメントの基礎知識を測る東京商工会議所の検定です。",
+    "srcUrl": "https://kentei.tokyo-cci.or.jp/bijimane",
+    "srcLabel": "東京商工会議所 ビジネスマネジャー検定試験"
+  },
+  {
+    "id": "genai-passport",
+    "cat": "it",
+    "name": "生成AIパスポート試験",
+    "search": "生成AIパスポート GUGA 生成AI活用普及協会 AIリテラシー",
+    "deadline": "2027-01-31T23:59:00",
+    "exam": "2027-02-01",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月31日23:59",
+      "note": "2027年2月試験・申込期間2026年10月1日〜2027年1月31日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月1日〜28日",
+      "note": "オンラインIBT方式、受験期間内に任意の日時で受験"
+    },
+    "fee": "11,000円（税込、学生5,500円）",
+    "detail": "生成AIの基礎知識と情報漏洩・権利侵害などのリスク予防を問うGUGAのオンライン試験です。",
+    "srcUrl": "https://guga.or.jp/generativeaiexam/",
+    "srcLabel": "GUGA 生成AIパスポート"
+  },
+  {
+    "id": "ds-kentei-literacy",
+    "cat": "it",
+    "name": "データサイエンティスト検定 リテラシーレベル",
+    "search": "DS検定 データサイエンティスト検定 リテラシーレベル データサイエンティスト協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年1〜2月・4〜5月・9〜10月）",
+      "note": "2026年第14回（11月実施）で終了、次回日程は未発表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年3月・6月・11月）",
+      "note": "CBT方式で試験期間内に会場・日時を選択"
+    },
+    "fee": "一般10,000円・学生5,000円・大学会員学生4,000円（いずれも税抜）",
+    "detail": "データサイエンス・データエンジニアリング・ビジネス力の見習いレベルを証明するCBT検定です。",
+    "srcUrl": "https://www.datascientist.or.jp/dskentei/",
+    "srcLabel": "データサイエンティスト協会 DS検定"
+  },
+  {
+    "id": "jdla-e-shikaku",
+    "cat": "it",
+    "name": "E資格（JDLA Deep Learning for ENGINEER）",
+    "search": "E資格 JDLA 日本ディープラーニング協会 ディープラーニング エンジニア",
+    "deadline": "2027-02-20T23:59:00",
+    "exam": "2027-02-19",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "受験日前日23:59まで",
+      "note": "2027年第1回は2026年12月1日から申込受付中（最終締切は2027年2月20日23:59）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月19日〜21日",
+      "note": "各地の指定試験会場で受験、JDLA認定プログラム修了が受験資格"
+    },
+    "fee": "一般33,000円・学生22,000円・会員27,500円（税込）",
+    "detail": "ディープラーニングの理論理解と実装能力を認定するエンジニア向け試験です。",
+    "srcUrl": "https://www.jdla.org/certificate/engineer/",
+    "srcLabel": "日本ディープラーニング協会 E資格とは"
+  },
+  {
+    "id": "kenchikubutsu-kankyo-eisei",
+    "cat": "gijutsu",
+    "name": "建築物環境衛生管理技術者（ビル管理士）",
+    "search": "建築物環境衛生管理技術者 ビル管理士 ビル管 日本建築衛生管理教育センター",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年5〜6月）",
+      "note": "2026年度は2026年5月7日〜6月15日受付、次回概要は例年4月中旬公表"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年10月）",
+      "note": "年1回、2026年度は2026年10月4日実施、実務経験2年以上が必要"
+    },
+    "fee": "17,900円（非課税、2026年度）",
+    "detail": "特定建築物の環境衛生上の維持管理を監督する厚生労働大臣免許の国家資格試験です。",
+    "srcUrl": "https://www.jahmec.or.jp/",
+    "srcLabel": "日本建築衛生管理教育センター"
+  },
+  {
+    "id": "riku-musen-1",
+    "cat": "gijutsu",
+    "name": "第一級陸上無線技術士",
+    "search": "第一級陸上無線技術士 一陸技 日本無線協会 無線従事者",
+    "deadline": "2026-11-20T23:59:00",
+    "exam": "2027-01-19",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2026年11月20日（受付終了）",
+      "note": "2027年1月期・受付2026年11月1日〜20日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月19日・20日",
+      "note": "年2回（1月期・7月期）実施"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "陸上の無線設備の技術操作に制限がない最上位の無線従事者国家資格です。",
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf",
+    "srcLabel": "日本無線協会 令和8年度国家試験スケジュール"
+  },
+  {
+    "id": "gijutsushi-2ji",
+    "cat": "gijutsu",
+    "name": "技術士第二次試験",
+    "search": "技術士第二次試験 技術士 日本技術士会 筆記試験 口頭試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年4月）",
+      "note": "2026年度は郵送2026年4月1日〜15日、WEBは4月14日17時まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年7月に筆記試験）",
+      "note": "2026年度筆記は2026年7月19日・20日、口頭試験は12月〜翌1月"
+    },
+    "fee": "20,500円（1技術部門につき）",
+    "detail": "技術士補の資格と所定の実務経験を前提に、筆記・口頭試験で技術士資格を審査する国家試験です。",
+    "srcUrl": "https://www.engineer.or.jp/",
+    "srcLabel": "日本技術士会"
+  },
+  {
+    "id": "denken-2",
+    "cat": "gijutsu",
+    "name": "第二種電気主任技術者（電験二種）",
+    "search": "第二種電気主任技術者 電験二種 電気技術者試験センター 電気主任技術者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年5〜6月）",
+      "note": "2026年度は2026年5月18日〜6月4日受付"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年8月に一次・11月に二次）",
+      "note": "2026年度は一次2026年8月30日、二次2026年11月15日"
+    },
+    "fee": "インターネット申込13,800円・書面申込14,200円（非課税）",
+    "detail": "電圧17万V未満の事業用電気工作物の保安監督ができる国家資格で、一次・二次の二段階試験です。",
+    "srcUrl": "https://www.shiken.or.jp/",
+    "srcLabel": "電気技術者試験センター"
+  },
+  {
+    "id": "kikenbutsu-koshu-tokyo",
+    "cat": "gijutsu",
+    "name": "危険物取扱者試験 甲種（東京都）",
+    "search": "危険物 甲種 危険物取扱者 東京 中央試験センター",
+    "deadline": "2026-12-21T23:59:00",
+    "exam": "2027-02-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2026年12月21日",
+      "note": "東京都・甲種。申込期間は2026年12月11日〜12月21日。電子申請は締切日23:59まで、書面申請は公式案内で確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月7日",
+      "note": "東京都（中央試験センター）・甲種"
+    },
+    "fee": "7,200円（非課税）",
+    "detail": "すべての種類の危険物の取扱いと立会いができる甲種危険物取扱者の国家試験で、受験資格が必要です。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/",
+    "srcLabel": "消防試験研究センター 中央試験センター"
+  },
+  {
+    "id": "sangyo-counselor",
+    "cat": "fukushi",
+    "name": "産業カウンセラー試験（2級）",
+    "search": "産業カウンセラー 養成講座 2級 カウンセラー",
+    "deadline": "",
+    "exam": "2027-01-24",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "受付終了（次回未発表）",
+      "note": "2027年1月実施回の出願は終了。次回日程は公式サイトで確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月24日（学科）",
+      "note": "実技試験は2027年1月30日・31日のうち指定日時"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "産業カウンセラー養成講座修了者等が受験できる、職場のメンタルヘルスや人間関係の相談に対応する資格試験です。",
+    "srcUrl": "https://www.counselor.or.jp/examination/tabid/116/Default.aspx",
+    "srcLabel": "日本産業カウンセラー協会"
+  },
+  {
+    "id": "rinsho-shinrishi",
+    "cat": "fukushi",
+    "name": "臨床心理士資格審査",
+    "search": "臨床心理士 資格審査 心理",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年秋頃）",
+      "note": "令和8年度は一次試験が10月、二次試験が11月に実施。次回は公式サイトで確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年10月・11月）",
+      "note": "一次試験（筆記）と二次試験（口述面接）"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "指定大学院等の修了を基本とする受験資格を得たうえで受ける、臨床心理士の資格審査です。",
+    "srcUrl": "http://www.fjcbcp.or.jp/",
+    "srcLabel": "日本臨床心理士資格認定協会"
+  },
+  {
+    "id": "cosme-kentei-1",
+    "cat": "sonota",
+    "name": "日本化粧品検定1級",
+    "search": "日本化粧品検定 1級 化粧品検定 コスメ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年5月・11月実施）",
+      "note": "1・2級は年2回、全国の会場で実施。次回申込期間は公式サイトで確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年5月・11月）",
+      "note": "マークシート60問・60分"
+    },
+    "fee": "13,200円",
+    "detail": "化粧品の成分や法律など、化粧品を見分ける知識を問う文部科学省後援の検定です。",
+    "srcUrl": "https://cosme-ken.org/school-campaign/",
+    "srcLabel": "日本化粧品検定"
+  },
+  {
+    "id": "web-kaisekishi",
+    "cat": "it",
+    "name": "ウェブ解析士認定試験",
+    "search": "ウェブ解析士 WACA ウェブ解析 認定試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（申込期間内）",
+      "note": "申し込んだ試験の受験期間内であればいつでも受験できます。期間は公式サイトで確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時オンライン受験",
+      "note": "インターネット環境のあるPCで60分・60問、4択式"
+    },
+    "fee": "17,600円（税込・認定費用込）",
+    "detail": "アクセス解析をはじめとするデータ活用とWebマーケティングの知識を認定するオンライン試験です。",
+    "srcUrl": "https://www.waca.or.jp/course/wac/",
+    "srcLabel": "ウェブ解析士協会"
+  },
+  {
+    "id": "hotel-business-kentei",
+    "cat": "sonota",
+    "name": "ホテルビジネス実務検定試験",
+    "search": "ホテルビジネス実務検定 H検 ホテル",
+    "deadline": "",
+    "exam": "2027-02-27",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "公式サイトで確認",
+      "note": "ベーシックレベルの次回実施に向けた申込期間・受験形態は公式案内で確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月27日",
+      "note": "ベーシックレベル実施予定日"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "宿泊・料飲・宴会からマネジメント業務まで、ホテル業務の実務知識を体系的に測る検定です。",
+    "srcUrl": "http://jec-jp.org/hken/groups/pdf/group_outline.pdf",
+    "srcLabel": "日本ホテル教育センター"
+  },
+  {
+    "id": "mos-word",
+    "cat": "it",
+    "name": "MOS Word（Microsoft Office Specialist）",
+    "search": "MOS Word マイクロソフト オフィス スペシャリスト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（試験会場ごとに設定）",
+      "note": "全国一斉試験は2026年12月13日の回で終了し、以降は随時試験で受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時CBT",
+      "note": "試験会場のパソコンでWordを実際に操作する実技試験・50分"
+    },
+    "fee": "一般価格12,980円（税込）／学割価格9,680円（税込）",
+    "detail": "Wordの文書作成・書式設定・表作成など、基本的な操作スキルを証明するマイクロソフト認定資格です。",
+    "srcUrl": "https://mos.odyssey-com.co.jp/outline/word365.html",
+    "srcLabel": "MOS公式サイト"
+  },
+  {
+    "id": "vba-expert-excel-basic",
+    "cat": "it",
+    "name": "VBAエキスパート Excel VBAベーシック",
+    "search": "VBAエキスパート Excel VBA ベーシック マクロ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（試験会場ごとに設定）",
+      "note": "試験日・申込方法は試験会場ごとに異なります"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時CBT",
+      "note": "認定試験会場で実施。2027年4月1日にExcel VBA試験の出題範囲変更が予定されています"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "Excelのマクロ・VBAの基本構文やセル・シート操作など、基礎的な自動化スキルを証明する資格です。",
+    "srcUrl": "https://vbae.odyssey-com.co.jp/exam/",
+    "srcLabel": "VBAエキスパート公式サイト"
+  },
+  {
+    "id": "kokuzei-senmonkan",
+    "cat": "komuin",
+    "name": "国税専門官採用試験",
+    "search": "国税専門官 国家専門職 公務員 国税庁 人事院",
+    "deadline": "2027-03-01T23:59:00",
+    "exam": "2027-04-25",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月1日",
+      "note": "2027年度のインターネット申込受付は2027年2月1日〜3月1日。受付時刻等は受験案内で確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年4月25日（第1次試験）",
+      "note": "国家専門職（大卒程度）として実施"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "国税局や税務署で税務調査・徴収・査察などに携わる国税専門官の採用試験です。",
+    "srcUrl": "https://www.nta.go.jp/about/recruitment/kokusen/qa/01.htm",
+    "srcLabel": "国税庁"
+  },
+  {
+    "id": "nihongo-kentei",
+    "cat": "sonota",
+    "name": "日本語検定",
+    "search": "日本語検定 日本語力 敬語 語彙",
+    "deadline": "2027-05-14T23:59:00",
+    "exam": "2027-06-12",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年5月14日",
+      "note": "申込期間は2027年3月1日〜5月14日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年6月12日（一般会場）",
+      "note": "年2回（6月・11月）実施。準会場は6月11日・12日"
+    },
+    "fee": "3級4,300円・2級5,800円・1級6,800円（個人・税込）",
+    "detail": "敬語・語彙・文法など、日本語を正しく使える力を測る検定です。",
+    "srcUrl": "https://www.nihongokentei.jp/",
+    "srcLabel": "日本語検定委員会 公式"
+  },
+  {
+    "id": "kanko-eigo-kentei",
+    "cat": "eigo",
+    "name": "観光英語検定試験",
+    "search": "観光英語検定 観光英検 旅行 英語 ホテル",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年4〜5月・7〜9月）",
+      "note": "2026年度は第51回・第52回とも受付終了。次回は公式サイトで確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年6月・10月）",
+      "note": "2級・3級は年2回、1級は年1回（秋）実施"
+    },
+    "fee": "3級5,150円・2級6,500円・1級10,500円",
+    "detail": "空港・ホテル・交通など旅行と観光の場面で使う英語力を測る検定です。",
+    "srcUrl": "http://kanko.zgb.gr.jp/schedule/index.html",
+    "srcLabel": "観光英語検定 試験日程と実施概要"
   }
 ];
