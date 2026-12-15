@@ -8,7 +8,7 @@ var EXAMS = [
     "exam": "2027-02-06",
     "deadlineBox": {
       "label": "申込締切",
-      "value": "12月11日 17:30",
+      "value": "12月11日 17:30（終了）",
       "note": ""
     },
     "examBox": {
@@ -29,7 +29,9 @@ var EXAMS = [
         "label": "2025-2026年版 1級FP技能士（学科）合格テキスト",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18218589%2F"
       }
-    ]
+    ],
+    "passRate": "2026年2月実施（きんざい実技）86.71%（受検者715人中620人合格）",
+    "applyMethod": "きんざいの受検者専用サイトでマイページを作成し、インターネットで受検申請する。"
   },
   {
     "id": "eiken",
@@ -40,7 +42,7 @@ var EXAMS = [
     "exam": "2027-01-24",
     "deadlineBox": {
       "label": "申込締切",
-      "value": "12月14日",
+      "value": "12月14日（終了）",
       "note": "コンビニ払いは12月11日まで"
     },
     "examBox": {
@@ -396,7 +398,9 @@ var EXAMS = [
         "label": "わかる！受かる！社会福祉士国家試験合格テキスト2027",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18532080%2F"
       }
-    ]
+    ],
+    "passRate": "第38回（2026年2月実施）60.7%（受験者25,430人中15,438人合格）",
+    "applyMethod": "社会福祉振興・試験センターのホームページからインターネットで受験申込を行う（郵送申込も案内される場合がある）。"
   },
   {
     "id": "hoiku",
@@ -462,7 +466,9 @@ var EXAMS = [
         "label": "2027年度版 国家一般職［大卒］基礎能力・専門試験 過去問500（実務教育出版）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18371561%2F"
       }
-    ]
+    ],
+    "passRate": "2026年度 約43.5%（第1次試験受験者19,386人中最終合格者8,425人、受験者ベース倍率2.3倍）",
+    "applyMethod": "人事院の国家公務員試験採用情報NAVIからインターネットで受験申込を行う。"
   },
   {
     "id": "gyosei",
@@ -507,7 +513,7 @@ var EXAMS = [
     "exam": "2027-01-24",
     "deadlineBox": {
       "label": "申込締切",
-      "value": "12月11日",
+      "value": "12月11日（終了）",
       "note": "東京都の回・日程は県ごとに異なる"
     },
     "examBox": {
@@ -562,7 +568,9 @@ var EXAMS = [
         "label": "改訂3版 この1冊で合格！ 村中一英の第1種衛生管理者 テキスト＆問題集（KADOKAWA）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18459384%2F"
       }
-    ]
+    ],
+    "passRate": "令和7年度 第一種46.8%（受験者66,401人中31,046人合格）、第二種48.7%（受験者40,653人中19,796人合格）",
+    "applyMethod": "安全衛生技術試験協会のオンライン申請で申し込む。卒業証明書や事業者証明書など受験資格を証する書類の提出が必要。"
   },
   {
     "id": "denken",
@@ -662,7 +670,9 @@ var EXAMS = [
         "label": "山本浩司のオートマシステム 1 民法1＜第13版＞",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17968119%2F"
       }
-    ]
+    ],
+    "passRate": "令和8年度 約4.84%（受験者14,960人中最終合格者724人）",
+    "applyMethod": "受験申請書を法務局または地方法務局の総務課へ窓口提出するか、書留郵便で送付する。インターネット申込ではない。"
   },
   {
     "id": "shindanshi",
@@ -796,7 +806,9 @@ var EXAMS = [
         "label": "ラクラクわかる！ 6類消防設備士 集中ゼミ（改訂4版）（オーム社）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18699470%2F"
       }
-    ]
+    ],
+    "passRate": "令和7年度 乙種第6類35.6%（受験者32,400人中11,541人合格）",
+    "applyMethod": "消防試験研究センターのホームページから電子申請するか、受験願書による書面申請（郵送等）で申し込む。試験日程は都道府県ごとに異なる。"
   },
   {
     "id": "oyo",
@@ -894,7 +906,9 @@ var EXAMS = [
         "label": "改訂新版 わかる！ 色彩検定2・3級問題集",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18289044%2F"
       }
-    ]
+    ],
+    "passRate": "2025年度 1級58.6%（志願者2,487人）、2級72.2%（志願者14,469人）、3級75.7%（志願者25,947人）、UC級76.6%（志願者3,893人）",
+    "applyMethod": "個人受検は色彩検定協会のWEB申込、郵送申込、特約書店申込のいずれかで申し込む。"
   },
   {
     "id": "tohan",
@@ -960,7 +974,9 @@ var EXAMS = [
         "label": "2026年度版 通関士 スピードテキスト",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18444085%2F"
       }
-    ]
+    ],
+    "passRate": "第60回（2026年10月実施）19.0%（受験者6,055人中1,151人合格）",
+    "applyMethod": "書面による受験願書の提出、またはNACCS（輸出入・港湾関連情報処理システム）を使用して申し込む。"
   },
   {
     "id": "chintai",
@@ -992,7 +1008,9 @@ var EXAMS = [
         "label": "どこでも！学ぶ 賃貸不動産経営管理士 基本テキスト 2026年度版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18563729%2F"
       }
-    ]
+    ],
+    "passRate": "令和7年度 29.5%（受験者31,792人中9,370人合格）",
+    "applyMethod": "賃貸不動産経営管理士協議会の公式サイトからインターネット申込するか、郵送で申し込む。"
   },
   {
     "id": "mankan",
@@ -1024,7 +1042,9 @@ var EXAMS = [
         "label": "2026年版 出る順マンション管理士・管理業務主任者 合格テキスト",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18484796%2F"
       }
-    ]
+    ],
+    "passRate": "令和7年度 11.0%（受験者10,984人中1,210人合格）",
+    "applyMethod": "マンション管理センターのホームページからインターネット申込するか、受験申込書類を郵送して申し込む。"
   },
   {
     "id": "iryojimu",
@@ -1326,7 +1346,13 @@ var EXAMS = [
     "applyMethod": "東京都公立学校教員採用ポータルサイトでマイページ登録し、受験申込期間中にオンラインで申し込みます。受験票もマイページからダウンロードして印刷します。",
     "passRate": "約51.1%（令和8年度実施・令和9年度採用、受験者8,966人中名簿登載者4,586人、受験倍率2.0倍）",
     "studyHours": 600,
-    "studyText": "教職教養・専門教養・論文・面接対策を含め600時間以上が目安とされ、校種・教科や既有の専門知識により大きく変わります。"
+    "studyText": "教職教養・専門教養・論文・面接対策を含め600時間以上が目安とされ、校種・教科や既有の専門知識により大きく変わります。",
+    "materials": [
+      {
+        "label": "東京都の教職教養過去問 2028年度版（協同出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18886682%2F"
+      }
+    ]
   },
   {
     "id": "sougoushoku",
@@ -1352,7 +1378,13 @@ var EXAMS = [
     "applyMethod": "人事院の国家公務員試験採用情報NAVI等から、申込受付期間中にインターネットで申し込みます。区分により春試験と秋の教養区分があります。",
     "passRate": "約20.3%（2026年度春試験、第1次試験受験者9,940人中最終合格者2,021人）",
     "studyHours": 1500,
-    "studyText": "春試験の専門区分では1,500時間以上、教養区分では1,000〜1,500時間が目安とされ、専門科目の既習状況により変わります。"
+    "studyText": "春試験の専門区分では1,500時間以上、教養区分では1,000〜1,500時間が目安とされ、専門科目の既習状況により変わります。",
+    "materials": [
+      {
+        "label": "2028年度版 国家総合職 基礎能力・専門試験 過去問500（実務教育出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18724299%2F"
+      }
+    ]
   },
   {
     "id": "zeirishi",
@@ -1448,7 +1480,13 @@ var EXAMS = [
     "salaryNote": "厚生労働省「令和7年賃金構造基本統計調査」の「法務従事者」区分（弁護士単体ではなく弁護士等を含む）をもとにした勤務者ベースの推計",
     "salaryText": "約981万円",
     "studyHours": 5000,
-    "studyText": "予備試験または法科大学院での学習を含め約3,000〜8,000時間が目安とされ、法律の既習状況や受験ルートにより大きく変わります。"
+    "studyText": "予備試験または法科大学院での学習を含め約3,000〜8,000時間が目安とされ、法律の既習状況や受験ルートにより大きく変わります。",
+    "materials": [
+      {
+        "label": "伊藤塾合格セレクション 司法試験・予備試験 短答式過去問題集 憲法 2026（日本評論社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18513649%2F"
+      }
+    ]
   },
   {
     "id": "yobishiken",
@@ -1474,7 +1512,13 @@ var EXAMS = [
     "applyMethod": "法務省の受験案内を確認し、令和8年からはマイナポータルによる電子出願、または受験願書を取り寄せて司法試験委員会へ送る郵送出願で申し込みます。電子出願には有効な電子証明書のあるマイナンバーカードが必要です。",
     "passRate": "約3.6%（令和7年、短答式受験者12,432人に対して最終合格者452人）",
     "studyHours": 4000,
-    "studyText": "法律初学者が予備試験合格を目指す場合、一般に3,000〜5,000時間程度が目安とされ、既習状況により大きく変わります。"
+    "studyText": "法律初学者が予備試験合格を目指す場合、一般に3,000〜5,000時間程度が目安とされ、既習状況により大きく変わります。",
+    "materials": [
+      {
+        "label": "伊藤塾合格セレクション 司法試験・予備試験 短答式過去問題集 民法 2026（日本評論社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18612624%2F"
+      }
+    ]
   },
   {
     "id": "benrishi",
@@ -1532,7 +1576,13 @@ var EXAMS = [
     "applyMethod": "e-Gov電子申請による電子申請、または受験願書を入手して国土交通省へ送る書面申請（郵送）で申し込みます。受付期間や提出先は当該年の受験案内で確認してください。",
     "passRate": "短答式37.4%・論文式17.6%（令和8年、国土交通省発表。両段階を通算した最終合格率は公表されていません）",
     "studyHours": 2500,
-    "studyText": "短答式と論文式の両方に合格するまで一般に2,000〜3,000時間程度が目安とされ、民法・経済学・会計学などの既習状況で変わります。"
+    "studyText": "短答式と論文式の両方に合格するまで一般に2,000〜3,000時間程度が目安とされ、民法・経済学・会計学などの既習状況で変わります。",
+    "materials": [
+      {
+        "label": "2027年度版 不動産鑑定士 不動産に関する行政法規 最短合格テキスト（TAC出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18771555%2F"
+      }
+    ]
   },
   {
     "id": "chosashi",
@@ -1942,7 +1992,13 @@ var EXAMS = [
     "passRate": "89.7%（2026年・第61回）",
     "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参。受験手数料10,100円は収入印紙で納付",
     "salaryText": "約444万円",
-    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）"
+    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）",
+    "materials": [
+      {
+        "label": "クエスチョン・バンク 理学療法士国家試験問題解説 2027 専門問題（メディックメディア）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18657344%2F"
+      }
+    ]
   },
   {
     "id": "sagyou-ryouhoushi",
@@ -1970,7 +2026,13 @@ var EXAMS = [
     "passRate": "91.2%（2026年・第61回）",
     "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参。受験手数料10,100円は収入印紙で納付",
     "salaryText": "約444万円",
-    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）"
+    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）",
+    "materials": [
+      {
+        "label": "クエスチョン・バンク 作業療法士国家試験問題解説 2027 専門問題（メディックメディア）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18657201%2F"
+      }
+    ]
   },
   {
     "id": "gengo-choukakushi",
@@ -1998,7 +2060,13 @@ var EXAMS = [
     "passRate": "66.4%（2026年・第28回）",
     "applyMethod": "受験願書等の書類を医療研修推進財団へ書留郵便で郵送、または直接持参。受験手数料38,400円は指定口座へ振込",
     "salaryText": "約444万円",
-    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）"
+    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）",
+    "materials": [
+      {
+        "label": "2027年版 言語聴覚士国家試験過去問題3年間の解答と解説（大揚社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18648328%2F"
+      }
+    ]
   },
   {
     "id": "shinou-kunrenshi",
@@ -2024,7 +2092,13 @@ var EXAMS = [
     "passRate": "96.1%（2026年・第56回）",
     "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参。受験手数料15,800円は収入印紙で納付",
     "salaryText": "約444万円",
-    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）"
+    "salaryNote": "理学療法士・作業療法士・言語聴覚士・視能訓練士4職種合算区分の平均（令和7年賃金構造基本統計調査から推計）",
+    "materials": [
+      {
+        "label": "第43〜48回 視能訓練士国家試験問題集 視能訓練士セルフアセスメント（文光堂）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F15785302%2F"
+      }
+    ]
   },
   {
     "id": "rinshou-kensa-gishi",
@@ -2050,7 +2124,13 @@ var EXAMS = [
     "passRate": "84.7%（2026年・第72回）",
     "applyMethod": "受験願書等の書類を運営本部事務所へ書留郵便で郵送、または直接持参（第73回は2026年12月14日〜2027年1月4日）。受験手数料11,300円は収入印紙で納付",
     "salaryText": "約482万円",
-    "salaryNote": "臨床検査技師の平均（令和7年賃金構造基本統計調査から推計）"
+    "salaryNote": "臨床検査技師の平均（令和7年賃金構造基本統計調査から推計）",
+    "materials": [
+      {
+        "label": "臨床検査技師国家試験問題集 2026年版（医歯薬出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18188024%2F"
+      }
+    ]
   },
   {
     "id": "shinryou-houshasen-gishi",
@@ -5391,5 +5471,445 @@ var EXAMS = [
     "detail": "空港・ホテル・交通など旅行と観光の場面で使う英語力を測る検定です。",
     "srcUrl": "http://kanko.zgb.gr.jp/schedule/index.html",
     "srcLabel": "観光英語検定 試験日程と実施概要"
+  },
+  {
+    "id": "mos-powerpoint",
+    "cat": "it",
+    "name": "MOS PowerPoint 365（一般レベル）",
+    "search": "MOS PowerPoint Microsoft Office Specialist パワーポイント",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（随時試験）",
+      "note": "全国一斉試験は2026年12月で終了。試験会場ごとに日程を設定し、ほぼ毎日実施"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（会場の指定日）",
+      "note": "50分の実技試験"
+    },
+    "fee": "12,980円（税込・学割9,680円）",
+    "detail": "PowerPointの操作スキルを実技で証明するマイクロソフト認定資格。",
+    "srcUrl": "https://mos.odyssey-com.co.jp/exam/examfee.html",
+    "srcLabel": "公式ページ（オデッセイコミュニケーションズ）"
+  },
+  {
+    "id": "aws-developer-associate",
+    "cat": "it",
+    "name": "AWS Certified Developer - Associate（DVA-C03）",
+    "search": "AWS Developer Associate DVA デベロッパー",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（CBT）",
+      "note": "旧版DVA-C02は2026年12月1日で終了。現行版DVA-C03の登録は2026年10月27日開始"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（Pearson VUE／オンライン監督付き）",
+      "note": "130分・65問"
+    },
+    "fee": "150 USD",
+    "detail": "AWS上でのアプリケーション開発・デプロイ・CI/CDのスキルを認定する資格。",
+    "srcUrl": "https://aws.amazon.com/jp/certification/certified-developer-associate/",
+    "srcLabel": "公式ページ（Amazon Web Services）"
+  },
+  {
+    "id": "google-cloud-associate-cloud-engineer",
+    "cat": "it",
+    "name": "Google Cloud Associate Cloud Engineer",
+    "search": "Google Cloud ACE Associate Cloud Engineer GCP",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（CBT）",
+      "note": "テストセンターまたは遠隔監視オンラインで受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時",
+      "note": "2時間・50〜60問"
+    },
+    "fee": "125 USD（税別）",
+    "detail": "Google Cloudのデプロイ・運用・セキュリティ構成の実務スキルを認定する資格。",
+    "srcUrl": "https://cloud.google.com/learn/certification/cloud-engineer?hl=ja",
+    "srcLabel": "公式ページ（Google Cloud）"
+  },
+  {
+    "id": "comptia-network-plus",
+    "cat": "it",
+    "name": "CompTIA Network+（N10-009）",
+    "search": "CompTIA Network+ ネットワークプラス N10-009",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（CBT）",
+      "note": "バウチャー購入後Pearson VUEで予約。N10-009は2027年ごろ配信終了見込み"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（テストセンター／オンライン）",
+      "note": "最大90問・90分、日本語受験可"
+    },
+    "fee": "48,185円（バウチャー価格・税の扱いは購入画面で確認）",
+    "detail": "ベンダーニュートラルなネットワーク構築・管理・トラブルシューティングの認定資格。",
+    "srcUrl": "https://www.comptia.org/en/certifications/network/",
+    "srcLabel": "公式ページ（CompTIA）"
+  },
+  {
+    "id": "linuc-level1",
+    "cat": "it",
+    "name": "LinuCレベル1（101・102試験）",
+    "search": "LinuC レベル1 Linux リナック 101 102",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（CBT）",
+      "note": "新版バージョン11.0は2027年1月12日受験開始（予約受付は2026年12月1日開始）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（テストセンター／オンライン）",
+      "note": "101・102の2試験合格で認定。各90分・約60問"
+    },
+    "fee": "16,500円（税込・1試験あたり、2試験で33,000円）",
+    "detail": "Linuxサーバーの構築・運用・管理の基礎スキルを認定する資格。",
+    "srcUrl": "https://linuc.org/en/linuc1/",
+    "srcLabel": "公式ページ（LPI-Japan）"
+  },
+  {
+    "id": "oracle-java-gold-se17",
+    "cat": "it",
+    "name": "Oracle Certified Java Programmer Gold SE 17（1Z0-826-JPN）",
+    "search": "Java Gold SE17 Oracle 1Z0-826",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（CBT）",
+      "note": "2027年2月28日に配信終了予定。Silver認定が前提"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（Pearson VUE／オンライン監督付き）",
+      "note": "60問・90分、合格ライン65%"
+    },
+    "fee": "48,593円（税込）",
+    "detail": "Java SE 17の高度な言語仕様理解を認定するOracleの上位資格。",
+    "srcUrl": "https://www.oracle.com/jp/education/certification/certification-exam-list/",
+    "srcLabel": "公式ページ（Oracle University）"
+  },
+  {
+    "id": "retail-marketing-3",
+    "cat": "sonota",
+    "name": "リテールマーケティング（販売士）検定3級",
+    "search": "販売士3級 リテールマーケティング検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（ネット試験）",
+      "note": "CBT-Solutionsの申込専用ページ、または試験会場へ直接申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（試験会場の指定日時）",
+      "note": "60分"
+    },
+    "fee": "4,400円（税込・別途事務手数料550円）",
+    "detail": "小売・流通業の接客や売場づくりなど販売担当の基礎知識を問う検定。",
+    "srcUrl": "https://www.kentei.ne.jp/retailsales/",
+    "srcLabel": "公式ページ（日本商工会議所）"
+  },
+  {
+    "id": "securities-sales-rep-2",
+    "cat": "kaikei",
+    "name": "証券外務員二種（二種外務員資格試験）",
+    "search": "証券外務員二種 外務員資格試験 日本証券業協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（CBT）",
+      "note": "一般受験はプロメトリックで試験日の60日前〜5営業日前に予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（通年、土日・祝日・年末年始を除く）",
+      "note": "70問・2時間、7割以上で合格"
+    },
+    "fee": "12,169円（税込・一般受験）",
+    "detail": "株式・債券・投資信託などの販売・勧誘に必要な法令と商品知識を問う資格試験。",
+    "srcUrl": "https://atsoho.com/blog/securities-sales-rep-self-study",
+    "srcLabel": "試験案内（公式情報に基づく解説）"
+  },
+  {
+    "id": "pension-advisor-2",
+    "cat": "kaikei",
+    "name": "年金アドバイザー2級（銀行業務検定）",
+    "search": "年金アドバイザー2級 銀行業務検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表・見込み（例年10月受付）",
+      "note": "CBT対象外。第165回は2026年12月6日実施・受付は2026年10月5日〜19日で終了"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表・見込み（例年12月、年1回）",
+      "note": "全国一斉公開試験（紙）・180分"
+    },
+    "fee": "8,250円（税込）",
+    "detail": "公的年金・企業年金の知識と相談対応力を問う銀行業務検定の上級種目。",
+    "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
+    "srcLabel": "公式ページ（銀行業務検定協会）"
+  },
+  {
+    "id": "zenkei-bookkeeping-advanced",
+    "cat": "kaikei",
+    "name": "全経簿記能力検定 上級（全国経理教育協会）",
+    "search": "全経簿記 上級 簿記能力検定 全国経理教育協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回日程は公式サイトで確認（見込み）",
+      "note": "上級は例年2月・7月の年2回実施。申込は検定管理システムからインターネット受付"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "見込み（例年2月・7月）",
+      "note": "商業簿記／財務会計と原価計算／管理会計の2部構成"
+    },
+    "fee": "8,700円",
+    "detail": "合格すると税理士試験の受験資格が得られる簿記検定の最上位級。",
+    "srcUrl": "http://www.zenkei.or.jp/exam/bookkeeping",
+    "srcLabel": "公式ページ（全国経理教育協会）"
+  },
+  {
+    "id": "business-law-1",
+    "cat": "sonota",
+    "name": "ビジネス実務法務検定1級",
+    "search": "ビジネス実務法務検定1級 ビジネス法務 東京商工会議所",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表・見込み（例年11月申込）",
+      "note": "第60回は2026年12月6日実施・申込は2026年11月4日〜11日で終了。年1回"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表・見込み（例年12月）",
+      "note": "CBT統一方式・論述形式"
+    },
+    "fee": "9,900円＋CBT利用料2,200円（税込）",
+    "detail": "企業法務の責任者レベルの実務法律知識と論述力を問う検定。",
+    "srcUrl": "https://kentei.tokyo-cci.or.jp/houmu/exam-info/entry.html",
+    "srcLabel": "公式ページ（東京商工会議所）"
+  },
+  {
+    "id": "secretary-1-pre1",
+    "cat": "sonota",
+    "name": "秘書検定1級・準1級（第142回）",
+    "search": "秘書検定1級 準1級 秘書技能検定 実務技能検定協会",
+    "deadline": "2027-05-17T23:59:00",
+    "exam": "2027-06-20",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年5月17日（通常受験）",
+      "note": "受付は2027年4月5日〜5月17日。2027年2月の第141回は2級・3級のみ"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年6月20日（第142回）",
+      "note": "1級・準1級は筆記試験＋面接試験。6月・11月の年2回実施"
+    },
+    "fee": "1級7,800円／準1級6,500円",
+    "detail": "秘書業務に必要な知識・技能と感じのよい対応力を問う検定の上位級。",
+    "srcUrl": "https://bestcalendar.jp/topics/hisho-kentei",
+    "srcLabel": "日程案内（実務技能検定協会の公式日程表に基づく）"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "2027-01-20T14:00:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "会場試験は申込期間が異なります",
+      "value": "2027年1月20日（水）14:00（Web試験）"
+    },
+    "detail": "手話の読み取り技能を級別に測る検定で、Web試験はShuwaken Onlineから、会場試験はインターネットから申し込みます。",
+    "exam": "2027-03-22",
+    "examBox": {
+      "label": "試験日",
+      "note": "Web試験・会場試験とも同日",
+      "value": "2027年3月22日（月・祝）"
+    },
+    "fee": "Web試験：3級7,500円・4級7,000円・5級6,500円・6級5,500円（税込）／会場試験：3級8,000円・4級7,500円・5級7,000円・6級6,000円（税込）",
+    "id": "shuwa-ginou-kentei-65",
+    "name": "手話技能検定 第65回（3〜6級・2027年）",
+    "search": "手話技能検定 しゅわ 3級 4級 5級 6級 Web試験 会場試験",
+    "srcLabel": "公式ページ（NPO手話技能検定協会）",
+    "srcUrl": "https://www.shuwaken.org/test/web3-6/web3-6.html"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "2026-11-15T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "Web申込",
+      "value": "2026年11月15日（日）23:59（延長後・受付終了）"
+    },
+    "detail": "日本病院会の通信教育修了者または指定校卒業（見込み含む）等が対象で、専用Webサイトから申し込みます。",
+    "exam": "2027-02-14",
+    "examBox": {
+      "label": "試験日",
+      "note": "14地区15会場",
+      "value": "2027年2月14日（日）13:00〜16:10"
+    },
+    "fee": "10,000円（税込）",
+    "id": "shinryo-joho-kanrishi-20",
+    "name": "診療情報管理士 認定試験 第20回（2027年）",
+    "search": "診療情報管理士 認定試験 日本病院会 通信教育",
+    "srcLabel": "公式ページ（日本病院会）",
+    "srcUrl": "https://jha-e.jp/front-pages/view/638"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2026年度は第77回が2026年10月7日締切でした",
+      "value": "未発表"
+    },
+    "detail": "医療秘書の実務・医学基礎・医療事務を測る検定で、個人受験は協議会の申込フォームから申し込み受験料を振り込みます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年度は6月27日・11月7日実施",
+      "value": "未発表（例年6月・11月の年2回）"
+    },
+    "fee": "3級5,000円・2級6,000円・準1級7,000円・1級8,000円（2026年度・個人受験）",
+    "id": "iryo-hisho-ginou-kentei-2027",
+    "name": "医療秘書技能検定（2027年度・次回未発表）",
+    "search": "医療秘書技能検定 医療秘書教育全国協議会 1級 準1級 2級 3級",
+    "srcLabel": "公式ページ（医療秘書教育全国協議会）",
+    "srcUrl": "https://www.medical-secretary.jp/"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2026-12-23T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "東京都・中央試験センター実施分",
+      "value": "2026年12月23日（受付：12月14日〜12月23日）"
+    },
+    "detail": "自動火災報知設備等の工事・整備・点検ができる甲種第4類で、申込は消防試験研究センターの電子申請または書面申請で行う。",
+    "exam": "2027-02-14",
+    "examBox": {
+      "label": "試験日",
+      "note": "東京都実施分",
+      "value": "2027年2月14日（日）"
+    },
+    "fee": "6,600円（甲種・非課税）",
+    "id": "shoubou-setsubi-kou4-tokyo",
+    "name": "消防設備士 甲種第4類（東京都・2027年2月14日実施）",
+    "search": "消防設備士 甲種第4類 東京都 中央試験センター",
+    "srcLabel": "公式ページ（一般財団法人消防試験研究センター）",
+    "srcUrl": "https://shinsei.shoubo-shiken.or.jp/shoubou_ia/iajs9001.do?download=1&menjo_kbn=2&ki_kbn=2&nendo=2026"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "",
+      "value": "未発表（申込受付は2027年2月末開始予定）"
+    },
+    "detail": "天文・宇宙の知識を4級から1級で測る検定で、第23回の申込方法・締切は公式発表待ちである。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "オンライン試験（2・3・4級）も実施予定",
+      "value": "2027年6月上旬予定（日程未発表）"
+    },
+    "fee": "未発表（第22回は4級4,400円・3級5,000円・2級6,200円・1級6,700円・税込）",
+    "id": "tenmon-uchu-kentei-23",
+    "name": "第23回 天文宇宙検定",
+    "search": "天文宇宙検定 第23回 2027年6月",
+    "srcLabel": "公式ページ（一般社団法人天文宇宙教育振興協会）",
+    "srcUrl": "https://www.astro-test.org/news/6648/"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "2027-01-18T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "",
+      "value": "2027年1月18日必着（受付：2026年12月1日〜）"
+    },
+    "detail": "硬筆と毛筆それぞれ6級から1級まであり、個人受験は日本書写技能検定協会公式サイトからインターネットで申し込む。",
+    "exam": "2027-02-07",
+    "examBox": {
+      "label": "試験日",
+      "note": "硬筆は午前10時、毛筆は午後1時説明開始",
+      "value": "2027年2月7日（日）"
+    },
+    "fee": "硬筆1,200円〜7,500円／毛筆1,400円〜8,000円（級別）",
+    "id": "shosha-ginou-kentei-r8-3",
+    "name": "令和8年度第3回 硬筆・毛筆書写技能検定",
+    "search": "書写技能検定 硬筆 毛筆 令和8年度第3回",
+    "srcLabel": "公式ページ（一般財団法人日本書写技能検定協会）",
+    "srcUrl": "https://www.nihon-shosha.or.jp/schedule.html"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "2027-01-10T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2026年12月4日9:00受付開始",
+      "value": "2027年1月10日（日）23:59"
+    },
+    "detail": "文章の読解力と作成力を級別に認定する検定で、個人受検はインターネットの受検者マイページから申し込む。",
+    "exam": "2027-02-14",
+    "examBox": {
+      "label": "試験日",
+      "note": "個人受検・年1回",
+      "value": "2027年2月14日（日）"
+    },
+    "fee": "2級6,500円／準2級・3級5,500円／4級4,500円（税込）",
+    "id": "bunshouken",
+    "name": "文章読解・作成能力検定（文章検）2026年度個人受検",
+    "search": "文章読解・作成能力検定 文章検 申込締切 試験日",
+    "srcLabel": "公式ページ（日本漢字能力検定協会）",
+    "srcUrl": "https://www.kanken.or.jp/bunshouken/personal/"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "2027-04-13T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "インターネット申込期間2027年2月1日〜4月13日",
+      "value": "2027年4月13日（火）"
+    },
+    "detail": "化粧品・美容と肌悩み対策の知識を問う会場試験で、公式サイトからインターネットで申し込む。",
+    "exam": "2027-05-23",
+    "examBox": {
+      "label": "試験日",
+      "note": "1級・2級は年2回（5月・11月）会場実施",
+      "value": "2027年5月23日（日）"
+    },
+    "fee": "8,800円（1・2級併願19,800円）",
+    "id": "cosme-kentei-2",
+    "name": "第28回 日本化粧品検定2級",
+    "search": "日本化粧品検定 2級 第28回 申込締切 試験日",
+    "srcLabel": "公式ページ（日本化粧品検定協会）",
+    "srcUrl": "https://cosme-ken.org/"
   }
 ];
