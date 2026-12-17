@@ -2468,7 +2468,13 @@ var EXAMS = [
     "studyHours": 200,
     "studyText": "看護師資格（または受験資格）＋保健師学科1年以上の履修が前提。国試対策は約150〜250時間",
     "passRate": "87.1%（2025年度・第112回）",
-    "applyMethod": "受験願書等の書類を保健師国家試験運営本部事務所へ郵送、または運営臨時事務所へ持参"
+    "applyMethod": "受験願書等の書類を保健師国家試験運営本部事務所へ郵送、または運営臨時事務所へ持参",
+    "materials": [
+      {
+        "label": "保健師国家試験のためのレビューブック 2027（メディックメディア）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18576993%2F"
+      }
+    ]
   },
   {
     "id": "juudou-seifukushi",
@@ -2494,7 +2500,13 @@ var EXAMS = [
     "studyHours": 600,
     "studyText": "養成施設3年間の課程修了が前提。在学中の自習・国試対策は約400〜800時間",
     "passRate": "71.5%（2025年度・第34回）",
-    "applyMethod": "受験書類を原則書留郵便で柔道整復研修試験財団へ送付（持参も可）"
+    "applyMethod": "受験書類を原則書留郵便で柔道整復研修試験財団へ送付（持参も可）",
+    "materials": [
+      {
+        "label": "徹底攻略！国家試験過去問題集柔道整復師用（2027） 第25回〜第34回（医道の日本社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18706275%2F"
+      }
+    ]
   },
   {
     "id": "anma-massage-shiatsushi",
@@ -2520,7 +2532,13 @@ var EXAMS = [
     "studyHours": 500,
     "studyText": "養成施設3年間の課程修了が前提。在学中の自習・国試対策は約400〜600時間",
     "passRate": "85.0%（2025年度・第34回）",
-    "applyMethod": "受験書類を書留郵便で東洋療法研修試験財団へ送付、または持参"
+    "applyMethod": "受験書類を書留郵便で東洋療法研修試験財団へ送付、または持参",
+    "materials": [
+      {
+        "label": "徹底攻略！国家試験過去問題集あん摩マッサージ指圧師用（2027） 第25回〜第34回（医道の日本社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18706273%2F"
+      }
+    ]
   },
   {
     "id": "hari-kyuu-shi",
@@ -2546,7 +2564,13 @@ var EXAMS = [
     "studyHours": 600,
     "studyText": "養成施設3年間の課程修了が前提。在学中の自習・国試対策は約500〜700時間",
     "passRate": "はり師67.2%・きゅう師70.5%（2025年度・第34回）",
-    "applyMethod": "受験書類を書留郵便で東洋療法研修試験財団へ送付、または持参"
+    "applyMethod": "受験書類を書留郵便で東洋療法研修試験財団へ送付、または持参",
+    "materials": [
+      {
+        "label": "徹底攻略！国家試験過去問題集はり師きゅう師用（2027） 第25回〜第34回（医道の日本社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18706274%2F"
+      }
+    ]
   },
   {
     "id": "denki-koujishi-1",
@@ -2572,7 +2596,13 @@ var EXAMS = [
     "studyHours": 225,
     "studyText": "約150〜300時間（第二種の知識がある人は約100〜150時間、初学者は多め）",
     "passRate": "学科57.4%・技能58.1%（2025年度・上期下期合計）",
-    "applyMethod": "原則インターネット申込（電気技術者試験センターのマイページ）。やむを得ない場合は書面申込も可"
+    "applyMethod": "原則インターネット申込（電気技術者試験センターのマイページ）。やむを得ない場合は書面申込も可",
+    "materials": [
+      {
+        "label": "2027年版 第一種電気工事士学科試験 完全解答（オーム社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18930632%2F"
+      }
+    ]
   },
   {
     "id": "energy-kanrishi",
@@ -2594,7 +2624,11 @@ var EXAMS = [
     "fee": "17,000円",
     "detail": "受験料は2026年度の実績で、2027年度の日程・金額は未発表です。",
     "srcUrl": "https://www.eccj.or.jp/mgr1/pdf/plan26.pdf",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 400,
+    "studyText": "300〜500時間程度が一般的な目安。理工系の基礎や関連資格がある人は短め、物理・数学から学ぶ人は長めに見込むとよい。",
+    "passRate": "34.4%（令和8年度・2026年度）",
+    "applyMethod": "省エネルギーセンターのホームページからインターネットで申し込む（令和8年度はインターネット申込のみ）。熱分野・電気分野のいずれかを選んで受験する。"
   },
   {
     "id": "kogai-taiki-1",
@@ -2616,7 +2650,11 @@ var EXAMS = [
     "fee": "12,300円",
     "detail": "受験料は2026年度の実績で、2027年度の日程は未発表です。",
     "srcUrl": "https://www.city.sapporo.jp/s074/230050.html",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 250,
+    "studyText": "200〜300時間程度が一般的な目安。6科目あり計算問題も多いため、科目合格制度で複数年に分ける計画も立てやすい。",
+    "passRate": "34.4%（2025年度・大気関係第一種）",
+    "applyMethod": "産業環境管理協会の案内に従い、例年7月にインターネットで申し込み、受験手数料を納付する。受験資格に年齢・実務経験の制限はない。"
   },
   {
     "id": "kankyo-keiryoshi-nodo",
@@ -2638,7 +2676,11 @@ var EXAMS = [
     "fee": "8,500円（第77回・次回分は未発表）",
     "detail": "受験手数料は収入印紙で納付します。",
     "srcUrl": "https://www.meti.go.jp/information/license/data/pdf/c260619aj_01.pdf",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 400,
+    "studyText": "300〜500時間程度（数百時間）が一般的な目安。化学の基礎知識があるかどうかで必要な時間は大きく変わる。",
+    "passRate": "16.8%（第76回・2025年12月実施、濃度関係）",
+    "applyMethod": "経済産業省の公示に従い、願書作成フォームで受験願書を作成・印刷し、収入印紙を貼付して簡易書留で郵送する。受験資格に制限はないが、登録には実務経験や講習修了等の要件がある。"
   },
   {
     "id": "gijutsushi-1ji",
@@ -2660,7 +2702,11 @@ var EXAMS = [
     "fee": "13,000円",
     "detail": "受験料は2026年度の実績で、2027年度の日程は未発表です。",
     "srcUrl": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413549_00010.htm",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 300,
+    "studyText": "200〜400時間程度が一般的な目安。専門部門の基礎知識がある人は短め、基礎科目の範囲が広いため過去問演習の時間を確保したい。",
+    "passRate": "33.8%（令和7年度・2025年度、全技術部門）",
+    "applyMethod": "日本技術士会へ、WEB申請窓口または書留郵便で受験申込書類を提出する（令和8年度は両方式あり）。受験資格に年齢・学歴・業務経歴の制限はない。"
   },
   {
     "id": "zenkoku-tsuyaku-annaishi",
@@ -2682,7 +2728,11 @@ var EXAMS = [
     "fee": "14,850円",
     "detail": "受験料は1言語分（2026年度実績）で、2027年度の日程は未発表です。",
     "srcUrl": "https://atsoho.com/blog/japan-tourism-agency-national-guide-interpreter",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 750,
+    "studyText": "500〜1,000時間程度が目安で、1〜2年かけて準備する人が多い。外国語の現在の水準と科目免除の有無で必要な時間は大きく変わる。",
+    "passRate": "14.7%（2025年度・最終合格率、筆記免除者を含む）",
+    "applyMethod": "日本政府観光局（JNTO）の施行要領に従い、電子申請のみで願書を受け付ける。免除を使う場合は受付期間内に証明書類をアップロードして申請する。"
   },
   {
     "id": "kokunai-ryoko-kanrisha",
@@ -2704,7 +2754,11 @@ var EXAMS = [
     "fee": "8,000円",
     "detail": "別途システム利用料660円がかかる場合があります。",
     "srcUrl": "https://www.mlit.go.jp/kankocho/seisaku_seido/ryokogyoho/kanrisha.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 200,
+    "studyText": "150〜250時間程度が一般的な目安。旅行業の実務経験や地理の知識がある人は短め、法令・約款・運賃計算が初めての人は長めに見込むとよい。",
+    "passRate": "28.6%（2026年度、科目免除者を含む）",
+    "applyMethod": "全国旅行業協会（ANTA）の受験者専用サイトからインターネットで申し込み、試験期間内の希望日時・会場を選んでCBT方式で受験する。"
   },
   {
     "id": "unkan-kanrisha-ryokaku",
@@ -2726,7 +2780,11 @@ var EXAMS = [
     "fee": "6,000円＋システム利用料660円",
     "detail": "受験には実務経験1年以上または基礎講習修了が必要です。",
     "srcUrl": "https://www.shikaku-mondai.com/unkanryokaku",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 75,
+    "studyText": "50〜100時間程度が一般的な目安。実務経験や法令知識の有無で変わるため、初学者は2〜4か月程度の学習期間を見込むとよい。",
+    "passRate": "42.7%（令和8年度第1回・旅客）",
+    "applyMethod": "運行管理者試験センターの受験申請サイトで申請し、書類審査の完了後にCBT試験専用サイトで会場・日時を予約して受験手数料等を支払う。受験には1年以上の実務経験か、旅客の基礎講習修了が必要。"
   },
   {
     "id": "nikyuu-gasoline-seibishi",
@@ -2748,7 +2806,11 @@ var EXAMS = [
     "fee": "学科12,500円・実技18,000円",
     "detail": "2027年1月から二級自動車（総合）へ移行し、旧区分の試験も併行して実施されます。",
     "srcUrl": "https://www.hasp.or.jp/system/wp-content/uploads/2026/04/令和8年度自動車整備士登録・検定試験実施計画.pdf",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 1000,
+    "studyText": "取得ルートで大きく異なる。養成施設の2年課程では学科・実習を合わせて1,700時間を超える例もあり、実務経験者は学科・実技対策として数百時間以上を見込む必要がある。",
+    "passRate": "学科92.0%（令和7年度第2回・養成施設修了見込み者中心）／学科61.9%（同年度第1回・実務経験者中心）",
+    "applyMethod": "最寄りの自動車整備振興会の窓口で、受験申請書・写真・受験資格を証明する書類等を提出して自動車整備技能登録試験に申請する。なお2027年1月から二級は「総合」「二輪」に再編されるため、最新の実施案内を確認すること。"
   },
   {
     "id": "kisho-yohoshi",
@@ -2770,7 +2832,11 @@ var EXAMS = [
     "fee": "11,400円",
     "detail": "学科試験の免除がある場合は受験料が減額されます。",
     "srcUrl": "https://sala-money.com/weather-forecaster-exam-date/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 900,
+    "studyText": "800〜1,000時間程度が一般的な目安。毎日2時間勉強しても1年〜1年半ほどかかる計算で、複数回受験する人も多い。",
+    "passRate": "4.3%（第66回・2026年8月実施）",
+    "applyMethod": "気象業務支援センターの試験案内に従い、受験申請書を郵送のみで提出し、試験手数料を銀行振込で納める。インターネット申請はない。"
   },
   {
     "id": "bousaishi",
@@ -2792,7 +2858,11 @@ var EXAMS = [
     "fee": "3,000円",
     "detail": "別途教本代4,000円・認証登録料5,000円と研修参加費がかかる場合があります。",
     "srcUrl": "https://www.pref.shiga.lg.jp/as00/press-release/24730.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 30,
+    "studyText": "事前学習・レポート作成に15〜20時間程度、2日間の研修講座と復習を合わせて合計30時間前後が目安。",
+    "passRate": "公式非公表（年度別の合格率の公式公表は確認できず。研修修了者が受験するため、一般の試験とは単純比較できない）",
+    "applyMethod": "日本防災士機構が認証する研修機関の防災士養成研修講座に申し込み、事前課題の提出と2日間の研修受講を経て資格取得試験を受ける。あわせて普通救命講習の修了も必要で、合格後に同機構へ認証登録を申請する。"
   },
   {
     "id": "shoken-gaiin-1",
@@ -2902,7 +2972,13 @@ var EXAMS = [
     "fee": "29,700円",
     "detail": "受験料・締切は申込窓口や試験の種類により異なる場合があります。",
     "srcUrl": "https://www.britishcouncil.jp/en/exam/ielts/test-dates-fees-locations/paper-computer",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "materials": [
+      {
+        "label": "IELTS語彙文法でる500問 Target7.0（Gakken）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18124754%2F"
+      }
+    ]
   },
   {
     "id": "eiken-s-cbt",
@@ -2946,7 +3022,13 @@ var EXAMS = [
     "fee": "TOPIK I 5,000円・TOPIK II 7,700円",
     "detail": "会場は先着順で埋まるため早めの申込が推奨されています。",
     "srcUrl": "https://asiacc.com/blog/9230/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "materials": [
+      {
+        "label": "韓国語能力試験TOPIK I 聞き取り対策（秀和システム）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18246774%2F"
+      }
+    ]
   },
   {
     "id": "chuken",
@@ -3386,7 +3468,13 @@ var EXAMS = [
     "fee": "各16,500円（2科目合計33,000円）",
     "detail": "セット割はなく、科目ごとに受験料を支払います。",
     "srcUrl": "https://infla-lab.com/blog/lpic-linuc-meaningless/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "materials": [
+      {
+        "label": "徹底攻略 LPIC レベル1教科書＆問題集［Version 5.0］対応（インプレス）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17615516%2F"
+      }
+    ]
   },
   {
     "id": "interior-coordinator",
@@ -6445,5 +6533,445 @@ var EXAMS = [
     "search": "FASS検定 経理・財務スキル検定 日本CFO協会",
     "srcLabel": "日本CFO協会・FASS検定案内",
     "srcUrl": "https://www.cfo.jp/fass/assets/files/fass_exam/fass_pamph_2026.pdf"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2級～Basicは随時施行。試験日等は各ネット試験会場で決定するため、受験希望会場に確認して申し込む。1級は統一試験日が設定される。",
+      "value": "随時（ネット試験）"
+    },
+    "detail": "日本商工会議所の検定で、文書作成・データ活用・プレゼン資料作成の分野ごとに、実務で使うPC操作とビジネス文書・資料作成の技能を測る。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年度日程表では2級～Basicは随時施行、全国統一試験日は毎月第3金曜日とされている。",
+      "value": "随時（ネット試験）"
+    },
+    "fee": "1級11,000円、2級7,700円、3級5,500円、Basic4,400円（税込）",
+    "id": "nissho-pc-kentei-bunsho-2kyu",
+    "name": "日商PC検定（文書作成2級等）",
+    "search": "日商PC検定 文書作成 データ活用 プレゼン資料作成 2級 3級 Basic 日本商工会議所",
+    "srcLabel": "大阪商工会議所 2026年度検定試験日程表",
+    "srcUrl": "https://www.osaka.cci.or.jp/Jigyou/Kentei/pdf/26kentei_nittei.pdf"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "毎月実施され、全国の会場から場所を選んで申し込む。申込締切は会場・実施月ごとに確認が必要。",
+      "value": "随時（毎月実施・会場ごと）"
+    },
+    "detail": "プログラミングの概念理解度をレベル1～6の6段階で評価する検定で、情報Ⅰの学習到達度確認や入試での参考資格としても使われている。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "ビジュアル言語、テキスト言語（JavaScript・Python・Java）で受験可能とされている。",
+      "value": "毎月実施（会場ごと）"
+    },
+    "fee": "レベル1 2,200円～レベル6 8,800円（税込、レベルにより異なる）",
+    "id": "programming-noryoku-kentei-proken",
+    "name": "プログラミング能力検定（プロ検）",
+    "search": "プログラミング能力検定 プロ検 レベル1 レベル6 ビジュアル言語 テキスト言語",
+    "srcLabel": "こどもとIT プログラミング能力検定（プロ検）毎月実施・受験料",
+    "srcUrl": "https://edu.watch.impress.co.jp/docs/news/2052870.html"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2026年度は前期7月12日・後期11月29日に実施され、後期は終了。例年7月と11月の年2回実施で、次回申込期間は未発表のため公式案内を確認する。",
+      "value": "次回未発表"
+    },
+    "detail": "公益財団法人画像情報教育振興協会（CG-ARTS）の検定で、デザインや2次元CGの基礎から映像制作、3次元CG制作の知識・技能を測る。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年度は7月12日と11月29日。次回日程は未発表。",
+      "value": "次回未発表（例年7月・11月）"
+    },
+    "fee": "ベーシック6,050円、エキスパート7,150円（税込、2026年度改定）",
+    "id": "cg-creator-kentei",
+    "name": "CGクリエイター検定（次回未発表・例年7月/11月）",
+    "search": "CGクリエイター検定 CG-ARTS ベーシック エキスパート 3DCG 映像制作",
+    "srcLabel": "CGクリエイター検定エキスパート 2026年度日程・受験料",
+    "srcUrl": "https://shikakui-shikaku.jp/en/exam/cg-creator-kentei-expert.html"
+  },
+  {
+    "cat": "komuin",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2026年は出願期間9月8日～10月15日で終了。例年9月～10月に出願する流れで、次回日程は未発表のため受験要項を確認する。",
+      "value": "次回未発表"
+    },
+    "detail": "法学検定試験委員会が実施する、法律の学力を測る民間検定。ベーシック・スタンダード・アドバンストの3コースがあり、公務員試験や法律系資格へのステップにも使われる。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年は11月29日に実施。年1回、例年11月下旬。",
+      "value": "次回未発表（例年11月下旬）"
+    },
+    "fee": "ベーシック〈基礎〉4,400円、スタンダード〈中級〉6,600円、アドバンスト〈上級〉9,900円（税込）",
+    "id": "hogaku-kentei",
+    "name": "法学検定（次回未発表・例年11月下旬）",
+    "search": "法学検定 法学検定試験 ベーシック スタンダード アドバンスト 法律",
+    "srcLabel": "法学検定試験 2026年日程・受験料（受験要項に基づく）",
+    "srcUrl": "https://atsoho.com/blog/law-exam"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "2027-02-07T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "第70回公開試験の申込期間は2026年12月1日～2027年2月7日。",
+      "value": "2027年2月7日"
+    },
+    "detail": "サーティファイ著作権検定委員会が主催し、著作権法の基礎知識や具体的事例での判断力を測る検定。知的財産管理技能検定の受検資格にも関係する。",
+    "exam": "2027-02-14",
+    "examBox": {
+      "label": "試験日",
+      "note": "リモートWebテストによる在宅・在社受験。第70回は初級のみで、上級の実施はない。",
+      "value": "2027年2月14日（日）"
+    },
+    "fee": "初級5,800円（税込）。上級は8,700円（税込）だが第70回は上級実施なし",
+    "id": "business-chosakuken-kentei",
+    "name": "ビジネス著作権検定（著作権検定）第70回・初級",
+    "search": "ビジネス著作権検定 著作権検定 初級 上級 サーティファイ",
+    "srcLabel": "サーティファイ ビジネス著作権検定 試験日程・受験方法",
+    "srcUrl": "https://www.sikaku.gr.jp/bc/individual/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "オンライン監視試験またはテストセンターで受験。空き状況は公式サイトで確認",
+      "value": "随時申込"
+    },
+    "detail": "Google Cloud上で安全で拡張性・信頼性の高いソリューションを設計・管理する能力を評価する認定資格です。日本語でも受験できます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "標準試験は2時間、有効期間は2年間",
+      "value": "随時"
+    },
+    "fee": "$200（税別、更新試験は$100・税別）",
+    "id": "google-cloud-professional-cloud-architect",
+    "name": "Google Cloud Professional Cloud Architect",
+    "search": "Google Cloud Professional Cloud Architect PCA GCP クラウドアーキテクト",
+    "srcLabel": "Google Cloud公式",
+    "srcUrl": "https://cloud.google.com/certification/cloud-architect/?hl=ja"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "例年7月頃に受験申請受付。2026年度は7月1日～7月31日でした",
+      "value": "次回未発表"
+    },
+    "detail": "事業場の労働衛生水準の向上のため、診断・指導を行う国家資格です。学歴に応じた衛生の実務経験など受験資格が定められています。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "例年10月頃に筆記試験、翌年1月頃に口述試験。2026年度筆記は10月21日でした",
+      "value": "次回未発表"
+    },
+    "fee": "24,700円（非課税、2026年度）",
+    "id": "roudou-eisei-consultant",
+    "name": "労働衛生コンサルタント（次回未発表）",
+    "search": "労働衛生コンサルタント 労働安全衛生法 安全衛生技術試験協会",
+    "srcLabel": "厚生労働省公式",
+    "srcUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/newpage_04164.html"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "例年7月頃にインターネット申込。2026年度は7月1日9時～7月31日17時でした",
+      "value": "次回未発表"
+    },
+    "detail": "有害物質を扱い排出水量が1日1万m3以上の工場などで、水質汚濁防止に関する技術的事項を管理する国家資格です。受験資格に学歴・経験の制限はありません。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "例年10月の最初の日曜日頃。2026年度は10月4日でした",
+      "value": "次回未発表"
+    },
+    "fee": "12,300円（非課税、2026年度）",
+    "id": "kougai-boushi-kanrisha-suishitsu-1",
+    "name": "公害防止管理者 水質関係第一種（次回未発表）",
+    "search": "公害防止管理者 水質関係第一種 水質1種 産業環境管理協会",
+    "srcLabel": "札幌市公式（2026年度受験案内）",
+    "srcUrl": "https://www.city.sapporo.jp/s074/230050.html"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "都道府県知事指定の研修事業者が実施する指定講習へ申し込む。日程・定員は実施機関ごとに異なる",
+      "value": "随時（講習ごと）"
+    },
+    "detail": "介護保険の福祉用具貸与・販売事業所で、利用者に合った福祉用具の選定について専門的知識に基づき助言する資格です。受講資格に要件はありません。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "指定講習53時間を修了して資格取得。保健師・看護師・介護福祉士等の国家資格保有者は講習なしで業務可",
+      "value": "試験なし（講習修了型）"
+    },
+    "fee": "実施機関により異なる（埼玉県掲載例：48,000円～59,950円・税込）",
+    "id": "fukushi-yougu-senmon-soudanin",
+    "name": "福祉用具専門相談員",
+    "search": "福祉用具専門相談員 指定講習 福祉用具貸与 販売",
+    "srcLabel": "埼玉県公式（指定講習実施状況）",
+    "srcUrl": "https://www.pref.saitama.lg.jp/a0603/yougukousyu/yougukousyu-jissijyoukyou.html"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "養成施設卒業後、住所地の都道府県知事へ免許申請する",
+      "value": "随時（免許申請）"
+    },
+    "detail": "都道府県知事の免許を受け、栄養士の名称を用いて栄養指導に従事する資格です。厚生労働大臣指定の養成施設（2年制から4年制）の所定課程修了が原則で、国家試験はありません。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "国家試験はなく、現在、試験で取得する方法はありません",
+      "value": "試験なし"
+    },
+    "fee": "試験料なし（免許申請手数料は住所地の都道府県で確認）",
+    "id": "eiyoushi",
+    "name": "栄養士",
+    "search": "栄養士 免許 養成施設 都道府県知事 管理栄養士との違い",
+    "srcLabel": "東京都保健医療局公式",
+    "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/kenkou/kenko_zukuri/ei_syo/menkyo"
+  },
+  {
+    "id": "boiler-1",
+    "cat": "gijutsu",
+    "name": "一級ボイラー技士試験",
+    "search": "一級ボイラー技士 1級ボイラー 安全衛生技術試験協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（センター別）",
+      "note": "安全衛生技術センターごとに日程が異なるため公式案内で要確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "年複数回（センター別）",
+      "note": "例年6月・9月・11月・1月・3月頃に各センターで実施"
+    },
+    "fee": "8,800円（非課税）",
+    "detail": "労働安全衛生法に基づく国家免許。二級ボイラー技士免許保有者など受験資格が必要。学科4科目40問・4時間。",
+    "srcUrl": "https://jsite.mhlw.go.jp/niigata-roudoukyoku/hourei_seido_tetsuzuki/anzen_eisei/roudouanzenkankei/menkyo.html",
+    "srcLabel": "新潟労働局（免許試験案内）"
+  },
+  {
+    "id": "mobile-crane-operator",
+    "cat": "gijutsu",
+    "name": "移動式クレーン運転士免許試験",
+    "search": "移動式クレーン運転士 ラフタークレーン 安全衛生技術試験協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（センター別）",
+      "note": "学科・実技ともセンターごとに受付期間が異なる"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "年複数回（センター別）",
+      "note": "学科合格後に実技試験。実技教習修了で実技免除の場合あり"
+    },
+    "fee": "学科8,800円、実技14,000円（いずれも非課税）",
+    "detail": "つり上げ荷重5トン以上の移動式クレーン運転に必要な国家免許。学科4科目と実技（運転・合図）で判定する。",
+    "srcUrl": "https://www.exam.or.jp/wp-content/uploads/2025/12/jitugi_R8.pdf",
+    "srcLabel": "安全衛生技術試験協会 実技試験案内（令和8年度）"
+  },
+  {
+    "id": "courts-general-2027",
+    "cat": "komuin",
+    "name": "裁判所職員採用一般職試験（裁判所事務官・大卒程度）令和9年度",
+    "search": "裁判所職員 一般職 大卒程度 裁判所事務官 令和9年度",
+    "deadline": "2027-04-05T23:59:00",
+    "exam": "2027-05-08",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年4月5日",
+      "note": "申込受付は2027年3月12日午前10時から。締切時刻は受験案内で要確認"
+    },
+    "examBox": {
+      "label": "第1次試験日",
+      "value": "2027年5月8日",
+      "note": "第2次筆記（小論文）も同日、人物試験は6月7日〜7月2日"
+    },
+    "fee": "公式受験案内で要確認",
+    "detail": "最高裁判所が人事院とは別に実施する裁判所事務官の採用試験。令和9年度日程が裁判所公式サイトに掲載されている。",
+    "srcUrl": "https://www.courts.go.jp/saiyo/sikenjoho/siken/index.html",
+    "srcLabel": "裁判所 採用試験情報"
+  },
+  {
+    "id": "koucha-kentei-13",
+    "cat": "sonota",
+    "name": "紅茶検定 第13回（ベーシック・アドバンス）",
+    "search": "紅茶検定 ベーシック アドバンス 日本紅茶協会",
+    "deadline": "2027-01-21T23:59:00",
+    "exam": "2027-02-21",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月21日",
+      "note": "申込にはマイページ登録が必要"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月21日",
+      "note": "オンライン（PC／スマホ／タブレット、カメラ付き）"
+    },
+    "fee": "公式サイトで要確認（級により異なる）",
+    "detail": "紅茶のいれ方・産地・歴史文化などの知識を問う検定。ベーシックとアドバンスの2級で実施される。",
+    "srcUrl": "https://www.kentei-uketsuke.com/tea/",
+    "srcLabel": "紅茶検定公式サイト"
+  },
+  {
+    "id": "cheese-professional",
+    "cat": "sonota",
+    "name": "チーズプロフェッショナル資格認定試験（2027年度・次回未発表）",
+    "search": "チーズプロフェッショナル CPA チーズプロフェッショナル協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表",
+      "note": "2026年度は3月2日〜6月15日に申込受付（参考）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表",
+      "note": "2026年度は一次CBT 7月17日〜8月20日、二次10月5日（参考）"
+    },
+    "fee": "一次 非会員25,300円／会員16,500円（2026年度・1回受験、税込）",
+    "detail": "チーズの知識と取扱い、接客説明の習熟度を認定する呼称資格。一次CBTと二次テイスティング・記述で判定する。",
+    "srcUrl": "https://cheese-professional.com/upfiles/files/2026%20CP%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%8520260206.pdf",
+    "srcLabel": "チーズプロフェッショナル協会 2026年度募集要項"
+  },
+  {
+    "id": "shouken-analyst-cma-level2",
+    "cat": "kaikei",
+    "name": "証券アナリスト（CMA）第2次レベル試験（次回未発表・例年6月上旬）",
+    "search": "証券アナリスト CMA 第2次レベル 日本証券アナリスト協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表",
+      "note": "例年3月中旬〜4月中旬に出願受付"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "例年6月上旬",
+      "note": "午前・午後各180分の総合試験、年1回"
+    },
+    "fee": "17,500円（別途講座受講料）",
+    "detail": "第1次レベル3科目合格と第2次レベル講座修了が受験前提。証券分析・財務分析など6分野を1日で問う最終試験。",
+    "srcUrl": "https://www.tac-school.co.jp/file/1/tac/terms/pdf/analyst_27_1ji_haru.pdf",
+    "srcLabel": "TAC証券アナリスト講座案内（2027年合格目標）"
+  },
+  {
+    "id": "ruby-silver-v3",
+    "cat": "it",
+    "name": "Ruby技術者認定試験 Silver version 3",
+    "search": "Ruby Silver version3 Ruby Association 認定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時",
+      "note": "Prometricテストセンターで随時受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時",
+      "note": "CBT 90分・50問、合格基準75%、Ruby 3.1.x対象"
+    },
+    "fee": "USD 150",
+    "detail": "Rubyの文法・クラス・オブジェクト・組み込みライブラリの基礎知識を認定するRuby Associationの試験。",
+    "srcUrl": "https://www.ruby.or.jp/en/certification/examination/",
+    "srcLabel": "Ruby Association公式"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "全国のオデッセイコミュニケーションズCBTテストセンターでほぼ一年中実施。希望する会場・日時を選んで申し込む。",
+      "value": "随時"
+    },
+    "detail": "PHPプログラミングの基本知識を問う入門レベルの認定試験。主教材は『独習PHP 第4版』で、ITスキル標準（ITSS）レベル1に位置付けられている。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "CBT方式。試験時間60分、40問の選択式で、7割正解で合格。",
+      "value": "随時"
+    },
+    "fee": "12,000円（税抜。学校法人の生徒・先生は50%オフ）",
+    "id": "php8-novice",
+    "name": "PHP8技術者認定初級試験",
+    "search": "PHP8 技術者認定 初級試験 PHP技術者認定機構 CBT",
+    "srcLabel": "PHP技術者認定機構 PHP8初級試験",
+    "srcUrl": "https://www.phpexam.jp/summary/novice8"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "公式サイトでは次回の申込期間は9月予定と案内されており、具体的な申込締切日は未発表。",
+      "value": "2027年9月予定（詳細未発表）"
+    },
+    "detail": "日本統計学会が認定する統計検定の最高級で、大学院水準の統計と数学を問う論述式試験。データ解析を遂行する統計専門力を測る。",
+    "exam": "2027-11-07",
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回のPBT（紙）方式。「統計数理」「統計応用」の2科目で、両方に合格すると1級合格。",
+      "value": "2027年11月7日（日）予定"
+    },
+    "fee": "統計数理・統計応用 各8,000円、同時受験12,000円（税込。2026年試験要項）",
+    "id": "toukei1",
+    "name": "統計検定1級",
+    "search": "統計検定1級 統計数理 統計応用 PBT 日本統計学会",
+    "srcLabel": "統計検定公式サイト（統計質保証推進協会）",
+    "srcUrl": "https://www.toukei-kentei.jp/"
+  },
+  {
+    "cat": "kaikei",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "次回（2027年度）の申込期間は未発表。2027年度以降は資格試験・研修制度の見直しが案内されているため、公式発表を確認すること。",
+      "value": "未発表"
+    },
+    "detail": "日本アクチュアリー会が実施する、保険・年金の数理を専門とするアクチュアリーの資格試験。第1次試験5科目と第2次試験2科目の全科目合格などが正会員要件となる。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "年1回実施。第1次試験は数学・生命保険数理・損害保険数理・年金数理・会計・経済・投資理論の5科目で、科目ごとに合格を積み上げられる。",
+      "value": "未発表（例年12月）"
+    },
+    "fee": "1科目8,500円（税込。2023年度資格試験以降）",
+    "id": "actuary-exam",
+    "name": "アクチュアリー試験（次回未発表）",
+    "search": "アクチュアリー試験 日本アクチュアリー会 第1次試験 第2次試験 保険数理",
+    "srcLabel": "日本アクチュアリー会 資格試験の受験資格緩和と受験料変更のお知らせ",
+    "srcUrl": "https://www.actuaries.jp/info/pdf/20230703.pdf"
   }
 ];
