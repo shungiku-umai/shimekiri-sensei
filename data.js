@@ -2966,7 +2966,13 @@ var EXAMS = [
     "studyHours": 80,
     "studyText": "約60〜100時間",
     "passRate": "2025年度一般受験者73.1％",
-    "applyMethod": "一般受験者はプロメトリックで、受験日の60日前から5営業日前までに全国のテストセンターを予約して申し込みます。"
+    "applyMethod": "一般受験者はプロメトリックで、受験日の60日前から5営業日前までに全国のテストセンターを予約して申し込みます。",
+    "materials": [
+      {
+        "label": "うかる！証券外務員一種 必修問題集 2026-2027年版（日経BP 日本経済新聞出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18735686%2F"
+      }
+    ]
   },
   {
     "id": "kashikin-shunin",
@@ -2988,7 +2994,17 @@ var EXAMS = [
     "fee": "8,500円",
     "detail": "2027年度の日程は未発表で、受験料は2026年度の実績です。",
     "srcUrl": "https://mamcamp.com/shikaku/kashikin-schedule/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 140,
+    "studyText": "約100〜180時間",
+    "passRate": "令和7年度（第20回）32.5％",
+    "applyMethod": "日本貸金業協会へ、個人はインターネットまたは郵送で申し込む。勤務先などがまとめる団体申込もある。",
+    "materials": [
+      {
+        "label": "2026年度版 貸金業務取扱主任者 合格テキスト（TAC出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18597595%2F"
+      }
+    ]
   },
   {
     "id": "jutaku-loan-adviser",
@@ -3132,7 +3148,17 @@ var EXAMS = [
     "fee": "3,800円〜13,800円",
     "detail": "受験料は級別（準4級3,800円〜1級13,800円）で、1級は11月のみ実施されます。",
     "srcUrl": "https://www.shikenwatch.com/en/articles/taisaku-chuken3/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 210,
+    "studyText": "約120〜300時間（3級）",
+    "passRate": "第118回（2026年6月実施）3級47.6％",
+    "applyMethod": "日本中国語検定協会へ、国内個人申込はインターネットまたは郵送で行う。",
+    "materials": [
+      {
+        "label": "中国語検定対策3級問題集［三訂版］《CD2枚付》（白水社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17239508%2F"
+      }
+    ]
   },
   {
     "id": "hsk",
@@ -3154,7 +3180,13 @@ var EXAMS = [
     "fee": "3,850円〜11,550円",
     "detail": "受験料は筆記試験の級別（1級3,850円〜6級11,550円）で、口語試験は別料金です。",
     "srcUrl": "https://mainichi-tyuugokugo.co.jp/blog/hsk/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "materials": [
+      {
+        "label": "中国語検定HSK公認テキスト4級改訂版（スプリックス）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F13533276%2F"
+      }
+    ]
   },
   {
     "id": "shuwa-tsuyakushi",
@@ -3242,7 +3274,17 @@ var EXAMS = [
     "fee": "7,000円（学割5,000円）",
     "detail": "申込後の日程変更・キャンセルはできません。",
     "srcUrl": "https://www.shikenwatch.com/exams/toukei-kentei/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 85,
+    "studyText": "約50〜120時間",
+    "passRate": "2025年（CBT方式）46.1％",
+    "applyMethod": "CBT方式で、オデッセイIDを登録し、オデッセイ コミュニケーションズのサイトで会場を探して直接申し込む。",
+    "materials": [
+      {
+        "label": "日本統計学会公式認定 統計検定2級公式問題集［CBT対応版］（実務教育出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17322710%2F"
+      }
+    ]
   },
   {
     "id": "suken",
@@ -3264,7 +3306,13 @@ var EXAMS = [
     "fee": "3級4,900円（級により異なる）",
     "detail": "個人受検は年17回程度実施され、回ごとに受けられる級が異なります。",
     "srcUrl": "https://seiseki-up-labo.com/suken-schedule-2026-2027/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "materials": [
+      {
+        "label": "実用数学技能検定 要点整理 数学検定準1級（日本数学検定協会）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17778086%2F"
+      }
+    ]
   },
   {
     "id": "rekiken",
@@ -3330,7 +3378,16 @@ var EXAMS = [
     "fee": "6,600円（事務手数料550円が別途）",
     "detail": "2028年7月から2級の科目体系が4科目に変わる予定です。",
     "srcUrl": "https://www.kentei.ne.jp/wp/wp-content/uploads/2026/02/2026RML.pdf",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyText": "公式目安なし（時間数の一般目安は確認できず）",
+    "passRate": "2025年度54.2％",
+    "applyMethod": "ネット試験で、CBT-Solutionsの申込専用ページから会場・日時を選んで予約するか、試験会場へ直接申し込む。",
+    "materials": [
+      {
+        "label": "リテールマーケティング（販売士）検定2級完全攻略問題集1000（成美堂出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17997407%2F"
+      }
+    ]
   },
   {
     "id": "color-coordinator",
@@ -3352,7 +3409,11 @@ var EXAMS = [
     "fee": "アドバンス7,700円・スタンダード5,500円",
     "detail": "IBT方式の受験料で、CBT方式は利用料2,200円が別途かかります。",
     "srcUrl": "https://kashihara-cci.or.jp/wp/wp-content/uploads/2026/03/各種検定日程表2026.pdf",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 90,
+    "studyText": "約30〜150時間（スタンダード30〜60時間、アドバンス100〜150時間）",
+    "passRate": "2025年度 スタンダード52.0％、アドバンス30.7％",
+    "applyMethod": "東京商工会議所の公式サイトから、受験方式（IBT／CBT）・クラス・希望日時を選んで申し込む。CBT方式ではテストセンターも選択する。"
   },
   {
     "id": "fukushi-jukankyo2",
@@ -3396,7 +3457,17 @@ var EXAMS = [
     "fee": "7,480円（申込システム利用料495円が別途）",
     "detail": "受験地・コースごとに定員があり、期間途中でも受付が終了する場合があります。",
     "srcUrl": "https://www.mental-health.ne.jp/procedure/pdf/guidance2026.pdf",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 40,
+    "studyText": "約30〜50時間",
+    "passRate": "第41回公開試験（2026年11月1日実施）II種47.7％",
+    "applyMethod": "個人申込は公式ホームページからのインターネット申込。10人以上の団体受験は団体申込も可能。",
+    "materials": [
+      {
+        "label": "メンタルヘルス・マネジメント検定試験公式テキスト2種 ラインケアコース〈第6版〉（中央経済社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18676478%2F"
+      }
+    ]
   },
   {
     "id": "mos-excel",
@@ -3418,7 +3489,13 @@ var EXAMS = [
     "fee": "12,980円（学割9,680円）",
     "detail": "一般レベル・エキスパートとも同額で、50分の実技試験です。",
     "srcUrl": "https://atsoho.com/blog/mos-excel-exam",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "materials": [
+      {
+        "label": "MOS Excel 365 対策テキスト＆問題集（富士通ラーニングメディア）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17544067%2F"
+      }
+    ]
   },
   {
     "id": "aws-clf",
@@ -3462,7 +3539,11 @@ var EXAMS = [
     "fee": "7,500円",
     "detail": "申込時に試験日時と会場を自分で選択します。",
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 150,
+    "studyText": "約100〜200時間（応用情報技術者試験合格者）",
+    "passRate": "令和7年度秋期 22.3％",
+    "applyMethod": "IPAの案内に従い、インターネットで申し込む。申込方法はインターネット申込みのみ。"
   },
   {
     "id": "nw",
@@ -3528,7 +3609,11 @@ var EXAMS = [
     "fee": "300 USD（税別・日本円では46,860円税込が目安）",
     "detail": "認定の有効期間は取得日から3年間です。",
     "srcUrl": "https://tech-go.jp/it-engineer/skill/network/certification/ccna",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 150,
+    "studyText": "約100〜200時間",
+    "passRate": "公式非公表（約20〜30％程度と推定されている）",
+    "applyMethod": "シスコ技術者認定試験からオンラインで申し込む。全国のテストセンターまたは自宅でのオンライン受験を選べる。"
   },
   {
     "id": "lpic1",
@@ -3556,7 +3641,11 @@ var EXAMS = [
         "label": "徹底攻略 LPIC レベル1教科書＆問題集［Version 5.0］対応（インプレス）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17615516%2F"
       }
-    ]
+    ],
+    "studyHours": 125,
+    "studyText": "約50〜200時間",
+    "passRate": "公式非公表（50％前後といわれている）",
+    "applyMethod": "Linux Professional Instituteで会員登録してLPI-IDを取得し、ピアソンVUEのアカウントから101試験・102試験の会場と日時を予約する。"
   },
   {
     "id": "interior-coordinator",
@@ -3644,7 +3733,11 @@ var EXAMS = [
     "fee": "8,800円",
     "detail": "商工会議所によっては別途事務手数料がかかる場合があります。",
     "srcUrl": "https://tool-erabi.com/articles/boki-net-toitsu.html",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 1500,
+    "studyText": "約1,000〜2,000時間",
+    "passRate": "第173回（2026年6月）21.2％",
+    "applyMethod": "受験を希望する地域の商工会議所で申込期間・方法を確認して申し込む。窓口・インターネット・郵送など利用できる方法は商工会議所によって異なる。"
   },
   {
     "id": "kensetsu-keirishi2",
@@ -7495,5 +7588,445 @@ var EXAMS = [
     "detail": "一般財団法人日本ビジネス技能検定協会が実施する、農業経営に特化した簿記検定です。2級は財務会計・原価計算の分野から25問出題され、合格基準は総得点の70%です。受験資格に制限はなく、2級と3級の併願も可能です。申込みはWEB申込み（アカウント登録が必要）です。",
     "srcUrl": "http://www.jab-kentei.or.jp/agri-boki/index.html",
     "srcLabel": "日本ビジネス技能検定協会「農業簿記検定」公式ページ"
+  },
+  {
+    "id": "tokubetsuku-shokuin-1",
+    "cat": "komuin",
+    "name": "特別区職員採用試験Ⅰ類（令和9年度）",
+    "search": "特別区職員採用試験 とくべつくしょくいん 23区 Ⅰ類 1類 東京23区 公務員",
+    "deadline": "2027-03-23T23:59:00",
+    "exam": "2027-04-18",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月23日（火）",
+      "note": "申込受付は2027年3月5日（金）～3月23日（火）。締切時刻は日程発表に記載がなく、試験案内で要確認。早期SPI枠は2月4日～2月17日申込、1次試験3月3日～3月16日。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年4月18日（日）第1次試験",
+      "note": "令和9年度Ⅰ類。日程は予定で変更の場合あり。"
+    },
+    "fee": "公式日程発表に受験料の記載なし",
+    "detail": "特別区人事委員会が東京23区等の職員を採用するために実施する大学卒業程度の採用試験です。事務（一般事務・ICT）、土木造園、建築、機械、電気、福祉、心理、衛生監視、保健師などの区分があり、区分ごとに年齢・資格要件が異なります。",
+    "srcUrl": "https://www.union.tokyo23city.lg.jp/jinji/hodo/r8/documents/1217_hodo.pdf",
+    "srcLabel": "特別区人事委員会事務局「令和9年度特別区職員採用試験・選考の実施日程等について」"
+  },
+  {
+    "id": "keishicho-keisatsukan",
+    "cat": "komuin",
+    "name": "警察官採用試験（警視庁・東京都）令和9年度第1回（日程未発表）",
+    "search": "警視庁警察官採用試験 けいしちょう けいさつかん 東京都警察官 Ⅰ類 Ⅲ類",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（令和9年度第1回）",
+      "note": "第1回・前倒し（Ⅰ類）は2026年11月2日～11月27日で受付終了。第1回（前倒し以外）の申込期間は未発表。令和8年度第1回実績は2026年2月2日～2月13日申込。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（令和9年3月頃の見込み）",
+      "note": "公式スケジュール図では第1回第1次試験は令和9年3月頃。令和8年度第1回実績は2026年3月8日。第1回・前倒し第1次試験は2027年1月10日。"
+    },
+    "fee": "公式案内に受験料の記載なし",
+    "detail": "警視庁が東京都の警察官を採用する試験で、大学卒業程度のⅠ類と高校卒業程度のⅢ類があります。第1回・前倒しはⅠ類で、令和9年4月1日時点で21歳の大学3年生相当年齢から受験でき、筆記試験（SPI3等）・論文・適性検査等が行われます。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/saiyo/recruit/info-selection.html",
+    "srcLabel": "警視庁採用サイト「令和9年度の警察官採用試験について」"
+  },
+  {
+    "id": "roudou-kijun-kantokukan",
+    "cat": "komuin",
+    "name": "労働基準監督官採用試験（2027年度）",
+    "search": "労働基準監督官採用試験 ろうどうきじゅんかんとくかん 労基監督官 国家公務員 厚生労働省 人事院",
+    "deadline": "2027-03-01T23:59:00",
+    "exam": "2027-04-25",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月1日（月）",
+      "note": "インターネット受付は2027年2月1日（月）9:00～3月1日（月）受信有効。締切時刻は案内に記載なし。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年4月25日（日）第1次試験",
+      "note": "第2次試験は2027年6月1日～6月4日の指定日時。昨年度より約1か月前倒し。"
+    },
+    "fee": "公式案内に受験料の記載なし",
+    "detail": "人事院・厚生労働省が実施する国家公務員の採用試験で、労働基準監督A（法文系・約145名）とB（理工系・約35名）の区分があります。受験資格は原則として1997年4月2日～2006年4月1日生まれの者、またはそれ以降生まれで大学卒業・2028年3月卒業見込み等の者です。",
+    "srcUrl": "https://jsite.mhlw.go.jp/ehime-roudoukyoku/roudoukyoku/saiyoujouhou.html",
+    "srcLabel": "愛媛労働局「2027年度 労働基準監督官採用試験について」"
+  },
+  {
+    "id": "kaigo-shokuin-shoninsha",
+    "cat": "fukushi",
+    "name": "介護職員初任者研修（随時開講・研修事業者ごと）",
+    "search": "介護職員初任者研修 かいごしょくいんしょにんしゃけんしゅう 初任者研修 旧ホームヘルパー2級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（研修事業者・コースごとに異なる）",
+      "note": "全国一斉の申込締切はなく、都道府県指定の研修事業者が随時募集。受講先ごとに開講日・締切を確認。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "修了評価は研修修了時（事業者ごと）",
+      "note": "130時間の講義・演習とは別に、筆記試験による修了評価（1時間程度）を実施。"
+    },
+    "fee": "受講料は研修事業者・コースにより異なる（要確認）",
+    "detail": "介護に従事する職員が業務に必要な知識・技術を習得するための研修で、厚生労働省の基準では10科目・合計130時間の講義・演習が定められています。国家試験ではなく、課程修了時に筆記試験による修了評価（1時間程度）を受けて修了する形です。",
+    "srcUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab2730&dataType=0&pageNo=1",
+    "srcLabel": "厚生労働省告示第71号（介護職員初任者研修課程の基準）"
+  },
+  {
+    "id": "doctors-clerk",
+    "cat": "fukushi",
+    "name": "医師事務作業補助技能認定試験（ドクターズクラーク・毎月実施）",
+    "search": "医師事務作業補助技能認定試験 いしじむさぎょうほじょ ドクターズクラーク 医師事務作業補助者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "試験日の1週間前まで（毎月実施）",
+      "note": "申込は試験日の1ヵ月前から1週間前まで、インターネット申込み"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "毎月実施（土・日曜中心に月複数回）",
+      "note": "IBT方式（試験官による監視あり）、具体的な日付は公式の日程表で確認"
+    },
+    "fee": "10,560円（税込、公式試験概要）",
+    "detail": "日本医療教育財団が実施する、診療録や医療文書の記載など医師の事務作業を補助する業務の知識・技能を認定する試験で、合格者にはドクターズクラークの称号が付与されます。受験資格は問われず、学科（50分・60問）と医療文書作成の実技（70分・4症例）が課されます。",
+    "srcUrl": "https://www.jme.or.jp/ibt/pdf/241226_2.pdf",
+    "srcLabel": "日本医療教育財団「医師事務作業補助技能認定試験の概要」"
+  },
+  {
+    "id": "reito2",
+    "cat": "gijutsu",
+    "name": "第二種冷凍機械責任者（令和9年度・見込み）",
+    "search": "第二種冷凍機械責任者 だいにしゅれいとうきかいせきにんしゃ 二種冷凍 高圧ガス製造保安責任者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（例年8〜9月ごろ）",
+      "note": "令和9年度は未発表。直近の令和8年度は電子申請2026年8月17日〜9月2日17時、書面申請8月31日まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（例年11月ごろ・見込み）",
+      "note": "令和9年度は未発表。直近の令和8年度は2026年11月8日（日）実施"
+    },
+    "fee": "電子申請11,100円／書面申請11,600円（令和8年度実績）",
+    "detail": "高圧ガス保安協会が実施する高圧ガス製造保安責任者試験の一つで、1日の冷凍能力100トン以上300トン未満の冷凍機を運転する事業所で必要とされる国家資格です。受験資格に年齢・学歴等の制限はなく、誰でも受験できます。",
+    "srcUrl": "https://www.shizuokalpg.or.jp/sws/share/wysiwyg/download.asp?fn=13E8Kf9&tf=archive",
+    "srcLabel": "高圧ガス保安協会「令和8年度高圧ガス製造保安責任者試験の実施について」"
+  },
+  {
+    "id": "kaijo-tokushu-1",
+    "cat": "gijutsu",
+    "name": "第一級海上特殊無線技士（令和8年度2月期）",
+    "search": "第一級海上特殊無線技士 だいいっきゅうかいじょうとくしゅむせんぎし 一海特 海上特殊無線技士",
+    "deadline": "2026-12-20T23:59:00",
+    "exam": "2027-02-09",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2026年12月20日（日）",
+      "note": "2月期の受付期間は2026年12月1日〜12月20日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月9日（火）",
+      "note": "年3回（6月期・10月期・2月期）実施。令和8年度は6月9日・10月15日・翌2月9日"
+    },
+    "fee": "9,200円（電波法関係手数料令の試験手数料）",
+    "detail": "日本無線協会が実施する無線従事者の国家試験で、海上特殊無線技士の最上位級にあたります。船舶に施設する無線電話等の通信操作など、法令で定められた範囲の無線設備の操作を行うための資格です。",
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf",
+    "srcLabel": "日本無線協会「令和8年度 国家試験スケジュール」"
+  },
+  {
+    "id": "denki-koji-seko2",
+    "cat": "gijutsu",
+    "name": "2級電気工事施工管理技士（令和9年度）",
+    "search": "2級電気工事施工管理技士 にきゅうでんきこうじせこうかんりぎし 電気工事施工管理技術検定 2級電気施工管理",
+    "deadline": "2027-02-26T23:59:00",
+    "exam": "2027-06-13",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年2月26日（金）",
+      "note": "第一次検定（前期）の申請受付は2027年2月5日〜2月26日。後期・第二次検定は7月13日〜7月27日受付（インターネット申請は6月29日から）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年6月13日（日）・第一次検定（前期）",
+      "note": "第一次検定（後期）と第二次検定は2027年11月14日（日）"
+    },
+    "fee": "第一次検定7,900円／第二次検定7,900円（令和7年度以降の受検手数料）",
+    "detail": "一般財団法人建設業振興基金が実施する建設業法に基づく技術検定で、電気工事の施工管理を担う主任技術者等を目指す国家資格です。第一次検定は受検年度末時点で17歳以上であれば受けられ、第二次検定には第一次検定合格後の実務経験等の要件があります。",
+    "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001973423.pdf",
+    "srcLabel": "国土交通省「令和9年度電気工事施工管理技術検定の実施について」"
+  },
+  {
+    "id": "kensetsu-kikai-seko-1",
+    "cat": "gijutsu",
+    "name": "1級建設機械施工管理技士（令和9年度）",
+    "search": "1級建設機械施工管理技士 いっきゅうけんせつきかいせこうかんりぎし 建設機械施工管理技術検定 1級建機施工管理",
+    "deadline": "2027-03-12T23:59:00",
+    "exam": "2027-06-20",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月12日（金）",
+      "note": "第一次検定・第二次検定とも申込受付は2027年2月15日〜3月12日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年6月20日（日）・第一次検定／第二次検定筆記",
+      "note": "第二次検定の実技試験は2027年8月下旬〜9月中旬に実施機関の指定する日"
+    },
+    "fee": "第一次検定19,700円／第二次検定57,300円（令和7年度以降の受検手数料、免除により減額の場合あり）",
+    "detail": "一般社団法人日本建設機械施工協会が実施する建設業法に基づく技術検定で、建設機械による建設工事の施工管理を行う監理技術者等を目指す国家資格です。第一次検定は受検年度末時点で19歳以上であれば受けられ、第二次検定には第一次検定合格後の実務経験等の要件があります。",
+    "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001973420.pdf",
+    "srcLabel": "国土交通省「令和9年度建設機械施工管理技術検定の実施について」"
+  },
+  {
+    "id": "nissho-programming-standard",
+    "cat": "it",
+    "name": "日商プログラミング検定 STANDARD（随時受験）",
+    "search": "日商プログラミング検定 にっしょうプログラミングけんてい STANDARD スタンダード プログラミング",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込・随時受験",
+      "note": "ネット試験会場へ問い合わせて申し込む。試験日は各試験会場が決定する"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時申込・随時受験",
+      "note": "いつでも受験できるネット試験。知識30分・実技30分"
+    },
+    "fee": "5,500円（税込）",
+    "detail": "日本商工会議所が実施するプログラミング検定のSTANDARDレベルで、高校・大学・専門学校等でのプログラミング学習の習得度を問う。C言語・Java・VBA・Pythonから言語を選び、択一知識問題とプログラミング実技（3問完答）を受ける。受験資格はなし。",
+    "srcUrl": "https://www.kentei.ne.jp/pg/standard",
+    "srcLabel": "商工会議所の検定試験（日商プログラミング検定 STANDARD）"
+  },
+  {
+    "id": "gcp-data-engineer",
+    "cat": "it",
+    "name": "Google Cloud Professional Data Engineer（随時受験）",
+    "search": "Google Cloud Professional Data Engineer グーグルクラウド プロフェッショナルデータエンジニア GCP PDE",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込・随時受験",
+      "note": "遠隔監視オンライン試験またはテストセンターで受験日を選択して登録する"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時申込・随時受験",
+      "note": "標準試験2時間、40〜50問の多肢選択（複数選択）式。英語・日本語対応"
+    },
+    "fee": "$200（税別、標準試験）。更新試験は$100（税別）",
+    "detail": "Google CloudのProfessional Data Engineer認定資格で、データ処理システムの設計、データの取り込み・保存・分析準備、ワークロードの維持と自動化などを評価する。必須条件はなく、業界経験3年以上（Google Cloudでの設計・管理経験1年以上を含む）が推奨される。有効期間は2年間。",
+    "srcUrl": "http://cloud.google.com/certification/data-engineer?hl=ja",
+    "srcLabel": "Google Cloud Professional Data Engineer 認定資格"
+  },
+  {
+    "id": "sc-900",
+    "cat": "it",
+    "name": "Microsoft Security, Compliance, and Identity Fundamentals（SC-900・随時受験）",
+    "search": "Microsoft SC-900 Security Compliance Identity Fundamentals マイクロソフト セキュリティ コンプライアンス ID 基礎",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込・随時受験",
+      "note": "Microsoft Learnから試験を予約する。学生・教育者はCertiport経由の予約も案内されている"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時申込・随時受験",
+      "note": "受験日を予約して受ける形式。固定の試験日・申込締切は公式ページに示されていない"
+    },
+    "fee": "$99 USD（受験する国・地域により価格が異なる。日本では12,180円・税別との情報あり、2026年11月時点）",
+    "detail": "Microsoftの基礎レベル認定で、セキュリティ・コンプライアンス・IDの基本概念と、関連するクラウドベースのMicrosoftソリューションの知識を証明する。ビジネス関係者、新規・既存のITプロフェッショナル、学生などを対象とする。Microsoft AzureとMicrosoft 365への一定の理解が前提として案内されている。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-900/",
+    "srcLabel": "Microsoft Learn（SC-900）"
+  },
+  {
+    "id": "roshia-go-kentei",
+    "cat": "eigo",
+    "name": "ロシア語能力検定（次回は例年5月・3級/4級の見込み、未発表）",
+    "search": "ロシア語能力検定 ロシアごのうりょくけんてい ロシア語検定 露検 ろけん",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（次回要項で要確認）",
+      "note": "例年5月は3級・4級、10月は全級を実施。2026年12月19日時点では次回の申込締切を確認できなかった"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（例年5月に3級・4級、10月に全級）",
+      "note": "第87回3級・4級は2026年5月31日実施と案内されていた。次回日程は公式要項で要確認"
+    },
+    "fee": "未確認（級・年度により異なるため公式要項で要確認）",
+    "detail": "ロシア語能力検定委員会が実施する日本語話者向けのロシア語検定で、1級から4級まである。露文和訳・和文露訳を含む公開制検定として、学習到達点の確認や能力証明に使われる。例年、春季（5月）に3・4級、秋季（10月）に1〜4級を実施する。",
+    "srcUrl": "https://logminami.com/russian-language-exam-jp/",
+    "srcLabel": "log:minami（ロシア語能力検定とТРКИの整理、公式情報を引用）"
+  },
+  {
+    "id": "seimei-hoken-senmon",
+    "cat": "kaikei",
+    "name": "生命保険 専門課程試験（随時・毎月CBT）",
+    "search": "生命保険 専門課程試験 せいめいほけん せんもんかてい 生保専門課程 ライフ・コンサルタント LC",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（試験日ごとに設定）",
+      "note": "個人申込不可。所属する生命保険会社・代理店経由で申し込む"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "毎月・随時（CBT）",
+      "note": "土日祝日・年末年始を除く希望日時を選択。年間3回まで、80分"
+    },
+    "fee": "2,660円（令和8年度：受験手数料2,500円＋デジタルブック代160円）",
+    "detail": "生命保険協会の業界共通教育課程試験で、一般課程の次の段階にあたる。保険販売の専門知識・周辺知識を問うCBT試験（80分）で、合格するとライフ・コンサルタント（LC）の称号が与えられる。受験には生命保険募集人登録と所属先の研修受講が必要で、個人では申し込めない。",
+    "srcUrl": "https://atsoho.com/blog/life-insurance-specialist-course-exam",
+    "srcLabel": "@SOHO（生命保険協会の公式案内をもとに整理）"
+  },
+  {
+    "id": "boki-shokyu",
+    "cat": "kaikei",
+    "name": "日商簿記検定 初級（随時・ネット試験）",
+    "search": "日商簿記検定 初級 にっしょうぼき しょきゅう 簿記初級 商工会議所",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（ネット試験）",
+      "note": "テストセンターで希望日時を予約。休止期間あり"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（ネット試験のみ）",
+      "note": "統一試験（紙）では実施されず、ネット試験のみ"
+    },
+    "fee": "2,200円（税込、2027年度も同額。別途事務手数料がかかる場合あり）",
+    "detail": "日本商工会議所・各地商工会議所が実施する簿記検定の入門級で、簿記の基本用語と複式簿記の仕組みを問う。3級へのステップとして位置づけられ、ネット試験のみで随時受験できる。受験資格の制限はない。",
+    "srcUrl": "https://mamcamp.com/shikaku/boki-schedule/",
+    "srcLabel": "ママキャン資格部（日本商工会議所の公式情報をもとに整理、2026年12月17日確認）"
+  },
+  {
+    "id": "fudosan-consulting",
+    "cat": "fudosan",
+    "name": "不動産コンサルティング技能試験（次回未発表・例年11月）",
+    "search": "不動産コンサルティング技能試験 ふどうさんコンサルティング 公認不動産コンサルティングマスター 不動産流通推進センター",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（見込み：例年7〜9月頃）",
+      "note": "直近の令和8年度は2026年7月15日〜9月16日23:59受付（終了）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（見込み：例年11月頃）",
+      "note": "直近の令和8年度は2026年11月8日（日）に全国12会場で実施（終了）"
+    },
+    "fee": "31,500円（消費税含む、令和8年度実績）",
+    "detail": "公益財団法人不動産流通推進センターが実施し、合格者は所定の登録手続きを経て「公認 不動産コンサルティングマスター」として登録される。択一式（午前）と記述式（午後）で、不動産の有効活用・相続対策などの専門知識とコンサルティング能力を問う。受験資格は宅地建物取引士資格登録者、不動産鑑定士、一級建築士のいずれかであること。",
+    "srcUrl": "https://chiba.zennichi.or.jp/wp/wp-content/uploads/2026/02/コンサル試験来年度実施概要.pdf",
+    "srcLabel": "不動産流通推進センター「令和8年度実施要項」ニュースリリース"
+  },
+  {
+    "id": "manner-protocol",
+    "cat": "sonota",
+    "name": "マナー・プロトコール検定 準1級（2027年3月14日）",
+    "search": "マナー・プロトコール検定 準1級 ま なー ぷろとこーる 日本マナー・プロトコール協会 国際儀礼",
+    "deadline": "2027-02-11T23:59:00",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年2月11日",
+      "note": "受付は2026年12月21日〜2027年2月11日（締切時刻は未確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月14日（日）",
+      "note": "会場は東京・大阪・名古屋・福岡・札幌・仙台・広島・熊本。その次は2027年8月29日予定"
+    },
+    "fee": "9,900円（税込、準1級）",
+    "detail": "NPO法人日本マナー・プロトコール協会が主催する文部科学省後援の検定で、1級・準1級・2級・3級の4段階がある。準1級はプロトコール（国際儀礼）からビジネスマナー、食事、冠婚葬祭まで全範囲を問う選択・論述問題で、受験には2級の取得が必要。2級・3級は受験資格の制限がない。",
+    "srcUrl": "https://note.com/sikakusiken/n/nd0b7986d0dab",
+    "srcLabel": "資格試験解説屋さん（2026年12月時点の公式試験案内をもとに作成された非公式記事）"
+  },
+  {
+    "id": "souzoku-shindanshi",
+    "cat": "sonota",
+    "name": "相続診断士（随時・CBT）",
+    "search": "相続診断士 そうぞくしんだんし 相続診断協会 笑顔相続",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時",
+      "note": "初回は申込日の21日目以降〜3か月先の日時を予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（CBT）",
+      "note": "全国260か所以上のテストセンターで受験。60問・60分、100点中70点で合格"
+    },
+    "fee": "38,500円（税込、初回：テキスト・講義動画・受験料・資格認定料込み。再受験16,500円）",
+    "detail": "一般社団法人相続診断協会が認定する民間資格で、相続の現状を聞き取って問題点を整理し、弁護士・司法書士・税理士などの専門家へつなぐ役割を担う。相続法・相続税を中心に60問・60分のCBT試験で、受験資格の制限はない。資格の有効期間は2年で、更新には確認テストと更新料が必要。",
+    "srcUrl": "https://rework.nexly.co.jp/column/inheritance-consultant-difficulty/",
+    "srcLabel": "Re:WORK（相続診断協会の公表情報をもとに整理）"
+  },
+  {
+    "id": "kougyou-eiken-2",
+    "cat": "eigo",
+    "name": "技術英語能力検定（技術英検・旧工業英検）2級 第143回",
+    "search": "工業英検 工業英語能力検定 技術英検 技術英語能力検定 2級",
+    "deadline": "2026-12-25T23:59:00",
+    "exam": "2027-01-30",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2026年12月25日（金）",
+      "note": "PBT試験の申込受付は2026年11月13日〜12月25日。CBT試験は随時受付"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月30日（土）",
+      "note": "PBT試験。2級は10:50〜12:00"
+    },
+    "fee": "6,900円（税込、2026年12月確認。団体受検6,400円）",
+    "detail": "旧工業英語能力検定（工業英検）で、現在は技術英語能力検定（技術英検）として日本能率協会が実施しています。科学技術英語の語彙や構文・文法の理解を問う検定で、2級はPBTのほか随時受付のCBTでも受験できます。",
+    "srcUrl": "https://jstc.jma.or.jp/exam/test/143.html",
+    "srcLabel": "日本能率協会 技術英検 第143回"
+  },
+  {
+    "id": "kaigo-jitsumusha-kenshu",
+    "cat": "fukushi",
+    "name": "介護職員実務者研修（介護福祉士実務者研修・随時開講）",
+    "search": "介護職員実務者研修 介護福祉士実務者研修 実務者研修 介護福祉士",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（実施施設ごとに異なる）",
+      "note": "全国一律の申込締切はなく、開講する養成施設ごとに募集・申込方法が異なります"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時開講（修了研修）",
+      "note": "期間6か月以上・450時間以上の研修で、昼間・夜間・通信（一部面接授業あり）などで開講"
+    },
+    "fee": "受講料は実施施設ごとに異なるため要確認（2026年12月確認）",
+    "detail": "実務経験者が介護福祉士国家試験を受験するために必要な研修です。期間は6か月以上、授業は450時間以上で設定され、昼間・夜間・通信など様々な種類で開講されています。",
+    "srcUrl": "https://kouseikyoku.mhlw.go.jp/kinki/faq/yousei.html",
+    "srcLabel": "近畿厚生局 介護福祉士実務者研修Q&A"
   }
 ];
