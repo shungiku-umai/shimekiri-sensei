@@ -3264,7 +3264,13 @@ var EXAMS = [
     "srcLabel": "日程ページ",
     "studyText": "公式の学習時間の定めはなし。練習の目安は週3〜4回・1回30分を3か月程度（そろばん経験者が1〜3級を狙う場合は毎日30分を3か月）",
     "passRate": "第235回1級30.7%（受験4,121人・合格1,265人）",
-    "applyMethod": "各地の商工会議所や施行団体の窓口で申し込む（受付期間は地域ごとに異なる）。"
+    "applyMethod": "各地の商工会議所や施行団体の窓口で申し込む（受付期間は地域ごとに異なる）。",
+    "materials": [
+      {
+        "label": "珠算能力検定・珠算検定試験問題集 1級・準1級・2級・3級",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16878283%2F"
+      }
+    ]
   },
   {
     "id": "anzan",
@@ -3456,7 +3462,13 @@ var EXAMS = [
     "studyHours": 90,
     "studyText": "約30〜150時間（スタンダード30〜60時間、アドバンス100〜150時間）",
     "passRate": "2025年度 スタンダード52.0％、アドバンス30.7％",
-    "applyMethod": "東京商工会議所の公式サイトから、受験方式（IBT／CBT）・クラス・希望日時を選んで申し込む。CBT方式ではテストセンターも選択する。"
+    "applyMethod": "東京商工会議所の公式サイトから、受験方式（IBT／CBT）・クラス・希望日時を選んで申し込む。CBT方式ではテストセンターも選択する。",
+    "materials": [
+      {
+        "label": "改訂版 カラーコーディネーター検定試験®スタンダードクラス公式テキスト",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18140234%2F"
+      }
+    ]
   },
   {
     "id": "fukushi-jukankyo2",
@@ -3547,7 +3559,11 @@ var EXAMS = [
         "label": "MOS Excel 365 対策テキスト＆問題集（富士通ラーニングメディア）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17544067%2F"
       }
-    ]
+    ],
+    "studyHours": 20,
+    "studyText": "公式の学習時間目安は非公表。資格の大原のMOS試験対策コース（365・一般レベル）は1科目20時間と案内されている。",
+    "passRate": "公式非公表（運営団体オデッセイ コミュニケーションズは年度別の合格率を公表していない。合格点目安は1,000点満点中550〜850点で科目により変動）",
+    "applyMethod": "随時試験は全国の試験会場へ直接申込み（全国一斉試験は2026年12月13日実施の第363回で終了）"
   },
   {
     "id": "aws-clf",
@@ -3575,7 +3591,11 @@ var EXAMS = [
         "label": "独学合格 AWS認定クラウドプラクティショナー テキスト&問題集",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17694965%2F"
       }
-    ]
+    ],
+    "studyHours": 46,
+    "studyText": "公式目安なし。CloudTech合格者分析レポート2026では合格者の勉強時間は平均46時間（最短1時間・最長200時間）。",
+    "passRate": "公式非公表（AWSは合格率を公表していない。合格点は100〜1,000点中700点）",
+    "applyMethod": "AWS認定アカウントを作成し、Pearson VUE経由でテストセンター受験またはオンライン監督付き受験の日時を予約して申込む"
   },
   {
     "id": "sc",
@@ -3601,7 +3621,13 @@ var EXAMS = [
     "studyHours": 150,
     "studyText": "約100〜200時間（応用情報技術者試験合格者）",
     "passRate": "令和7年度秋期 22.3％",
-    "applyMethod": "IPAの案内に従い、インターネットで申し込む。申込方法はインターネット申込みのみ。"
+    "applyMethod": "IPAの案内に従い、インターネットで申し込む。申込方法はインターネット申込みのみ。",
+    "materials": [
+      {
+        "label": "2026 情報処理安全確保支援士 総仕上げ問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18421473%2F"
+      }
+    ]
   },
   {
     "id": "nw",
@@ -3629,7 +3655,11 @@ var EXAMS = [
         "label": "令和08年 ネットワークスペシャリスト 合格教本",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18332327%2F"
       }
-    ]
+    ],
+    "studyHours": 450,
+    "studyText": "IPA公式の目安なし。一般的な目安として300〜600時間（応用情報合格者は250〜500時間程度）とする解説がある。",
+    "passRate": "令和7年度春期 17.8%（受験者11,948人・合格者2,126人、IPA公表値）",
+    "applyMethod": "IPAの申込受付ページからインターネット申込みのみ（CBT方式。申込業務はシー・ビー・ティ・ソリューションズに委託）"
   },
   {
     "id": "db",
@@ -3657,7 +3687,11 @@ var EXAMS = [
         "label": "徹底攻略 データベーススペシャリスト教科書 令和8年度",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18491562%2F"
       }
-    ]
+    ],
+    "studyHours": 200,
+    "studyText": "IPA公式の目安なし。データベース経験のあるエンジニアでも200時間程度、学習期間5〜6か月が目安とされる。",
+    "passRate": "令和7年度秋期 18.4%（受験者9,769人・合格者1,796人、IPA統計）",
+    "applyMethod": "IPAの申込受付ページからインターネット申込みのみ（CBT方式。団体・郵送申込みなし）"
   },
   {
     "id": "ccna",
@@ -3683,7 +3717,13 @@ var EXAMS = [
     "studyHours": 150,
     "studyText": "約100〜200時間",
     "passRate": "公式非公表（約20〜30％程度と推定されている）",
-    "applyMethod": "シスコ技術者認定試験からオンラインで申し込む。全国のテストセンターまたは自宅でのオンライン受験を選べる。"
+    "applyMethod": "シスコ技術者認定試験からオンラインで申し込む。全国のテストセンターまたは自宅でのオンライン受験を選べる。",
+    "materials": [
+      {
+        "label": "シスコ技術者認定教科書 CCNA 完全合格テキスト＆問題集［対応試験］200-301 第2版 （EXAMPRESS）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18222286%2F"
+      }
+    ]
   },
   {
     "id": "lpic1",
@@ -3743,7 +3783,11 @@ var EXAMS = [
         "label": "インテリアコーディネーターハンドブック 改訂版 上",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18884552%2F"
       }
-    ]
+    ],
+    "studyHours": 250,
+    "studyText": "200〜300時間が目安（一次100〜200時間、二次約100時間。ユーキャン解説）。",
+    "passRate": "2024年度 最終合格率24.9%（受験者6,619人。一次33.1%・二次55.5%、インテリア産業協会公表値）",
+    "applyMethod": "インテリア産業協会公式サイトからインターネット申込みのみ。マイページを作成し、基本／一次先取り／二次（一次免除）の受験タイプを選んで申込む"
   },
   {
     "id": "drone",
@@ -3771,7 +3815,11 @@ var EXAMS = [
         "label": "無人航空機（ドローン）操縦士 一等・二等 学科試験 テキスト＆問題集",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18291835%2F"
       }
-    ]
+    ],
+    "studyHours": 20,
+    "studyText": "二等・初学者の登録講習機関の最低講習時間は20時間以上（学科10時間・実地10時間、マルチローター基本）。一等・初学者は68時間以上（学科18時間・実地50時間）。学科試験の自習時間は別途必要。",
+    "passRate": "公式非公表（国土交通省・日本海事協会とも合格率・受験者数を公表していない。学科合格基準は二等で正答率80%程度、一等で90%程度）",
+    "applyMethod": "まず国土交通省のDIPS 2.0で申請者番号を取得。登録講習機関（ドローンスクール）で講習・修了審査を受け実地試験免除を受けるか、指定試験機関（日本海事協会）で直接受験する。学科試験と身体検査は全員が指定試験機関で受ける"
   },
   {
     "id": "bouka-kanrisha",
@@ -3793,7 +3841,11 @@ var EXAMS = [
     "fee": "地域により異なる（例：新潟市 一般8,000円）",
     "detail": "日程・受講料は実施する消防機関・自治体ごとに異なるため、地元の案内を確認してください。",
     "srcUrl": "http://www.city.niigata.lg.jp/kurashi/bohan/shobo/kohoibentokousyukai/kousyukai/boukakanrikousyuu.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 10,
+    "studyText": "試験対策の勉強ではなく講習受講で取得。甲種防火管理新規講習は2日間（オンライン型では動画約9.5時間＋効果測定0.5時間の例あり）。",
+    "passRate": "合格率の公表なし（講習修了＋効果測定合格で修了証交付。オンライン型は合格するまで効果測定を受ける方式の例あり）",
+    "applyMethod": "居住・勤務地を管轄する消防本部・消防局等が実施する講習に申込む（電子申請・窓口・郵送など方法は自治体により異なる。先着順で定員に達し次第締切）"
   },
   {
     "id": "boki1",
@@ -3819,7 +3871,13 @@ var EXAMS = [
     "studyHours": 1500,
     "studyText": "約1,000〜2,000時間",
     "passRate": "第173回（2026年6月）21.2％",
-    "applyMethod": "受験を希望する地域の商工会議所で申込期間・方法を確認して申し込む。窓口・インターネット・郵送など利用できる方法は商工会議所によって異なる。"
+    "applyMethod": "受験を希望する地域の商工会議所で申込期間・方法を確認して申し込む。窓口・インターネット・郵送など利用できる方法は商工会議所によって異なる。",
+    "materials": [
+      {
+        "label": "合格テキスト 日商簿記1級 商業簿記・会計学1 Ver．19．0",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18804348%2F"
+      }
+    ]
   },
   {
     "id": "kensetsu-keirishi2",
@@ -4127,7 +4185,13 @@ var EXAMS = [
     "fee": "一般32,900円・会員23,700円（一次1回受験）",
     "detail": "飲食サービス業等での職務経験通算3年以上などの受験資格が必要です。",
     "srcUrl": "http://atsoho.com/blog/wine-certification",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "materials": [
+      {
+        "label": "受験のプロに教わる ソムリエ試験対策講座 ワイン地図帳付き〈2026年度版〉",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18599426%2F"
+      }
+    ]
   },
   {
     "id": "wine-expert",
@@ -4149,7 +4213,13 @@ var EXAMS = [
     "fee": "一般32,900円・会員23,700円（一次1回受験）",
     "detail": "職務経験は問われず、20歳以上であれば受験できます。",
     "srcUrl": "http://atsoho.com/blog/wine-certification",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "materials": [
+      {
+        "label": "覚えやすく、学びやすい、ソムリエ試験対策問題集2026年度版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18592218%2F"
+      }
+    ]
   },
   {
     "id": "aroma1",
@@ -4171,7 +4241,13 @@ var EXAMS = [
     "fee": "6,600円",
     "detail": "年齢・経験などの受験制限はありません。",
     "srcUrl": "https://koeba.jp/salon/column/aroma-shikaku/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "materials": [
+      {
+        "label": "下川路さやかの世界一やさしいアロマテラピー検定1級・2級　テキスト＆問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17502477%2F"
+      }
+    ]
   },
   {
     "id": "yasai-sommelier",
@@ -4259,7 +4335,11 @@ var EXAMS = [
     "fee": "7,500円",
     "detail": "組織の情報セキュリティを計画・運用・評価・改善する基本スキルを認定する国家試験です。",
     "srcUrl": "https://www.ipa.go.jp/shiken/kubun/sg/about.html",
-    "srcLabel": "公式ページ（IPA）"
+    "srcLabel": "公式ページ（IPA）",
+    "studyHours": 90,
+    "studyText": "IPA公式の目安なし。初学者80〜100時間、IT実務経験者30〜50時間が目安とする解説がある。",
+    "passRate": "令和7年度 70.0%（受験者45,924人・合格者32,141人、IPA統計。令和6年度69.0%）",
+    "applyMethod": "IPAの受験者専用サイトからインターネットで申込み、CBT方式で全国のテストセンターの希望日時を予約して受験する（通年実施）"
   },
   {
     "id": "g-kentei",
@@ -4287,7 +4367,11 @@ var EXAMS = [
         "label": "深層学習教科書 ディープラーニング G検定（ジェネラリスト）公式テキスト 第3版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17829891%2F"
       }
-    ]
+    ],
+    "studyHours": 40,
+    "studyText": "JDLA公式の目安なし。JDLA受験者アンケート（2026年、有効回答881）では学習時間「30〜50時間」が最多（32.2%）で、50時間以内が63.0%。",
+    "passRate": "2026年第6回（11月6・7日）77.92%（受験者17,717人・合格者13,805人、JDLA公表値）",
+    "applyMethod": "オンライン試験はJDLA受験サイトで受験チケット（有効期限1年）を購入し、申込期間内に受験回を予約する。会場試験は別の受験者専用サイトから申込む"
   },
   {
     "id": "career-consultant",
@@ -4309,7 +4393,17 @@ var EXAMS = [
     "fee": "学科8,900円・実技29,900円（両方38,800円）",
     "detail": "働く人のキャリア形成や職業選択を支援する専門家を認定する国家資格です。",
     "srcUrl": "https://www.mhlw.go.jp/content/11800000/001710918.pdf",
-    "srcLabel": "公式ページ（厚生労働省）"
+    "srcLabel": "公式ページ（厚生労働省）",
+    "studyHours": 150,
+    "studyText": "受験資格として厚生労働大臣認定の養成講習150時間の修了（または相談実務経験3年以上等）が必要。試験対策の自習時間に公式目安はない。",
+    "passRate": "第32回（2026年7月）学科54.8%・実技61.7%・同時受験45.8%（厚生労働省公表値。第28回・2025年3月は学科68.4%・実技67.7%・同時55.6%）",
+    "applyMethod": "実施機関であるキャリアコンサルティング協議会または日本キャリア開発協会（JCDA）のどちらか一方を選び、その機関の受験案内に従ってWeb申請または郵送申請する（受付期間・締切は機関ごとに異なる）",
+    "materials": [
+      {
+        "label": "キャリア教科書 国家資格キャリアコンサルタント学科試験 テキスト＆一問一答 第4版 （EXAMPRESS）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18242756%2F"
+      }
+    ]
   },
   {
     "id": "futsuken",
@@ -8556,5 +8650,445 @@ var EXAMS = [
     "detail": "機体重量3トン以上の油圧ショベル・ブルドーザー等（整地・運搬・積込み・掘削用）の運転に必要な技能講習。登録教習機関で受講し、修了試験合格で修了証が交付される。公道走行には別途自動車運転免許が必要。",
     "srcUrl": "https://koeba.jp/kensetu/column/sharyoukei-kensetsu-kikai/",
     "srcLabel": "こえば（教習機関公表額・講習規程に基づく、2026年11月27日確認）"
+  },
+  {
+    "id": "toukei-kentei-3",
+    "cat": "sonota",
+    "name": "統計検定3級",
+    "search": "統計検定 3級 とうけいけんてい CBT",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "CBT方式で通年実施。会場予約時に受験日を選択"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "CBT方式・60分・30問程度。高校卒業レベルの統計の基礎が目安"
+    },
+    "fee": "6,000円（一般・税込）／学割4,000円",
+    "detail": "データの特徴把握や確率など、統計の基礎知識と活用力を測る検定です。準1級〜4級はCBT方式で通年実施され、希望日に合わせて予約できます。",
+    "srcUrl": "https://www.toukei-kentei.jp/",
+    "srcLabel": "統計検定公式サイト（統計質保証推進協会）"
+  },
+  {
+    "id": "aws-solutions-architect-professional",
+    "cat": "it",
+    "name": "AWS Certified Solutions Architect - Professional",
+    "search": "AWS SAP ソリューションアーキテクト プロフェッショナル エーダブリューエス",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUEテストセンターまたはオンライン監督付き試験で予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "180分・75問。日本語受験可。認定有効期間は3年間"
+    },
+    "fee": "300 USD（日本円価格は申込時に要確認）",
+    "detail": "複雑なAWSソリューションの設計、セキュリティ・コスト・パフォーマンスの最適化などを問う上級認定です。AWSでの設計・実装経験2年以上が推奨されています。",
+    "srcUrl": "https://aws.amazon.com/jp/certification/certified-solutions-architect-professional/",
+    "srcLabel": "AWS公式"
+  },
+  {
+    "id": "azure-ai-cloud-developer-ai-200",
+    "cat": "it",
+    "name": "Microsoft Azure AI Cloud Developer Associate（AI-200）",
+    "search": "AI-200 Azure AI Cloud Developer Associate AZ-204後継 マイクロソフト アジュール",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "旧AZ-204は2026年7月31日に廃止され、後継のAI-200が実施中。テストセンターまたはオンラインで予約して受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "2026年11月時点では英語のみで提供と案内されている。認定有効期間は1年で、Microsoft Learnの無料更新評価で更新可"
+    },
+    "fee": "20,300円（税別・日本、2026年11月時点。申込画面で要確認）",
+    "detail": "Azure上でAIアプリを支えるクラウド側の開発スキル（コンテナ、データサービス、サーバーレス等）を問うAssociateレベルの認定です。廃止されたAZ-204の後継にあたります。",
+    "srcUrl": "https://www.geekly.co.jp/column/cat-technology/azure_certifications/",
+    "srcLabel": "GeeklyMedia Azure資格一覧（2026年11月時点、Microsoft Learn価格を引用）"
+  },
+  {
+    "id": "comptia-linux-plus",
+    "cat": "it",
+    "name": "CompTIA Linux+",
+    "search": "CompTIA Linux+ XK0-006 コンプティア リナックスプラス",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "現行版はXK0-006（V8、2025年7月15日開始）。Pearson VUE等で予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "最大90問・90分、合格720点（100〜900点）。公式案内では現行版の言語は英語"
+    },
+    "fee": "399 USD（地域価格は要確認）",
+    "detail": "Linuxシステムの構成・運用・セキュリティ・自動化・トラブルシューティングを問うベンダーニュートラルな認定です。Linuxサーバーの実務経験12か月程度が推奨されています。",
+    "srcUrl": "https://www.comptia.org/en/certifications/linux/",
+    "srcLabel": "CompTIA公式"
+  },
+  {
+    "id": "professional-scrum-master-i",
+    "cat": "it",
+    "name": "Professional Scrum Master I（PSM I）",
+    "search": "PSM I Scrum Master Scrum.org スクラムマスター",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Scrum.orgで受験用パスワードを購入。パスワードに有効期限なし"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可（オンライン）",
+      "note": "80問・60分、合格基準85%。日本語受験可。認定は生涯有効で更新料なし"
+    },
+    "fee": "200 USD／回（税別・追加税の可能性あり）",
+    "detail": "スクラムの枠組みとスクラムマスターの責務、スクラムの適用方法に関する基礎的な理解を証明する認定です。公式研修の受講は必須ではありません。",
+    "srcUrl": "https://www.scrum.org/node/63190",
+    "srcLabel": "Scrum.org公式"
+  },
+  {
+    "id": "salesforce-platform-developer",
+    "cat": "it",
+    "name": "Salesforce認定Platformデベロッパー",
+    "search": "Salesforce Platform Developer Plat-Dev-201 セールスフォース 開発者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Trailhead Academy／Pearson VUE経由で予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "60問＋採点対象外最大5問・105分。前提資格なし"
+    },
+    "fee": "30,000円（税別）／再受験15,000円（税別）",
+    "detail": "Lightning Platform上でカスタムアプリケーションを構築する知識・スキル・経験を対象とした開発者向け認定です。日本在住者は日本円での支払いが案内されています。",
+    "srcUrl": "https://trailheadacademy.salesforce.com/certificate/exam-platform-dev1---Plat-Dev-201",
+    "srcLabel": "Salesforce Trailhead Academy公式"
+  },
+  {
+    "id": "kokunai-ryotei-kanri-shuninsha",
+    "cat": "sonota",
+    "name": "国内旅程管理主任者",
+    "search": "国内旅程管理主任者 こくないりょていかんりしゅにんしゃ 添乗員 旅程管理研修",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "研修機関・開催回ごとに異なる（要確認）",
+      "note": "一斉試験ではなく、観光庁長官登録研修機関の研修修了＋添乗実務経験で取得。受講資格あり"
+    },
+    "examBox": {
+      "label": "研修・修了試験",
+      "value": "開催日程は研修機関ごとに未発表／要確認",
+      "note": "例：全国農協観光協会では国内課程2.5日間、申込締切は原則実施日の15日前（令和7年度要領）"
+    },
+    "fee": "研修機関により異なる（例：16,500円〜26,000円・2025年度／令和7年度案内。要確認）",
+    "detail": "国内の募集型企画旅行に添乗員として同行し、旅程管理業務を行うための資格です。研修修了だけでは取得できず、定められた添乗実務経験も必要です。",
+    "srcUrl": "https://www.znk.or.jp/uploads/media/service/training/1741064634249_R07%E5%B9%B4%E5%BA%A6%E6%97%85%E7%A8%8B%E3%83%BB%E9%9B%86%E5%90%88%E3%80%80%E5%AE%9F%E6%96%BD%E8%A6%81%E9%A0%98%EF%BC%88FNL%EF%BC%89.pdf",
+    "srcLabel": "全国農協観光協会 令和7年度旅程管理研修会実施要領"
+  },
+  {
+    "id": "sogo-ryotei-kanri-shuninsha",
+    "cat": "sonota",
+    "name": "総合旅程管理主任者",
+    "search": "総合旅程管理主任者 そうごうりょていかんりしゅにんしゃ 添乗員 旅程管理研修",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "研修機関・開催回ごとに異なる（要確認）",
+      "note": "一斉試験ではなく、観光庁長官登録研修機関の研修修了＋添乗実務経験で取得。受講資格あり"
+    },
+    "examBox": {
+      "label": "研修・修了試験",
+      "value": "開催日程は研修機関ごとに未発表／要確認",
+      "note": "例：全国農協観光協会では総合課程4日間・国内免除1.5日間、申込締切は原則実施日の15日前（令和7年度要領）"
+    },
+    "fee": "研修機関により異なる（例：総合24,750円〜32,500円、国内免除11,000円〜22,000円・2025年度／令和7年度案内。要確認）",
+    "detail": "国内・海外の募集型企画旅行に添乗員として同行し、旅程管理業務を行うための資格です。国内旅程管理研修修了者向けの国内免除課程を設ける研修機関もあります。",
+    "srcUrl": "https://www.znk.or.jp/uploads/media/service/training/1741064634249_R07%E5%B9%B4%E5%BA%A6%E6%97%85%E7%A8%8B%E3%83%BB%E9%9B%86%E5%90%88%E3%80%80%E5%AE%9F%E6%96%BD%E8%A6%81%E9%A0%98%EF%BC%88FNL%EF%BC%89.pdf",
+    "srcLabel": "全国農協観光協会 令和7年度旅程管理研修会実施要領"
+  },
+  {
+    "id": "shuki-hanteishi",
+    "cat": "gijutsu",
+    "name": "臭気判定士",
+    "search": "臭気判定士 しゅうきはんていし におい かおり環境協会 悪臭防止法",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表",
+      "note": "直近実績（令和8年度）：受験申請2026年7月21日〜9月25日、会場予約・払込10月1日〜11月20日。例年7月下旬〜9月下旬申請"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表",
+      "note": "直近実績：2026年11月29日（CBT方式）。例年11月下旬。合格後は嗅覚検査も必要"
+    },
+    "fee": "受験手数料18,000円（非課税）／嗅覚検査手数料9,000円（非課税）",
+    "detail": "悪臭防止法に基づく臭気指数等の測定・判定に関わる国家資格です。試験合格に加え、嗅覚検査に合格して免状交付を受ける必要があります。",
+    "srcUrl": "https://orea.or.jp/cp-bin/wordpress5/wp-content/uploads/2026/06/gansyo-R08_ver2026.06.26.pdf",
+    "srcLabel": "におい・かおり環境協会 令和8年度受験実施要領"
+  },
+  {
+    "id": "dojo-osen-chosa-gijutsu-kanrisha",
+    "cat": "gijutsu",
+    "name": "土壌汚染調査技術管理者",
+    "search": "土壌汚染調査技術管理者 どじょうおせんちょうさぎじゅつかんりしゃ 環境省 土壌汚染対策法",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表",
+      "note": "直近実績（令和8年度）：受験申請2026年7月1日〜8月6日。例年7月上旬〜8月上旬申請"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表",
+      "note": "直近実績：2026年11月8日。例年11月上旬。試験自体に受験資格はないが、技術管理者証交付には別途要件あり"
+    },
+    "fee": "6,400円",
+    "detail": "土壌汚染対策法に基づく指定調査機関で、土壌汚染状況調査等の技術上の管理をつかさどる技術管理者の資格試験です。環境省が年1回実施しています。",
+    "srcUrl": "https://www.env.go.jp/water/dojo/kikan/exam/post_23.html",
+    "srcLabel": "環境省公式"
+  },
+  {
+    "id": "kousho-sagyousha-unten-ginou-koushuu",
+    "cat": "gijutsu",
+    "name": "高所作業車運転技能講習",
+    "search": "高所作業車 こうしょさぎょうしゃ 技能講習 10m以上",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（機関ごとに異なる）",
+      "note": "都道府県労働局長登録教習機関ごとに日程・定員・締切が異なるため、受講希望機関で確認してください。"
+    },
+    "examBox": {
+      "label": "講習日程",
+      "value": "随時開催",
+      "note": "標準17時間。普通自動車免許等がある場合は14時間・2日程度の例があります。"
+    },
+    "fee": "例：33,930円〜50,000円（14時間コース、2026年11月確認の公表例）",
+    "detail": "作業床の高さが10m以上の高所作業車の運転に必要な技能講習です。保有する免許・資格により講習時間と受講料が変わります。日程は登録教習機関ごとに異なるため、近くの機関で空き状況を確認してください。",
+    "srcUrl": "https://koeba.jp/kensetu/column/sagyou-shunin-ichiran/",
+    "srcLabel": "技能講習の費用公表例（こえば）"
+  },
+  {
+    "id": "yukaue-sousashiki-crane-unten-ginou-koushuu",
+    "cat": "gijutsu",
+    "name": "床上操作式クレーン運転技能講習",
+    "search": "床上操作式クレーン ゆかうえそうさしき 技能講習 5t以上",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（機関ごとに異なる）",
+      "note": "登録教習機関ごとに日程・定員・締切が異なります。"
+    },
+    "examBox": {
+      "label": "講習日程",
+      "value": "随時開催",
+      "note": "学科・実技と修了試験があります。保有資格による免除で時間・料金が変わる場合があります。"
+    },
+    "fee": "例：30,800円＋テキスト代1,705円（尼崎労働基準協会、令和7年度・移動式クレーン免許等未取得者）",
+    "detail": "つり上げ荷重5t以上の床上操作式クレーンの運転に必要な技能講習です。工場・倉庫の天井クレーン等の操作で求められます。受講料や日程は機関ごとに異なるため、申し込む機関の案内で確認してください。",
+    "srcUrl": "https://amaroukyo.com/wp-content/uploads/2025/01/ginou-sousashiki-crane.pdf",
+    "srcLabel": "尼崎労働基準協会 講習案内"
+  },
+  {
+    "id": "ashiba-kumitate-sagyou-shuninsha-ginou-koushuu",
+    "cat": "gijutsu",
+    "name": "足場の組立て等作業主任者技能講習",
+    "search": "足場 あしば 作業主任者 技能講習",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（機関ごとに異なる）",
+      "note": "登録教習機関ごとに日程・定員・締切が異なります。受講には足場作業の経験3年以上等の条件があります。"
+    },
+    "examBox": {
+      "label": "講習日程",
+      "value": "随時開催（学科13時間・通常2日）",
+      "note": "講習の最後に学科の修了試験があります。"
+    },
+    "fee": "例：14,025円〜14,740円（全科目、2026年11月確認の公表例）",
+    "detail": "つり足場・張出し足場・高さ5m以上の足場の組立て、解体、変更作業で選任される作業主任者のための技能講習です。受講には実務経験等の条件があります。費用・日程は機関や地域で異なるため、最新の案内で確認してください。",
+    "srcUrl": "https://koeba.jp/kensetu/column/ashiba-sagyou-shunin/",
+    "srcLabel": "足場作業主任者技能講習の解説・費用例（こえば）"
+  },
+  {
+    "id": "sanketsu-ryuukasuiso-kiken-sagyou-shuninsha-ginou-koushuu",
+    "cat": "gijutsu",
+    "name": "酸素欠乏・硫化水素危険作業主任者技能講習",
+    "search": "酸素欠乏 さんそけつぼう 硫化水素 作業主任者 技能講習 酸欠",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（機関ごとに異なる）",
+      "note": "登録教習機関ごとに日程・定員・締切が異なります。"
+    },
+    "examBox": {
+      "label": "講習日程",
+      "value": "随時開催（学科11時間30分＋実技4時間・通常3日）",
+      "note": "学科・実技とも修了試験があります。"
+    },
+    "fee": "例：17,655円〜25,410円（2026年11月確認の公表例）",
+    "detail": "マンホールやタンクなど、酸素欠乏や硫化水素発生のおそれがある場所での作業主任者になるための技能講習です。受講に実務経験は求められていませんが、機関により満18歳以上等の条件があります。日程・費用は機関ごとに確認してください。",
+    "srcUrl": "https://koeba.jp/kensetu/column/sanketsu-shunin/",
+    "srcLabel": "酸欠作業主任者技能講習の解説・費用例（こえば）"
+  },
+  {
+    "id": "tokutei-kagaku-busshitsu-yon-alkyl-namari-sagyou-shuninsha-ginou-koushuu",
+    "cat": "gijutsu",
+    "name": "特定化学物質及び四アルキル鉛等作業主任者技能講習",
+    "search": "特定化学物質 とくていかがくぶっしつ 四アルキル鉛 作業主任者 技能講習 特化物",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（機関ごとに異なる）",
+      "note": "例：石川県労働基準協会連合会では2027年3月3日〜4日開催分の受付開始が2026年12月3日と案内されています。全国共通の締切ではありません。"
+    },
+    "examBox": {
+      "label": "講習日程",
+      "value": "随時開催（通常2日）",
+      "note": "講義と修了試験があります。機関ごとに開催日が異なります。"
+    },
+    "fee": "例：12,540円（石川県労働基準協会連合会、受講料10,340円＋テキスト代2,200円）",
+    "detail": "特定化学物質や四アルキル鉛等を扱う作業で選任される作業主任者のための技能講習です。2日間の講習と修了試験で修了証が交付されます。受講料・日程は機関ごとに異なるため、希望する機関の案内で確認してください。",
+    "srcUrl": "https://ishikiren.or.jp/materials/176985519903601.pdf",
+    "srcLabel": "石川県労働基準協会連合会 講習案内"
+  },
+  {
+    "id": "eisei-kougaku-eisei-kanrisha",
+    "cat": "gijutsu",
+    "name": "衛生工学衛生管理者",
+    "search": "衛生工学衛生管理者 えいせいこうがくえいせいかんりしゃ 講習",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（機関ごとに異なる）",
+      "note": "試験ではなく講習で取得する免許です。登録講習機関ごとに日程・締切・受講資格区分が異なります。"
+    },
+    "examBox": {
+      "label": "講習日程",
+      "value": "随時開催（法令上30時間、保有資格で一部免除）",
+      "note": "全科目受講と修了試験合格後、免許申請が必要です。"
+    },
+    "fee": "例：151,800円（中央労働災害防止協会 5日コース、テキスト代・税込）",
+    "detail": "衛生管理者として選任できる免許の一つで、第一種・第二種と違い試験ではなく講習を修了して取得します。保有資格により受講科目の一部が免除され、日数と受講料が変わります。日程と空き状況は講習機関で確認してください。",
+    "srcUrl": "https://shikaku-techo.com/eisei-kogaku-eisei-kanrisha/",
+    "srcLabel": "衛生工学衛生管理者の解説・費用例（はたらく資格手帖）"
+  },
+  {
+    "id": "jidosha-kensain",
+    "cat": "gijutsu",
+    "name": "自動車検査員",
+    "search": "自動車検査員 じどうしゃけんさいん 教習 修了試問",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（運輸局ごとに異なる）",
+      "note": "例：中部運輸局の令和8年度第2回は受付2026年9月16日〜18日、修了試問2026年12月2日でした。概ね8月と12月の年2回実施と案内されています。"
+    },
+    "examBox": {
+      "label": "教習・修了試問",
+      "value": "次回未発表",
+      "note": "整備主任者として1年以上（1級整備士は6か月以上）の実務経験等が受講資格です。管轄の運輸支局で確認してください。"
+    },
+    "fee": "要確認（運輸局・地域・予備教習の有無で異なる）",
+    "detail": "指定自動車整備事業場で自動車検査を行う自動車検査員になるための教習です。整備主任者としての実務経験等を満たし、地方運輸局長が行う教習を修了する必要があります。日程は運輸局ごとに異なるため、管轄の運輸支局の公示を確認してください。",
+    "srcUrl": "https://wwwtb.mlit.go.jp/chubu/seibi/jigyosya.htm",
+    "srcLabel": "中部運輸局 自動車検査員教習"
+  },
+  {
+    "id": "sankyuu-kaigishi-koukai",
+    "cat": "sonota",
+    "name": "三級海技士（航海）",
+    "search": "三級海技士 さんきゅうかいぎし 航海 国家試験 船長 航海士",
+    "deadline": "2027-01-18T23:59:00",
+    "exam": "2027-02-01",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月18日まで",
+      "note": "令和9年2月定期試験の筆記試験受付は2026年12月23日〜2027年1月18日。口述試験のみの申請は2027年2月1日までと案内されています。締切時刻は要確認"
+    },
+    "examBox": {
+      "label": "試験開始期日",
+      "value": "2027年2月1日",
+      "note": "筆記試験は科目ごとに日割が異なり、その後身体検査・口述試験があります。定期試験は年4回（2月・4月・7月・10月開始）です。"
+    },
+    "fee": "筆記5,400円、身体検査870円、口述5,500円",
+    "detail": "船舶の船長・航海士として乗船するために必要な海技士国家試験の一つです。筆記試験に合格した後、身体検査と口述試験を受けます。受験申請は試験地を管轄する地方運輸局等へ提出してください。",
+    "srcUrl": "https://wwwtb.mlit.go.jp/kinki/senpaku/2017-0519-1040-14.html",
+    "srcLabel": "近畿運輸局 海技士国家試験"
+  },
+  {
+    "id": "koukuu-tokushu-musen-gishi",
+    "cat": "sonota",
+    "name": "航空特殊無線技士",
+    "search": "航空特殊無線技士 こうくうとくしゅむせんぎし 国家試験 日本無線協会",
+    "deadline": "",
+    "exam": "2027-02-09",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "直近回は受付終了（2026年12月20日まで）",
+      "note": "令和8年度2月期の受付は2026年12月1日〜20日でした。次回日程は未発表です。例年6月・10月・2月の年3回で、受付は試験の前々月1日〜20日です。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月9日",
+      "note": "直近回の試験日です。次回は未発表のため、例年時期は6月・10月・2月です。"
+    },
+    "fee": "要確認（令和8年10月の手数料改正後の最新案内で確認）",
+    "detail": "自家用機や航空機使用事業の航空機などに搭載された無線設備を操作するための無線従事者資格です。国家試験は日本無線協会が年3回実施し、養成課程を修了して取得する方法もあります。次回の受付開始前に最新案内を確認してください。",
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf",
+    "srcLabel": "日本無線協会 令和8年度国家試験スケジュール"
+  },
+  {
+    "id": "sougou-musen-tsuushinshi",
+    "cat": "sonota",
+    "name": "総合無線通信士",
+    "search": "総合無線通信士 そうごうむせんつうしんし 第一級 第二級 第三級 国家試験 日本無線協会",
+    "deadline": "2027-01-20T23:59:00",
+    "exam": "2027-03-16",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月20日まで",
+      "note": "令和8年度3月期の受付は2027年1月1日〜20日です。締切時刻は要確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月16日開始",
+      "note": "第一級は2027年3月16日〜19日、第二級・第三級は3月16日〜18日と案内されています。"
+    },
+    "fee": "要確認（級により異なり、令和8年10月の手数料改正後の最新案内で確認）",
+    "detail": "船舶局や海岸局など、幅広い無線設備の通信操作を行うための無線従事者資格で、第一級から第三級があります。国家試験は日本無線協会が実施します。級ごとに試験日数と手数料が異なるため、受験する級の案内を確認してください。",
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf",
+    "srcLabel": "日本無線協会 令和8年度国家試験スケジュール"
   }
 ];
