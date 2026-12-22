@@ -3029,7 +3029,13 @@ var EXAMS = [
     "srcLabel": "日程ページ",
     "studyText": "住宅金融普及協会の養成講座は映像講習が基礎編約4時間半・応用編約4時間で、これにテキスト学習が加わる",
     "passRate": "住宅金融普及協会2024年度修了率：第1回79.6％、第2回83.3％",
-    "applyMethod": "住宅金融普及協会の住宅ローンアドバイザー専用サイト等から、個人申込または法人申込で養成講座に申し込む。"
+    "applyMethod": "住宅金融普及協会の住宅ローンアドバイザー専用サイト等から、個人申込または法人申込で養成講座に申し込む。",
+    "materials": [
+      {
+        "label": "住宅ローンアドバイザー認定試験模擬問題集26年11月試験版",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18761691%2F"
+      }
+    ]
   },
   {
     "id": "souzoku-adviser-3",
@@ -3054,7 +3060,13 @@ var EXAMS = [
     "srcLabel": "公式サイト",
     "studyText": "主催者による勉強時間の目安は公表されていない",
     "passRate": "第142回銀行業務検定試験の全国平均42.27％",
-    "applyMethod": "全国一斉公開試験は経済法令研究会のウェブサイト、CBT方式はCBTソリューションズのウェブサイトから申し込む。"
+    "applyMethod": "全国一斉公開試験は経済法令研究会のウェブサイト、CBT方式はCBTソリューションズのウェブサイトから申し込む。",
+    "materials": [
+      {
+        "label": "公式テキスト 相続アドバイザー3級 2026年度受験用",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18612311%2F"
+      }
+    ]
   },
   {
     "id": "ielts",
@@ -3239,7 +3251,13 @@ var EXAMS = [
     "passRate": "第36回（令和7年度）11.2%（受験者1,113名・合格者125名）",
     "applyMethod": "受験の手引・受験申込書を聴力障害者情報文化センターのウェブサイトからダウンロード（郵便請求・窓口受取も可）し、郵送で申し込む。",
     "salaryText": "通訳料は1回2〜4時間で4,500〜8,000円が相場",
-    "salaryNote": "登録制で出来高払いの時間給・日給が一般的（WAM NET福祉のお仕事ガイド）"
+    "salaryNote": "登録制で出来高払いの時間給・日給が一般的（WAM NET福祉のお仕事ガイド）",
+    "materials": [
+      {
+        "label": "八訂 手話通訳技能認定試験傾向と対策 手話通訳士試験合格への道",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18244243%2F"
+      }
+    ]
   },
   {
     "id": "soroban",
@@ -3292,7 +3310,11 @@ var EXAMS = [
     "fee": "1〜3級1,200円・4〜6級1,100円・7〜10級1,000円",
     "detail": "そろばんを使わず頭の中で計算する検定です。",
     "srcUrl": "https://www.beppu-cci.or.jp/cms/wp-content/uploads/2026/04/2026年度-珠算検定試験施行一覧表.pdf",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 25,
+    "studyText": "公式の勉強時間目安はなく級により大きく異なる。1日15分程度の珠算式暗算練習を約3か月続ける想定の代表値。",
+    "passRate": "公式合格率は非公表（日本珠算連盟の1〜6級は500点満点中400点以上が合格基準）",
+    "applyMethod": "実施する各地商工会議所・珠算連盟の窓口で、受験申込書に受験料を添えて申し込む（そろばん教室所属者は教室経由の場合あり）"
   },
   {
     "id": "toukei2",
@@ -3352,7 +3374,11 @@ var EXAMS = [
         "label": "実用数学技能検定 要点整理 数学検定準1級（日本数学検定協会）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17778086%2F"
       }
-    ]
+    ],
+    "studyHours": 50,
+    "studyText": "級により大きく変わる。3級では中3内容学習済みで約30〜40時間、未習・復習重視で約60〜80時間が目安とされる。",
+    "passRate": "2025年度（協会公表・国内）3級67.5%、準2級45.9%、2級33.5%、準1級24.3%、1級9.4%",
+    "applyMethod": "個人受検は個人受検申込サイトからのインターネット申込のみ"
   },
   {
     "id": "rekiken",
@@ -3374,7 +3400,17 @@ var EXAMS = [
     "fee": "3級5,000円・2級7,000円・1級8,000円（1科目）",
     "detail": "日本史か世界史のどちらか一方を選んで受験します。",
     "srcUrl": "https://shikakui-shikaku.jp/blog/rekishi-nouryoku-kentei-japan-history-exam-explained.html",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 100,
+    "studyText": "公式目安はなく、学校で履修済みの内容で3級を目指す場合は総学習時間50〜150時間程度が目安とされる。",
+    "passRate": "第44回（2025年）3級は日本史60.2%・世界史65.0%、2級は日本史53.3%・世界史38.3%、1級は日本史36.3%・世界史29.2%",
+    "applyMethod": "公式サイトの申込ページでマイページを作成して申し込み、クレジットカードまたはコンビニ決済で支払う",
+    "materials": [
+      {
+        "label": "歴史能力検定 2025年実施 第44回 全級問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18508612%2F"
+      }
+    ]
   },
   {
     "id": "news-kentei",
@@ -3845,7 +3881,13 @@ var EXAMS = [
     "studyHours": 10,
     "studyText": "試験対策の勉強ではなく講習受講で取得。甲種防火管理新規講習は2日間（オンライン型では動画約9.5時間＋効果測定0.5時間の例あり）。",
     "passRate": "合格率の公表なし（講習修了＋効果測定合格で修了証交付。オンライン型は合格するまで効果測定を受ける方式の例あり）",
-    "applyMethod": "居住・勤務地を管轄する消防本部・消防局等が実施する講習に申込む（電子申請・窓口・郵送など方法は自治体により異なる。先着順で定員に達し次第締切）"
+    "applyMethod": "居住・勤務地を管轄する消防本部・消防局等が実施する講習に申込む（電子申請・窓口・郵送など方法は自治体により異なる。先着順で定員に達し次第締切）",
+    "materials": [
+      {
+        "label": "防火管理講習ハンドブック",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18174065%2F"
+      }
+    ]
   },
   {
     "id": "boki1",
@@ -3899,7 +3941,17 @@ var EXAMS = [
     "fee": "7,120円",
     "detail": "申込はインターネットのみです。",
     "srcUrl": "https://middle-license.com/kensetsugyo-keirishi-2/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 125,
+    "studyText": "独学の勉強時間目安は100〜150時間程度とされる（簿記経験者は短縮可）。",
+    "passRate": "第39回（2026年9月13日）32.0%、第38回（2026年3月8日）47.5%",
+    "applyMethod": "インターネットで申し込み、顔写真画像データをアップロードする",
+    "materials": [
+      {
+        "label": "26年9月・27年3月検定対策 スッキリうかる 建設業経理士2級 論点別＋本試験問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18597611%2F"
+      }
+    ]
   },
   {
     "id": "tokyo-shokuin-1b",
@@ -3921,7 +3973,11 @@ var EXAMS = [
     "fee": "未発表",
     "detail": "一般方式と新方式（SPI3）があり、申込期間・試験日が異なります。",
     "srcUrl": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121916",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 1000,
+    "studyText": "教養＋専門試験が課される地方上級（都道府県庁等）の勉強時間目安は800〜1,200時間とされる。",
+    "passRate": "合格率ではなく倍率公表。令和7年度I類B一般方式・行政は1次受験者1,629人・最終合格830人で倍率2.0倍（職種により異なる）",
+    "applyMethod": "申込みは原則インターネットのみ。東京都職員採用ホームページの受験者サイトから登録・申込手続を行い、証明写真データを登録する"
   },
   {
     "id": "kankoji-seko1",
@@ -3943,7 +3999,11 @@ var EXAMS = [
     "fee": "第一次・第二次 各12,700円",
     "detail": "第二次検定には実務経験などの受検資格が必要です。",
     "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_fr1_000001_00055.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 200,
+    "studyText": "勉強時間目安は2級取得者で150〜200時間、初挑戦で200〜300時間程度とされる。",
+    "passRate": "令和7年度 第一次検定38.7%・第二次検定63.3%（令和8年度第一次検定39.6%）",
+    "applyMethod": "全国建設研修センターの個人ページからインターネットで申し込む"
   },
   {
     "id": "denki-koji-seko1",
@@ -3965,7 +4025,11 @@ var EXAMS = [
     "fee": "第一次・第二次 各15,800円",
     "detail": "第二次検定には実務経験などの受検資格が必要です。",
     "srcUrl": "https://elecareer.com/articles/column/staff%2Dcolumn/8",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 250,
+    "studyText": "電気工事の実務経験がある場合でも1級で200〜300時間程度が目安とされる。",
+    "passRate": "令和7年度 第一次検定41.5%・第二次検定69.6%（令和8年度第一次検定36.3%）",
+    "applyMethod": "建設業振興基金へインターネット申込または書面申込で申し込む"
   },
   {
     "id": "crane-derrick",
@@ -3987,7 +4051,11 @@ var EXAMS = [
     "fee": "学科8,800円・実技14,000円",
     "detail": "登録教習機関の実技教習修了で実技試験が免除される場合があります。",
     "srcUrl": "https://particlesandwaves.org/ja/qualifications/reading/crane1-dates-db4cccb46/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 50,
+    "studyText": "公式の勉強時間目安は非公表。学科4科目で公表問題5〜6回分の反復が推奨されることからの目安。",
+    "passRate": "令和6年度学科 限定なし68.2%・クレーン限定59.1%（令和7年度クレーン限定学科57.3%）",
+    "applyMethod": "安全衛生技術センターへ受験申請し学科・実技を受けるか、登録教習機関の実技教習を修了して実技試験免除を受ける"
   },
   {
     "id": "forklift-koshu",
@@ -4009,7 +4077,11 @@ var EXAMS = [
     "fee": "36,500円前後（機関により異なる）",
     "detail": "所持免許によって講習時間と受講料が変わります。",
     "srcUrl": "https://www.tsukinowa.co.jp/en/course/page-1400/",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 31,
+    "studyText": "講習時間は免許・経験により35・31・15・11時間に分かれる。普通自動車免許保有者の31時間コース（学科7時間・実技24時間）が代表例。",
+    "passRate": "全国統一の公式合格率は非公表（登録教習機関の講習修了と学科・実技の修了試験合格で修了証交付）",
+    "applyMethod": "都道府県労働局長登録教習機関に、免許証写し等を添えて申し込む"
   },
   {
     "id": "tamagake-koshu",
@@ -4031,7 +4103,11 @@ var EXAMS = [
     "fee": "28,200円前後（機関により異なる）",
     "detail": "つり上げ荷重1トン以上のクレーン等の玉掛け業務に必要です。",
     "srcUrl": "https://column.live-teachers.com/a00224/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 19,
+    "studyText": "標準講習は学科12時間・実技7時間の合計19時間で通常3日間程度。条件により科目免除で短縮される場合がある。",
+    "passRate": "全国統一の公式合格率は非公表（学科・実技の修了試験合格で技能講習修了証交付）",
+    "applyMethod": "都道府県労働局長登録教習機関に日程を予約し、申込書・本人確認書類・証明写真等を提出して受講料を支払う"
   },
   {
     "id": "gas-yosetsu-koshu",
@@ -4339,7 +4415,13 @@ var EXAMS = [
     "studyHours": 90,
     "studyText": "IPA公式の目安なし。初学者80〜100時間、IT実務経験者30〜50時間が目安とする解説がある。",
     "passRate": "令和7年度 70.0%（受験者45,924人・合格者32,141人、IPA統計。令和6年度69.0%）",
-    "applyMethod": "IPAの受験者専用サイトからインターネットで申込み、CBT方式で全国のテストセンターの希望日時を予約して受験する（通年実施）"
+    "applyMethod": "IPAの受験者専用サイトからインターネットで申込み、CBT方式で全国のテストセンターの希望日時を予約して受験する（通年実施）",
+    "materials": [
+      {
+        "label": "令和09年 情報セキュリティマネジメントパーフェクトラーニング過去問題集",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18845533%2F"
+      }
+    ]
   },
   {
     "id": "g-kentei",
@@ -4425,7 +4507,13 @@ var EXAMS = [
     "fee": "8,000円（3級・単願、インターネット申込は別途300円）",
     "detail": "フランス語教育振興協会が実施する、5級から1級までの7段階のフランス語検定です（代表級として3級を掲載）。",
     "srcUrl": "https://apefdapf.org/dapf/info/calendrier",
-    "srcLabel": "公式ページ（フランス語教育振興協会）"
+    "srcLabel": "公式ページ（フランス語教育振興協会）",
+    "materials": [
+      {
+        "label": "新版 仏検3級スピード合格",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18646573%2F"
+      }
+    ]
   },
   {
     "id": "dokken",
@@ -9090,5 +9178,445 @@ var EXAMS = [
     "detail": "船舶局や海岸局など、幅広い無線設備の通信操作を行うための無線従事者資格で、第一級から第三級があります。国家試験は日本無線協会が実施します。級ごとに試験日数と手数料が異なるため、受験する級の案内を確認してください。",
     "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf",
     "srcLabel": "日本無線協会 令和8年度国家試験スケジュール"
+  },
+  {
+    "id": "aws-cloudops-engineer-associate",
+    "cat": "it",
+    "name": "AWS Certified CloudOps Engineer - Associate（SOA-C03）",
+    "search": "AWS CloudOps SOA-C03 クラウドオプス SysOps後継 エーダブリューエス",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "旧SysOps Administrator（SOA-C02）の更新・改名版。Pearson VUEテストセンターまたはオンライン監督付き試験で予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "AWS運用・監視、セキュリティ、ネットワーク、事業継続、コスト・性能最適化を扱う"
+    },
+    "fee": "150 USD（税込・税別の明記は公式ページで確認できず、申込時に要確認）",
+    "detail": "AWSワークロードの運用・監視・維持、セキュリティ制御とネットワーク、事業継続、コストと性能の最適化に関するスキルを認定するAssociateレベルの認定です。旧SysOps Administratorの後継にあたります。",
+    "srcUrl": "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/",
+    "srcLabel": "AWS公式"
+  },
+  {
+    "id": "aws-devops-engineer-professional",
+    "cat": "it",
+    "name": "AWS Certified DevOps Engineer - Professional",
+    "search": "AWS DevOps DOP デブオプス プロフェッショナル エーダブリューエス",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUEテストセンターまたはオンライン監督付き試験で予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "日本語受験可。認定有効期間は3年間"
+    },
+    "fee": "300 USD（税込・税別の明記は公式ページで確認できず、申込時に要確認）",
+    "detail": "AWS上で分散アプリケーションシステムをプロビジョニング、運用、管理する高度な専門知識を認定するProfessionalレベルの認定です。CI/CDや自動化、監視、インシデント対応などが問われます。",
+    "srcUrl": "https://aws.amazon.com/certification/certified-devops-engineer-professional/?ch=sec&sec=rmg&d=1",
+    "srcLabel": "AWS公式"
+  },
+  {
+    "id": "azure-solutions-architect-expert-az305",
+    "cat": "it",
+    "name": "Microsoft Azure Solutions Architect Expert（AZ-305）",
+    "search": "AZ-305 Azure Solutions Architect Expert アジュール ソリューションアーキテクト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "テストセンターまたはオンラインで予約して受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "AZ-305合格に加え、Azure Administrator Associateの保有が認定の前提"
+    },
+    "fee": "20,300円（税別・日本、2026年12月確認。申込画面で要確認）",
+    "detail": "Azure上のクラウド・ハイブリッドソリューションの設計能力を認定するExpertレベルの認定です。試験AZ-305「Microsoft Azure インフラストラクチャ ソリューションの設計」に合格し、前提資格を保有することで認定されます。",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/exams/az-305/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "microsoft-cloud-ai-security-engineer-sc500",
+    "cat": "it",
+    "name": "Microsoft Cloud and AI Security Engineer Associate（SC-500）",
+    "search": "SC-500 Cloud AI Security Engineer AZ-500後継 マイクロソフト セキュリティ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "2026年8月31日に廃止されたAZ-500の後継。2026年7月21日から利用可能と案内されている"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで予約して受験"
+    },
+    "fee": "要確認（公式ページで具体額を確認できず、登録画面で確認）",
+    "detail": "Azure・ハイブリッド・AI対応環境で、ID、データ、アプリケーション、インフラを保護するセキュリティ制御の設計・実装・管理を認定するAssociateレベルの認定です。廃止されたAZ-500の後継にあたります。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/?wt.mc_id=1y9yo96j5p",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "google-cloud-professional-ml-engineer",
+    "cat": "it",
+    "name": "Google Cloud Professional Machine Learning Engineer",
+    "search": "Google Cloud Professional ML Engineer 機械学習 グーグルクラウド",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "遠隔監視オンラインまたはテストセンターで予約して受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "2時間・50〜60問。英語・日本語対応"
+    },
+    "fee": "200 USD（税別、2026年12月確認）",
+    "detail": "Google CloudでAIソリューションを構築、評価、運用化、最適化する能力を認定するProfessionalレベルの認定です。MLモデルの設計から本番運用までが問われます。",
+    "srcUrl": "https://cloud.google.com/learn/certification/machine-learning-engineer?hl=ja",
+    "srcLabel": "Google Cloud公式"
+  },
+  {
+    "id": "comptia-cysa-plus",
+    "cat": "it",
+    "name": "CompTIA CySA+（Cybersecurity Analyst）",
+    "search": "CompTIA CySA+ CS0-004 コンプティア サイサプラス SOC",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "現行版はV4（CS0-004、2026年6月23日開始）。Pearson VUE等で予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "最大85問・165分、合格750点（100〜900点）。日本語対応と案内されている"
+    },
+    "fee": "425 USD（米国小売価格、公式案内時点。地域価格は要確認）",
+    "detail": "SOCアナリスト向けの中級セキュリティ認定です。脅威の検知・分析・対応、脆弱性管理、インシデント対応などの実践スキルが問われます。",
+    "srcUrl": "https://www.comptia.org/link/690c4ec9498f42f5bd67934d09a695ca.aspx",
+    "srcLabel": "CompTIA公式 CySA+ V4"
+  },
+  {
+    "id": "cisco-ccnp-enterprise",
+    "cat": "it",
+    "name": "Cisco CCNP Enterprise",
+    "search": "CCNP Enterprise ENCOR 350-401 シスコ ネットワーク",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "コア試験350-401 ENCORとコンセントレーション試験1つの、計2試験の合格が必要"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "ENCORは120分・日本語対応、コンセントレーションは90分"
+    },
+    "fee": "コア400 USD＋コンセントレーション300 USD＝合計700 USD（税別）",
+    "detail": "企業ネットワーク技術の実装力を問うCiscoのプロフェッショナルレベルの認定です。CCNAの上位に位置づけられ、コア試験と専門分野のコンセントレーション試験の両方に合格する必要があります。",
+    "srcUrl": "https://learningnetwork.cisco.com/s/ccnp-enterprise",
+    "srcLabel": "Cisco公式 CCNP Enterprise"
+  },
+  {
+    "id": "snowflake-snowpro-core",
+    "cat": "it",
+    "name": "Snowflake SnowPro Core（COF-C03）",
+    "search": "SnowPro Core COF-C03 Snowflake スノーフレーク",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUEテストセンターまたはオンライン監督付き試験で予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Snowflakeの使用経験6か月以上が想定受験者"
+    },
+    "fee": "175 USD／回（公式FAQ、税扱いは未明記。再受験も同額）",
+    "detail": "Snowflake AI Data Cloudの基礎知識を認定する入門レベルの認定です。データウェアハウスの概念やSnowflakeの主要機能が問われます。",
+    "srcUrl": "https://learn.snowflake.com/en/certifications/snowpro-core-c03/",
+    "srcLabel": "Snowflake公式 SnowPro Core"
+  },
+  {
+    "id": "salesforce-platform-app-builder",
+    "cat": "it",
+    "name": "Salesforce認定Platformアプリケーションビルダー",
+    "search": "Salesforce Platform App Builder アプリケーションビルダー セールスフォース",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Trailhead Academy／Pearson VUE経由で予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "60問・105分。前提資格なし、日本語対応"
+    },
+    "fee": "30,000円／再受験15,000円（公式表記。税扱いは申込時に要確認）",
+    "detail": "宣言型カスタマイズを使ってSalesforce Platform上にカスタムアプリケーションを設計・構築・デプロイする技能を証明する認定です。コードを書かない開発（ローコード）が中心です。",
+    "srcUrl": "https://trailheadacademy.salesforce.com/certificate/exam-app-builder---Plat-Admn-202",
+    "srcLabel": "Salesforce Trailhead Academy公式"
+  },
+  {
+    "id": "servicenow-csa",
+    "cat": "it",
+    "name": "ServiceNow Certified System Administrator（CSA）",
+    "search": "ServiceNow CSA Certified System Administrator サービスナウ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "登録後は90日以内に予約・受験完了が必要と案内されている"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "60問・90分。維持には年次デルタ試験と年次費用が必要"
+    },
+    "fee": "300 USD＋税（公式ブループリントに金額記載なし、登録時に要確認）",
+    "detail": "ServiceNowの設定・実装・維持に関する中核資格です。プラットフォームの基本機能、ユーザー管理、データ管理などが問われます。",
+    "srcUrl": "https://nowlearning.servicenow.com/kb?id=kb_article_view&sys_kb_id=aea18704977bb294e7b47b70f053af01",
+    "srcLabel": "ServiceNow公式 CSAブループリント"
+  },
+  {
+    "id": "zaimu-senmonkan",
+    "cat": "komuin",
+    "name": "財務専門官採用試験 2027年度",
+    "search": "財務専門官 ざいむせんもんかん 採用試験 財務局 金融庁",
+    "deadline": "2027-03-01T23:59:00",
+    "exam": "2027-04-25",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月1日まで",
+      "note": "インターネット申込2027年2月1日〜3月1日。締切時刻は要確認。2027年度は例年より1か月程度前倒し"
+    },
+    "examBox": {
+      "label": "第1次試験",
+      "value": "2027年4月25日",
+      "note": "最終合格発表は2027年7月1日予定"
+    },
+    "fee": "要確認（受験案内は2027年1月20日掲載予定）",
+    "detail": "財務局・財務省・金融庁などで活躍する財務専門官を採用する専門職試験（大卒程度）です。申込期間と試験日が例年より前倒しされているため、早めの確認が必要です。",
+    "srcUrl": "https://www.jinji.go.jp/content/000019874.pdf",
+    "srcLabel": "人事院 採用試験の日程等"
+  },
+  {
+    "id": "gaimusho-senmon-shokuin",
+    "cat": "komuin",
+    "name": "外務省専門職員採用試験 2027年度",
+    "search": "外務省専門職員 がいむしょうせんもんしょくいん 採用試験",
+    "deadline": "2027-02-19T23:59:00",
+    "exam": "2027-05-01",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年2月19日まで",
+      "note": "受付2027年2月5日〜2月19日。締切時刻は要確認。2027年度は例年より1か月程度前倒し"
+    },
+    "examBox": {
+      "label": "第1次試験",
+      "value": "2027年5月1日・2日",
+      "note": "第2次試験2027年6月22日〜7月1日、最終合格発表2027年7月16日予定"
+    },
+    "fee": "要確認（試験案内は2027年1月下旬公表予定）",
+    "detail": "外交の専門家として外務省で勤務する専門職員を採用する試験です。語学力と専門知識が問われます。2027年度は日程が例年より前倒しされています。",
+    "srcUrl": "https://www.mofa.go.jp/mofaj/ms/prs/pagew_000001_02753.html",
+    "srcLabel": "外務省公式"
+  },
+  {
+    "id": "tokyo-shobocho-shobokan",
+    "cat": "komuin",
+    "name": "東京消防庁消防官採用試験（令和9年度・未発表）",
+    "search": "東京消防庁 消防官 しょうぼうかん 採用試験 令和9年度",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "令和9年度は未発表",
+      "note": "直近実績（令和8年度）：Ⅰ類1回目申込2026年2月16日〜3月13日、Ⅰ類2回目・Ⅲ類1回目2026年7月2日〜7月31日、Ⅲ類2回目2026年11月18日〜12月2日"
+    },
+    "examBox": {
+      "label": "第1次試験",
+      "value": "令和9年度は未発表",
+      "note": "直近実績：Ⅰ類1回目2026年4月26日、Ⅰ類2回目・Ⅲ類1回目2026年9月6日、Ⅲ類2回目2027年1月10日"
+    },
+    "fee": "要確認（令和9年度案内未発表）",
+    "detail": "東京消防庁の消防官を採用する試験で、大学卒業程度のⅠ類、高校卒業程度のⅢ類、専門系などがあります。令和9年度の日程は未発表のため、採用サイトで最新案内を確認してください。",
+    "srcUrl": "https://www.tfd.metro.tokyo.lg.jp/content/000113030.pdf",
+    "srcLabel": "東京消防庁資料"
+  },
+  {
+    "id": "coffee-meister",
+    "cat": "sonota",
+    "name": "コーヒーマイスター（SCAJ）",
+    "search": "コーヒーマイスター SCAJ 日本スペシャルティコーヒー協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回分未発表",
+      "note": "直近実績（第44期・2026年秋）：募集2026年7月6日〜7月10日。養成講座は春・秋に東京・関西で開催"
+    },
+    "examBox": {
+      "label": "認定試験",
+      "value": "次回未発表",
+      "note": "直近実績：第44期認定試験2026年11月6日。自宅学習約3か月＋実技講習1回を経て受験"
+    },
+    "fee": "39,000円（第44期、テキスト・実技講習料・認定試験料・消費税含む。SCAJ会員が受講条件のため別途年会費等が必要な場合あり）",
+    "detail": "日本スペシャルティコーヒー協会（SCAJ）が認定する、コーヒーの知識と抽出技術を証明する資格です。養成講座の受講と認定試験合格で取得します。",
+    "srcUrl": "https://scaj.org/meister/autumn-course-44th",
+    "srcLabel": "日本スペシャルティコーヒー協会"
+  },
+  {
+    "id": "pan-shellju-kentei",
+    "cat": "sonota",
+    "name": "パンシェルジュ検定 第34回",
+    "search": "パンシェルジュ検定 ぱんしぇるじゅ ベーシック プロフェッショナル マスター",
+    "deadline": "2027-02-08T23:59:00",
+    "exam": "2027-03-07",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年2月8日まで（個人）",
+      "note": "団体申込は2027年2月1日まで。締切時刻は要確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月7日",
+      "note": "会場とオンラインで同時開催。誰でも受験可"
+    },
+    "fee": "ベーシック（3級）4,900円、プロフェッショナル（2級）5,900円、マスター（1級）7,700円（税込・第34回）",
+    "detail": "パンの歴史、種類、製法、食べ方などパンに関する知識を問う検定です。ベーシックからマスターまで3段階あります。",
+    "srcUrl": "https://www.kentei-uketsuke.com/%E7%AC%AC34%E5%9B%9E%E3%83%91%E3%83%B3%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%B8%E3%83%A5%E6%A4%9C%E5%AE%9A_%E5%9B%A3%E4%BD%95%E5%8F%97%E9%A8%93%E3%83%BB%E5%9B%A3%E4%BD%95%E7%94%B3%E8%BE%BC%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+    "srcLabel": "パンシェルジュ検定運営事務局 第34回案内"
+  },
+  {
+    "id": "medical-herb-kentei",
+    "cat": "sonota",
+    "name": "メディカルハーブ検定",
+    "search": "メディカルハーブ検定 JAMHA 日本メディカルハーブ協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回公式要項で要確認",
+      "note": "第40回は2027年2月14日締切との二次情報あり。公式実施要項は第39回掲載のため、申込前に公式で確認してください"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回公式要項で要確認",
+      "note": "第40回は2027年3月7日〜8日実施との二次情報あり。直近公式実績：第39回2026年8月30日〜31日（オンライン）"
+    },
+    "fee": "一般6,600円（税込）、学生4,620円（税込・第39回公式要項。次回は申込画面で要確認）",
+    "detail": "基本15種のハーブの知識とセルフケアへの活用を問うオンライン検定です。60問・60分の選択式で、受験資格はありません。",
+    "srcUrl": "https://www.medicalherb.or.jp/learn/exam/guidelines",
+    "srcLabel": "日本メディカルハーブ協会 実施要項"
+  },
+  {
+    "id": "jna-gel-nail",
+    "cat": "sonota",
+    "name": "JNAジェルネイル技能検定試験",
+    "search": "ジェルネイル技能検定 JNA 日本ネイリスト協会 初級 中級 上級",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回（第36回）未発表",
+      "note": "直近実績：第35回は2026年9月30日締切。例年6月試験は2〜3月頃、12月試験は8〜9月頃申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回2027年6月予定（確定日未発表）",
+      "note": "毎年6月・12月の年2回実施。直近実績：第35回初級2026年12月5日、中級・上級2026年12月6日"
+    },
+    "fee": "初級9,900円、中級13,200円、上級16,500円（消費税10%含む）",
+    "detail": "日本ネイリスト協会が実施するジェルネイルの技能検定で、初級・中級・上級の3段階があります。初級・中級は筆記と実技、上級は実技のみです。",
+    "srcUrl": "https://www.nail.or.jp/kentei/g_kentei_guide.html",
+    "srcLabel": "日本ネイリスト協会 受験案内"
+  },
+  {
+    "id": "home-inspector",
+    "cat": "fudosan",
+    "name": "JSHI公認ホームインスペクター（住宅診断士）",
+    "search": "ホームインスペクター 住宅診断士 JSHI 日本ホームインスペクターズ協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表／要公式確認",
+      "note": "CBT方式で年4回実施。二次情報では例年3月・6月・9月・12月実施"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "CBT方式・年4回（次回確定日は要公式確認）",
+      "note": "二次情報では四肢択一50問・90分"
+    },
+    "fee": "15,000円（税込・二次情報。公式案内で要確認）",
+    "detail": "住宅全体の劣化や欠陥を目視で判断し、中立的な立場で助言する専門家としての知識と倫理を問う資格試験です。中古住宅取引の住宅診断で活用されます。",
+    "srcUrl": "https://www.jshi.org/become/exam/",
+    "srcLabel": "日本ホームインスペクターズ協会"
+  },
+  {
+    "id": "concrete-gishi",
+    "cat": "gijutsu",
+    "name": "コンクリート技士",
+    "search": "コンクリート技士 こんくりーとぎし 日本コンクリート工学会 JCI",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年度未発表",
+      "note": "直近実績（2026年度）：申込2026年7月1日〜8月25日。例年7月〜8月下旬申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年度未発表",
+      "note": "直近実績：2026年11月29日。例年11月下旬実施"
+    },
+    "fee": "非会員・一般14,740円（税込）、正会員13,200円（税込）",
+    "detail": "コンクリートの製造・施工・試験・検査・管理に関する日常の技術業務能力を認定する資格です。合格後に登録することで称号を使用できます。",
+    "srcUrl": "https://www.jci-net.or.jp/j/exam/gishi/pdf/gishi_2026_20260605.pdf",
+    "srcLabel": "日本コンクリート工学会 受験のご案内"
+  },
+  {
+    "id": "hosou-seko-1",
+    "cat": "gijutsu",
+    "name": "1級舗装施工管理技術者",
+    "search": "舗装施工管理技術者 ほそうせこうかんり 1級 日本道路建設業協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "令和9年度未発表",
+      "note": "直近実績（令和8年度）：受付2026年2月2日〜2月20日（消印有効）。例年2月申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "令和9年度未発表",
+      "note": "直近実績：2026年6月28日。例年6月実施。一般試験＋応用試験で実務経験要件あり"
+    },
+    "fee": "18,000円（消費税10%込み）、応用試験のみ9,000円（同・令和8年度案内）",
+    "detail": "舗装工事の施工管理に関する専門資格です。一般試験と応用試験があり、受験には舗装工事の実務経験が必要です。",
+    "srcUrl": "https://www.dohkenkyo.or.jp/Portals/0/images/shikakushiken/pavement/R08_sekou.pdf",
+    "srcLabel": "日本道路建設業協会 試験のご案内"
   }
 ];
