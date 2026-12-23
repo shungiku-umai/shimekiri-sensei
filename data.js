@@ -3314,7 +3314,13 @@ var EXAMS = [
     "studyHours": 25,
     "studyText": "公式の勉強時間目安はなく級により大きく異なる。1日15分程度の珠算式暗算練習を約3か月続ける想定の代表値。",
     "passRate": "公式合格率は非公表（日本珠算連盟の1〜6級は500点満点中400点以上が合格基準）",
-    "applyMethod": "実施する各地商工会議所・珠算連盟の窓口で、受験申込書に受験料を添えて申し込む（そろばん教室所属者は教室経由の場合あり）"
+    "applyMethod": "実施する各地商工会議所・珠算連盟の窓口で、受験申込書に受験料を添えて申し込む（そろばん教室所属者は教室経由の場合あり）",
+    "materials": [
+      {
+        "label": "暗算検定試験準備問題集第1級 改訂（暁出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F11592095%2F"
+      }
+    ]
   },
   {
     "id": "toukei2",
@@ -4003,7 +4009,13 @@ var EXAMS = [
     "studyHours": 200,
     "studyText": "勉強時間目安は2級取得者で150〜200時間、初挑戦で200〜300時間程度とされる。",
     "passRate": "令和7年度 第一次検定38.7%・第二次検定63.3%（令和8年度第一次検定39.6%）",
-    "applyMethod": "全国建設研修センターの個人ページからインターネットで申し込む"
+    "applyMethod": "全国建設研修センターの個人ページからインターネットで申し込む",
+    "materials": [
+      {
+        "label": "建築土木教科書 1級管工事施工管理技士 第一次・第二次検定 合格ガイド（翔泳社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18319300%2F"
+      }
+    ]
   },
   {
     "id": "denki-koji-seko1",
@@ -4029,7 +4041,13 @@ var EXAMS = [
     "studyHours": 250,
     "studyText": "電気工事の実務経験がある場合でも1級で200〜300時間程度が目安とされる。",
     "passRate": "令和7年度 第一次検定41.5%・第二次検定69.6%（令和8年度第一次検定36.3%）",
-    "applyMethod": "建設業振興基金へインターネット申込または書面申込で申し込む"
+    "applyMethod": "建設業振興基金へインターネット申込または書面申込で申し込む",
+    "materials": [
+      {
+        "label": "1級電気工事施工管理技士 第一次検定基本テキスト 2027年版（建築資料研究社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18775381%2F"
+      }
+    ]
   },
   {
     "id": "crane-derrick",
@@ -4055,7 +4073,13 @@ var EXAMS = [
     "studyHours": 50,
     "studyText": "公式の勉強時間目安は非公表。学科4科目で公表問題5〜6回分の反復が推奨されることからの目安。",
     "passRate": "令和6年度学科 限定なし68.2%・クレーン限定59.1%（令和7年度クレーン限定学科57.3%）",
-    "applyMethod": "安全衛生技術センターへ受験申請し学科・実技を受けるか、登録教習機関の実技教習を修了して実技試験免除を受ける"
+    "applyMethod": "安全衛生技術センターへ受験申請し学科・実技を受けるか、登録教習機関の実技教習を修了して実技試験免除を受ける",
+    "materials": [
+      {
+        "label": "クレーン・デリック運転士〈限定なし〉学科試験 令和9年版 図解テキスト＆過去問6回（公論出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18845553%2F"
+      }
+    ]
   },
   {
     "id": "forklift-koshu",
@@ -4081,7 +4105,13 @@ var EXAMS = [
     "studyHours": 31,
     "studyText": "講習時間は免許・経験により35・31・15・11時間に分かれる。普通自動車免許保有者の31時間コース（学科7時間・実技24時間）が代表例。",
     "passRate": "全国統一の公式合格率は非公表（登録教習機関の講習修了と学科・実技の修了試験合格で修了証交付）",
-    "applyMethod": "都道府県労働局長登録教習機関に、免許証写し等を添えて申し込む"
+    "applyMethod": "都道府県労働局長登録教習機関に、免許証写し等を添えて申し込む",
+    "materials": [
+      {
+        "label": "フォークリフト運転士テキスト第4版 技能講習・特別教育用テキスト（中央労働災害防止協会）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16285031%2F"
+      }
+    ]
   },
   {
     "id": "tamagake-koshu",
@@ -4107,7 +4137,13 @@ var EXAMS = [
     "studyHours": 19,
     "studyText": "標準講習は学科12時間・実技7時間の合計19時間で通常3日間程度。条件により科目免除で短縮される場合がある。",
     "passRate": "全国統一の公式合格率は非公表（学科・実技の修了試験合格で技能講習修了証交付）",
-    "applyMethod": "都道府県労働局長登録教習機関に日程を予約し、申込書・本人確認書類・証明写真等を提出して受講料を支払う"
+    "applyMethod": "都道府県労働局長登録教習機関に日程を予約し、申込書・本人確認書類・証明写真等を提出して受講料を支払う",
+    "materials": [
+      {
+        "label": "玉掛け作業者安全必携ー技能講習・特別教育用テキストー第2版（中央労働災害防止協会）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16636403%2F"
+      }
+    ]
   },
   {
     "id": "gas-yosetsu-koshu",
@@ -4129,7 +4165,17 @@ var EXAMS = [
     "fee": "14,500円前後＋テキスト代（機関により異なる）",
     "detail": "可燃性ガスと酸素を用いる金属の溶接・溶断・加熱業務に必要です。",
     "srcUrl": "http://atsoho.com/blog/gas-cutting-certification",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 13,
+    "studyText": "講習型。ガス溶接技能講習規程で学科8時間（設備4時間・可燃性ガス及び酸素3時間・関係法令1時間）＋実技5時間の計13時間と定められ、修了試験が加わるため2日間実施が一般的",
+    "passRate": "公式統計は非公表（登録教習機関ごとの修了試験のため全国合格率は公表されていない）",
+    "applyMethod": "都道府県労働局長登録教習機関へ直接申込（窓口・郵送・Web等、機関により異なる）。日程・受講料・必要書類は各機関の案内で確認",
+    "materials": [
+      {
+        "label": "ガス溶接・溶断作業の安全第4版 ガス溶接技能講習用テキスト（中央労働災害防止協会）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16612657%2F"
+      }
+    ]
   },
   {
     "id": "sensuishi",
@@ -4151,7 +4197,17 @@ var EXAMS = [
     "fee": "8,800円",
     "detail": "学科試験のみで、受験資格の制限はありません。",
     "srcUrl": "https://atsoho.com/blog/national-certification-diver",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 15,
+    "studyText": "学科のみ4科目40問。市販テキスト1冊を通読し過去問を繰り返す学習で10〜20時間程度が目安と紹介されており、その中間値",
+    "passRate": "74.4%（令和7年度・2025年度、受験者6,891人・合格者5,126人）",
+    "applyMethod": "公益財団法人安全衛生技術試験協会へ受験申請（インターネットまたは郵送）。全国の安全衛生技術センター等で実施され、希望する試験日・会場を選んで申し込む",
+    "materials": [
+      {
+        "label": "潜水士試験はこの1冊でまるわかり 潜水士試験まるわかりテキスト&問題集 令和8年版（公論出版）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18697511%2F"
+      }
+    ]
   },
   {
     "id": "seika-eiseishi-tokyo",
@@ -4173,7 +4229,17 @@ var EXAMS = [
     "fee": "9,500円（東京都）",
     "detail": "養成施設で1年以上学ぶか、菓子製造業に2年以上従事するなどの受験資格が必要です。",
     "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/anzen/shikaku/csh_menkyo/chori_seika/seika/shiken",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 90,
+    "studyText": "公式の勉強時間目安はなし。実務経験者が働きながら学ぶ場合、仕事のある日30分〜1時間＋休日に過去問1回分を半年ほど続けるペースが紹介されており、そこから推定した目安。受験資格は養成施設1年以上または菓子製造業2年以上の実務経験",
+    "passRate": "60.8%（令和8年度・東京都、受験者962人・合格者585人）",
+    "applyMethod": "東京都保健医療局の案内に従い、保健所等で配布される願書（郵送取寄せも可）で出願。令和8年度は願書配布・受付が4月1日〜4月30日で、卒業証明書や実務経験証明書等の添付が必要",
+    "materials": [
+      {
+        "label": "これで合格 製菓衛生師試験問題集 2026（Gakken）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18494794%2F"
+      }
+    ]
   },
   {
     "id": "riyoshi",
@@ -4195,7 +4261,11 @@ var EXAMS = [
     "fee": "実技・筆記両方 34,700円",
     "detail": "指定理容師養成施設の課程修了（見込み含む）が必要です。",
     "srcUrl": "https://koeba.jp/salon/column/biyoushi-shiken/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 2010,
+    "studyText": "独学では受験できず、指定養成施設の修了が前提。昼間・夜間課程は2年以上で67単位以上（1単位30〜45時間、総授業時間は約2,010時間以上が標準）、通信課程は3年以上",
+    "passRate": "67.7%（第54回、受験者801人・合格者542人）",
+    "applyMethod": "養成施設卒業（見込み）後、公益財団法人理容師美容師試験研修センターのRBCオンラインシステムで受験申込・受験料のキャッシュレス決済を行う"
   },
   {
     "id": "shokuhin-eisei-sekininsha",
@@ -4217,7 +4287,11 @@ var EXAMS = [
     "fee": "12,000円（東京都）",
     "detail": "調理師・製菓衛生師・栄養士などの資格保有者は講習が免除されます。",
     "srcUrl": "https://lesson-challenge.com/sweets-qualifications-guide/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 6,
+    "studyText": "講習型。東京都食品衛生協会の会場講習は1日6時間（食品衛生学2時間30分・公衆衛生学30分・食品衛生法3時間、小テスト含む）。eラーニングも標準学習時間約6時間",
+    "passRate": "試験ではなく養成講習会の全課程修了で修了証交付（合格率は公表なし）",
+    "applyMethod": "一般社団法人東京都食品衛生協会へ申込。会場講習は申込書を郵送（先着順）、eラーニングはWeb申込。17歳以上（高校生不可）が対象"
   },
   {
     "id": "fugu-tokyo",
@@ -4239,7 +4313,11 @@ var EXAMS = [
     "fee": "19,700円（東京都）",
     "detail": "東京都では令和5年度から「ふぐ取扱責任者試験」に名称が変わり、受験資格の制限がなくなりました。",
     "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/anzen/shikaku/csh_menkyo/hugu/siken_qa",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 50,
+    "studyText": "公式の勉強時間目安はなし。学科35問（過去3年分の問題が都公式サイトで公開）の対策に加え、実物のふぐを使う鑑別・内臓識別・処理技術の実技練習が必要なため、実技講座受講等を含めた推定目安。調理経験により大きく異なる",
+    "passRate": "52.8%（令和8年度・東京都ふぐ取扱責任者試験、受験者265人・合格者140人）※令和5年度から「ふぐ調理師試験」は「ふぐ取扱責任者試験」に改称され受験資格は廃止",
+    "applyMethod": "東京都保健医療局の案内に従い願書を提出（窓口受付または郵送・簡易書留）。令和8年度は願書配布・受付が5月11日〜6月12日、受験手数料は願書同封の納付書で指定金融機関窓口に納付"
   },
   {
     "id": "sommelier",
@@ -4267,7 +4345,11 @@ var EXAMS = [
         "label": "受験のプロに教わる ソムリエ試験対策講座 ワイン地図帳付き〈2026年度版〉",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18599426%2F"
       }
-    ]
+    ],
+    "studyHours": 350,
+    "studyText": "公式の勉強時間目安はなし。一次CBT（70分120問、出題範囲は協会教本）・二次テイスティングと論述・三次サービス実技の3段階。ワインエキスパートの目安300〜400時間を参考に、職務経験者前提で推定した目安",
+    "passRate": "19.9%（2025年、受験者2,866人・合格者570人、日本ソムリエ協会公表）",
+    "applyMethod": "一般社団法人日本ソムリエ協会公式サイトからWeb出願。受験にはソムリエの職務が本職であること等の職歴条件があり、三次通過後に職務経歴書等の書類審査がある"
   },
   {
     "id": "wine-expert",
@@ -4295,7 +4377,11 @@ var EXAMS = [
         "label": "覚えやすく、学びやすい、ソムリエ試験対策問題集2026年度版",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18592218%2F"
       }
-    ]
+    ],
+    "studyHours": 350,
+    "studyText": "一次CBT（70分120問、出題範囲は協会教本）と二次テイスティング。ワインスクール等の目安は300〜400時間（基礎知識がある人で約300時間、全くの初学者で約400時間）とされ、その中間値",
+    "passRate": "26.4%（2025年、受験者3,577人・合格者944人、日本ソムリエ協会公表）",
+    "applyMethod": "一般社団法人日本ソムリエ協会公式サイトからWeb出願。満20歳以上であれば職歴・資格を問わず受験可。一次試験は期間内にCBT会場・日時を予約して受験"
   },
   {
     "id": "aroma1",
@@ -4323,7 +4409,11 @@ var EXAMS = [
         "label": "下川路さやかの世界一やさしいアロマテラピー検定1級・2級　テキスト＆問題集",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17502477%2F"
       }
-    ]
+    ],
+    "studyHours": 15,
+    "studyText": "公式テキスト・公式問題集中心の学習。独学5〜8時間、スクール10〜20時間程度が目安と紹介されており、AEAJ合格者アンケートでも約98%が勉強期間3か月以内。初学者向けに余裕を見た目安",
+    "passRate": "約90%（1級・2級とも、AEAJ公式発表。年度別の詳細数値は非公表）",
+    "applyMethod": "公益社団法人日本アロマ環境協会（AEAJ）公式サイトからインターネット申込のみ。試験はオンライン実施で自宅から受験可、受験資格の制限なし（1級から直接受験可）"
   },
   {
     "id": "yasai-sommelier",
@@ -4345,7 +4435,11 @@ var EXAMS = [
     "fee": "148,000円（入会金・初回試験料含む）",
     "detail": "独学で試験だけを受けることはできず、協会の講座受講が必須です。",
     "srcUrl": "https://shikaku-step.com/veg-sommelier-guide/",
-    "srcLabel": "日程ページ"
+    "srcLabel": "日程ページ",
+    "studyHours": 35,
+    "studyText": "講座受講が必須（試験のみの受験は不可）。基礎コースは全7科目・1科目2時間の計14時間の講義で、復習・課題・試験準備を含めると30〜40時間が目安と紹介されており、その中間値",
+    "passRate": "約85%（日本野菜ソムリエ協会公式FAQ。対象年度・受験者数は非公表）",
+    "applyMethod": "一般社団法人日本野菜ソムリエ協会の講座（通学・半通学・通信等）にWeb等で申し込み、受講後に修了試験（マークシート2時間、WEBまたは会場）を受験。入金確認日から1年間が受験期限"
   },
   {
     "id": "aigan-dobutsu-kangoshi",
@@ -9618,5 +9712,445 @@ var EXAMS = [
     "detail": "舗装工事の施工管理に関する専門資格です。一般試験と応用試験があり、受験には舗装工事の実務経験が必要です。",
     "srcUrl": "https://www.dohkenkyo.or.jp/Portals/0/images/shikakushiken/pavement/R08_sekou.pdf",
     "srcLabel": "日本道路建設業協会 試験のご案内"
+  },
+  {
+    "id": "microsoft-azure-data-fundamentals-dp-900",
+    "cat": "it",
+    "name": "Microsoft Azure Data Fundamentals（DP-900）",
+    "search": "DP-900 Azure Data Fundamentals アジュール データ ファンダメンタルズ Microsoft認定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft Learn公式ページから試験予約（2026年12月確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "予約した日時に受験。英語版は2027年1月15日に更新予定と公式案内あり"
+    },
+    "fee": "要確認（受験国・地域により異なるため予約画面で確認、2026年12月確認）",
+    "detail": "Azureのデータサービスと、リレーショナル／非リレーショナルデータなどデータ活用の基礎知識を証明する入門資格です。クラウドでデータを扱い始める人向けで、他のAzure資格の前提条件ではありません。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals?practice-assessment-type=certification",
+    "srcLabel": "Microsoft Learn"
+  },
+  {
+    "id": "microsoft-power-bi-data-analyst-associate-pl-300",
+    "cat": "it",
+    "name": "Microsoft Power BI Data Analyst Associate（PL-300）",
+    "search": "PL-300 Power BI Data Analyst Associate パワーBI データアナリスト Microsoft認定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft Learn公式ページから試験予約（2026年12月確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "予約した日時に受験。認定は更新しないと失効し、Microsoft Learnの無料オンライン評価で更新可能と公式案内あり"
+    },
+    "fee": "要確認（受験国・地域により異なるため予約画面で確認、2026年12月確認）",
+    "detail": "Microsoft Power BIでデータの準備・モデリング・可視化・分析を行うスキルを証明する認定資格です。Power QueryとDAXの習熟が求められます。",
+    "srcUrl": "https://learn.microsoft.com/en-gb/credentials/certifications/data-analyst-associate/?practice-assessment-type=certification",
+    "srcLabel": "Microsoft Learn"
+  },
+  {
+    "id": "aws-certified-data-engineer-associate-dea-c01",
+    "cat": "it",
+    "name": "AWS Certified Data Engineer - Associate（DEA-C01）",
+    "search": "DEA-C01 AWS Data Engineer Associate データエンジニア アソシエイト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "AWS公式ページから試験スケジュール予約（2026年12月確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUEテストセンターまたはオンライン監督付き試験。130分・65問、日本語対応"
+    },
+    "fee": "150 USD（税扱いは予約時に要確認、2026年12月公式ページで確認）",
+    "detail": "AWSのコアデータ関連サービスを使い、データの取り込み・変換、パイプラインのオーケストレーション、データモデル設計と品質確保を行う能力を証明する認定資格です。認定は3年間有効です。",
+    "srcUrl": "https://aws.amazon.com/jp/certification/certified-data-engineer-associate/",
+    "srcLabel": "AWS公式（日本語）"
+  },
+  {
+    "id": "aws-certified-machine-learning-engineer-associate-mla-c01",
+    "cat": "it",
+    "name": "AWS Certified Machine Learning Engineer - Associate（MLA-C01）",
+    "search": "MLA-C01 AWS Machine Learning Engineer Associate 機械学習エンジニア アソシエイト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可（移行期・要確認）",
+      "note": "公式案内では英語版MLA-C01は2026年9月28日終了、MLA-C01は2027年1月13日まで／MLA-C02正式提供まで。申込前に現行版を要確認（2026年12月確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可（移行期）",
+      "note": "予約した日時に受験。日本語版の提供状況と終了時期は公式ページで要確認"
+    },
+    "fee": "150 USD（MLA-C01、税扱いは予約時に要確認、2026年12月公式ページで確認）",
+    "detail": "AWS上で機械学習ワークロードを実装・運用するMLエンジニア／MLOpsエンジニア向けの認定資格です。認定は3年間有効で、現在はMLA-C02への移行期にあります。",
+    "srcUrl": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
+    "srcLabel": "AWS公式"
+  },
+  {
+    "id": "aws-certified-security-specialty-scs-c02",
+    "cat": "it",
+    "name": "AWS Certified Security - Specialty（SCS-C02）",
+    "search": "SCS-C02 AWS Security Specialty セキュリティ スペシャリティ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "AWS公式ページから試験予約。現行の試験バージョンは申込前に要確認（2026年12月確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUEテストセンターまたはオンライン監督付き試験。170分・65問、日本語対応"
+    },
+    "fee": "300 USD（税扱いは予約時に要確認、2026年12月公式ページで確認）",
+    "detail": "AWSクラウドにおけるセキュリティソリューションの作成と実装、データ保護や暗号化に関する専門知識を検証する認定資格です。認定は3年間有効です。",
+    "srcUrl": "https://aws.amazon.com/jp/certification/certified-security-specialty/",
+    "srcLabel": "AWS公式（日本語）"
+  },
+  {
+    "id": "google-cloud-professional-cloud-devops-engineer",
+    "cat": "it",
+    "name": "Google Cloud Professional Cloud DevOps Engineer",
+    "search": "Professional Cloud DevOps Engineer GCP Google Cloud デブオプス プロフェッショナル",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Google Cloud公式ページから登録（2026年12月確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "遠隔監視オンライン試験またはテストセンター。2時間・50〜60問、英語／日本語対応、有効期間2年"
+    },
+    "fee": "200 USD（税別、2026年12月公式ページで確認）",
+    "detail": "Google推奨の手法とツールでCI/CDパイプラインを構築し、SREプラクティスで本番システムの信頼性・性能・費用を最適化する能力を評価する認定資格です。必須条件はなく、業界経験3年以上などが推奨されています。",
+    "srcUrl": "https://cloud.google.com/learn/certification/cloud-devops-engineer?hl=ja",
+    "srcLabel": "Google Cloud公式（日本語）"
+  },
+  {
+    "id": "salesforce-agentforce-service-consultant",
+    "cat": "it",
+    "name": "Salesforce認定Agentforce Serviceコンサルタント（旧Service Cloudコンサルタント）",
+    "search": "Salesforce Service Cloud コンサルタント Agentforce Service Consultant Service-Con-201 セールスフォース",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "前提資格Salesforce Certified Platform Administratorが必要（2026年12月公式ページで確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "60問＋採点対象外5問、105分。予約した日時に受験"
+    },
+    "fee": "30,000円／200 USD（税は現地法令により別途、再受験15,000円／100 USD、2026年12月公式ページで確認）",
+    "detail": "Agentforce Service（旧Service Cloud）ソリューションの要件定義から設計・実装・運用支援までを行うコンサルタント向け認定資格です。受験にはSalesforce Certified Platform Administratorの取得が前提となります。",
+    "srcUrl": "https://trailheadacademy.salesforce.com/certificate/exam-service-consultant---Service-Con-201",
+    "srcLabel": "Salesforce Trailhead Academy公式"
+  },
+  {
+    "id": "red-hat-certified-system-administrator-rhcsa",
+    "cat": "it",
+    "name": "Red Hat Certified System Administrator（RHCSA／EX200）",
+    "search": "RHCSA EX200 Red Hat Certified System Administrator レッドハット システム管理者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Red Hat公式の試験案内から申込（2026年12月確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "実技形式の試験で、Red Hat Enterprise Linux 10ベースと公式案内あり。予約した日時に受験"
+    },
+    "fee": "要確認（公式ページ本文で金額を確認できず、申込画面で確認、2026年12月確認）",
+    "detail": "Red Hat Enterprise Linuxのシステム管理スキルを実技試験EX200で証明する認定資格です。RHCE取得の前提にもなります。",
+    "srcUrl": "https://www.redhat.com/ja/topics/linux/linux-certification",
+    "srcLabel": "Red Hat公式（日本語）"
+  },
+  {
+    "id": "kubernetes-and-cloud-native-associate-kcna",
+    "cat": "it",
+    "name": "Kubernetes and Cloud Native Associate（KCNA）",
+    "search": "KCNA Kubernetes and Cloud Native Associate クーバネティス クラウドネイティブ CNCF Linux Foundation",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "購入後12か月間が試験スケジューリング・受験期間、2度の受験チャンス付き（2026年12月公式ページで確認）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "購入後12か月以内に予約して受験。前提条件なし"
+    },
+    "fee": "250 USD（認定試験のみ。コース付き等の価格は公式ページ参照、税扱いは購入時に要確認、2026年12月確認）",
+    "detail": "Kubernetesとクラウドネイティブエコシステムの基礎知識を証明する入門認定資格です。Kubernetes Fundamentals、コンテナオーケストレーション、アプリケーション配信、アーキテクチャが出題領域です。",
+    "srcUrl": "https://training.linuxfoundation.org/ja/certification/kubernetes-cloud-native-associate/",
+    "srcLabel": "Linux Foundation公式（日本語）"
+  },
+  {
+    "id": "microsoft-identity-access-administrator-sc-300",
+    "cat": "it",
+    "name": "Microsoft Certified: Identity and Access Administrator Associate（SC-300）",
+    "search": "SC-300 Microsoft Entra ID アイデンティティ アクセス管理者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft Learnの公式ページから受験申込が可能。個人用MSAアカウントでの登録が推奨されています。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "試験SC-300に合格すると認定取得。認定は更新制で、Microsoft Learnのオンライン評価で無料更新できます。"
+    },
+    "fee": "165米ドル（受験する国・地域により異なる）",
+    "detail": "Microsoft Entraを用いた組織のID・アクセス管理の設計、実装、運用能力を証明するAssociateレベルの認定資格です。ユーザー、デバイス、Azureリソース、アプリケーションのIDライフサイクル管理やゼロトラスト原則の適用が問われます。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/?WT.mc_id=certposter_poster-wwl",
+    "srcLabel": "Microsoft Learn"
+  },
+  {
+    "id": "houkago-jidou-shienin",
+    "cat": "fukushi",
+    "name": "放課後児童支援員（認定資格研修）",
+    "search": "ほうかごじどうしえんいん 放課後児童クラブ 学童保育 認定資格研修",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "自治体ごとに随時",
+      "note": "都道府県が実施主体（市町村・民間団体へ委託の場合あり）。募集時期・申込方法は勤務地または住所地の都道府県ごとに異なるため、自治体の案内を確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "試験ではなく研修修了で認定",
+      "note": "16科目24時間の認定資格研修を全科目履修し、都道府県知事名の修了証交付で有資格者となる。研修は原則2〜3か月以内で実施"
+    },
+    "fee": "要確認（資料等の実費は受講者負担）",
+    "detail": "放課後児童クラブで子どもに生活支援・育成支援を行うための資格で、保育士・社会福祉士・教員免許など一定の基礎資格や実務経験が受講要件となる。自治体・事業者ごとに随時開講される研修型の資格。",
+    "srcUrl": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11900000-Koyoukintoujidoukateikyoku/0000088860.pdf",
+    "srcLabel": "厚生労働省（放課後児童支援員等研修事業実施要綱）"
+  },
+  {
+    "id": "kosodate-shienin",
+    "cat": "fukushi",
+    "name": "子育て支援員（研修修了）",
+    "search": "こそだてしえんいん 子育て支援員研修 基本研修 専門研修",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "自治体・指定研修事業者ごとに随時",
+      "note": "実施主体は都道府県・市町村またはその指定・委託を受けた研修事業者。開催日・申込時期は地域の実情に応じて設定されるため、自治体や事業者の案内を確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "試験ではなく研修修了で認定",
+      "note": "基本研修＋専門研修（地域保育・地域子育て支援・放課後児童・社会的養護のいずれか1コース）を全科目修了し修了証書の交付を受ける"
+    },
+    "fee": "要確認（教材等の実費は受講者負担）",
+    "detail": "小規模保育・一時預かり・放課後児童クラブ・地域子育て支援拠点などで働くための全国共通の研修制度。自治体・事業者ごとに随時開講され、修了証書は全国の自治体で効力を持つ。",
+    "srcUrl": "http://web.pref.hyogo.lg.jp/kf11/documents/zissiyoukou.pdf",
+    "srcLabel": "こども家庭庁（子育て支援員研修事業実施要綱）"
+  },
+  {
+    "id": "shinrin-instructor",
+    "cat": "sonota",
+    "name": "森林インストラクター資格試験",
+    "search": "しんりんインストラクター 森林インストラクター 全国森林レクリエーション協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回日程未発表",
+      "note": "直近実績（2026年度）は申込受付6月1日〜7月31日。例年6〜7月頃に受付"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回日程未発表",
+      "note": "直近実績（2026年度）一次試験は9月27日、二次試験は11月14日または15日予定。毎年1回、一次（筆記4科目）・二次（実技・面接）"
+    },
+    "fee": "20,000円（受験料。別途登録料6,000円）",
+    "detail": "森林の植物・動物や野外活動について一般利用者に解説・指導する資格で、18歳以上が対象。合格後に登録され称号が付与される。",
+    "srcUrl": "https://www.env.go.jp/policy/post_141.html",
+    "srcLabel": "環境省（森林インストラクター資格試験）"
+  },
+  {
+    "id": "kison-jutaku-joukyou-chousa",
+    "cat": "fudosan",
+    "name": "既存住宅状況調査技術者（講習修了）",
+    "search": "きそんじゅうたくじょうきょうちょうさぎじゅつしゃ インスペクション 建物状況調査 建築士",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "講習実施機関ごとに随時",
+      "note": "国土交通大臣登録を受けた講習実施機関がそれぞれ開催。申込締切は機関・回ごとに異なるため各機関の案内を確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "講習修了（修了考査あり）",
+      "note": "対象は一級・二級・木造建築士。オンライン講習等を実施する機関もあり、期間は機関ごとに異なる"
+    },
+    "fee": "要確認（実施機関により異なる）",
+    "detail": "中古住宅の売買時に行う建物状況調査（インスペクション）の担い手となる建築士向けの資格。宅建業法の重要事項説明に関わる調査を実施できる。",
+    "srcUrl": "https://www.mlit.go.jp/report/press/house04_hh_000715.html",
+    "srcLabel": "国土交通省（既存住宅状況調査技術者講習制度）"
+  },
+  {
+    "id": "keimukan-2027",
+    "cat": "komuin",
+    "name": "刑務官採用試験（高卒程度・2027年度）",
+    "search": "けいむかん 刑務官採用試験 高卒程度 人事院 法務省",
+    "deadline": "2027-07-22T23:59:00",
+    "exam": "2027-09-19",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年7月22日（木）",
+      "note": "インターネット申込は2027年7月9日〜7月22日（人事院2027年度施行計画）。受信有効時刻等の詳細は2027年6月9日掲載予定の受験案内で確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年9月19日（日）第1次試験",
+      "note": "人事院公表の2027年度日程。大卒程度は専門職試験（大卒程度）として別日程（申込2027年2月1日〜3月1日、第1次試験4月25日）"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "刑務所・少年院等で被収容者の処遇や施設の警備を担う刑務官の採用試験。人事院と法務省が実施する国家公務員採用試験の一つ。",
+    "srcUrl": "https://www.jinji.go.jp/content/000019874.pdf",
+    "srcLabel": "人事院（2027年度国家公務員採用試験の日程等・別紙）"
+  },
+  {
+    "id": "kaijo-hoan-gakko-2027",
+    "cat": "komuin",
+    "name": "海上保安学校学生採用試験（2027年度）",
+    "search": "かいじょうほあんがっこう 海上保安学校学生採用試験 海上保安庁 人事院",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年7月中旬〜7月下旬予定",
+      "note": "海上保安庁公表の令和9年度（2027年度）採用試験スケジュール予定。正確な受付期間は受験案内で確認。直近実績（2026年度）は7月10日〜7月23日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年9月下旬予定（第1次試験）",
+      "note": "第2次試験は2027年10月下旬予定。直近実績（2026年度）第1次試験は9月27日。2027年度から管制課程の学科試験は英語のみに変更"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "海上保安庁の職員を養成する海上保安学校（一般・航空・管制・海洋科学課程）の学生採用試験で、高卒程度。申込は人事院の採用情報NAVIからインターネットで行う。",
+    "srcUrl": "https://www.kaiho.mlit.go.jp/info/kouhou/post-1367.html",
+    "srcLabel": "海上保安庁（令和9年度採用試験スケジュール予定）"
+  },
+  {
+    "id": "kensetsugyo-keiri-jimushi-3",
+    "cat": "kaikei",
+    "name": "建設業経理事務士3級（第45回・令和8年度下期）",
+    "search": "けんせつぎょうけいりじむし 建設業経理事務士 3級 建設業経理士 簿記",
+    "deadline": "2026-12-10T23:59:00",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2026年12月10日（木）",
+      "note": "申込受付は2026年11月10日〜12月10日で終了済み。3級は年1回・下期のみ実施。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月14日（日）12:00〜14:00",
+      "note": "第45回建設業経理事務士検定試験（3級・4級）。合格発表は2027年5月14日（金）。"
+    },
+    "fee": "5,820円（税込・申込手数料320円含む）",
+    "detail": "建設業に特化した簿記・原価計算の基礎を問う検定で、決算等に関する初歩的な実務能力を証明する。受験資格の制限はなく、建設会社の経理入門や2級建設業経理士へのステップとして使われる。",
+    "srcUrl": "https://www.keiri-kentei.jp/data/pdf/procedure/R8goannai.pdf",
+    "srcLabel": "一般財団法人 建設業振興基金（建設業経理検定公式）"
+  },
+  {
+    "id": "iryo-keieishi-3",
+    "cat": "fukushi",
+    "name": "医療経営士3級（第50回）",
+    "search": "いりょうけいえいし 医療経営士 3級 病院経営 医療経営",
+    "deadline": "2027-01-14T23:59:00",
+    "exam": "2027-02-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月14日（木）",
+      "note": "受験エントリー期間は2026年12月8日〜2027年1月14日。コンビニ払いのエントリーは2027年1月11日（月）まで、受験料支払締切は1月15日（金）。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月14日（日）10:00〜11:10",
+      "note": "自宅等PCで受験するIBT方式（会場受験なし）。五肢択一50問・70分、合格基準は総得点の6割程度。合格発表は2027年3月15日（月）。"
+    },
+    "fee": "9,100円（税込・手数料・システム利用料別途）",
+    "detail": "医療および医療経営に関する基礎知識と倫理・モラルを問う資格認定試験で、医療政策・関連法規・病院の仕組みなどが出題される。医療従事者や医療関連企業・学生などが主な受験対象。",
+    "srcUrl": "https://www.jmmpa.jp/examination/cat4/",
+    "srcLabel": "一般社団法人 日本医療経営実践協会"
+  },
+  {
+    "id": "kenko-undo-jissen-shidosha",
+    "cat": "fukushi",
+    "name": "健康運動実践指導者（第171回・東京）",
+    "search": "けんこううんどうじっせんしどうしゃ 健康運動実践指導者 健康運動指導士 運動指導",
+    "deadline": "2026-12-13T23:59:00",
+    "exam": "2027-03-22",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2026年12月13日（第171回・東京）",
+      "note": "申込期間は2026年11月30日〜12月13日とされ終了済み（公式詳細は要再確認）。第170回・福岡は2次募集が定員までと案内されていた。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月21日指導実技・3月22日筆記（第171回・東京）",
+      "note": "養成講習会は2027年2月19〜21日、3月6〜8日、3月20〜22日の3期（立教大学池袋キャンパス）。認定試験は第III期2日目に指導実技、3日目に筆記。"
+    },
+    "fee": "受験料13,619円（税込・要再確認）／養成講習会受講料137,500円（テキスト代込み）別途",
+    "detail": "健康づくりの運動を、自ら見本を示しながら集団に安全かつ効果的に指導する能力を認定する資格。財団の養成講習会修了後に指導実技と筆記の認定試験を受け、合格・登録で称号が付与される。",
+    "srcUrl": "https://www.health-net.or.jp/news/",
+    "srcLabel": "公益財団法人 健康・体力づくり事業財団"
+  },
+  {
+    "id": "recreation-instructor",
+    "cat": "sonota",
+    "name": "レクリエーション・インストラクター",
+    "search": "れくりえーしょんいんすとらくたー レクリエーション・インストラクター レクインストラクター 日本レクリエーション協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "都道府県協会ごとに異なる",
+      "note": "全国一律の申込締切・試験日はない。養成カリキュラム履修後、居住地または勤務先の都道府県レクリエーション協会へ申請する。審査は年1回以上実施。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "都道府県協会ごとに異なる",
+      "note": "審査は筆記試験・実技試験・活動レポートから1つ以上を選択して実施。受験申請時に満18歳以上で、養成カリキュラム全履修等が必要。直近実績として各地で年度ごとに資格取得講習会が開催されている。"
+    },
+    "fee": "要確認（講習受講料・受験料・登録料は開催協会ごとに異なる）",
+    "detail": "日本レクリエーション協会公認の指導者資格で、ゲームや運動などのレクリエーション活動を通じて心と体の健康づくりや集団づくりを支援する。福祉・教育・地域活動の現場で活用される入門的な公認指導者資格。",
+    "srcUrl": "https://recreation.or.jp/WP_ORJP/wp-content/uploads/koninshidosya_shikaku_toroku_kitei_recent.pdf",
+    "srcLabel": "公益財団法人 日本レクリエーション協会"
   }
 ];
