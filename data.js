@@ -4461,7 +4461,11 @@ var EXAMS = [
     "fee": "27,200円",
     "detail": "指定の大学・養成所の修了や予備試験合格などの受験資格が必要です。",
     "srcUrl": "https://www.pref.hokkaido.lg.jp/ks/skn/aigo/kangoshi.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 300,
+    "studyText": "推定約300時間（公式の勉強時間目安なし）。受験資格となる養成課程等の修了を前提とした国家試験対策の目安。必須50問・一般100問・実地50問の計200問、4科目群から出題され、必須問題70%以上かつ一般・実地総合60%以上が必要なため、過去問演習と弱点補強に相応の時間を要する。",
+    "passRate": "第4回（2026年2月15日実施）76.0%（受験者5,493人・合格者4,174人）",
+    "applyMethod": "インターネットで申込・支払い後、申込書等の書類を郵送する2段階方式（一般財団法人動物看護師統一認定機構）"
   },
   {
     "id": "kaiji-dairishi",
@@ -4483,7 +4487,11 @@ var EXAMS = [
     "fee": "6,800円",
     "detail": "学歴・年齢などの受験資格の制限はありません。",
     "srcUrl": "https://www.mlit.go.jp/about/file000049.html",
-    "srcLabel": "公式サイト"
+    "srcLabel": "公式サイト",
+    "studyHours": 400,
+    "studyText": "推定約400時間（公式目安なし）。筆記は憲法・民法・商法等の一般法律常識と海事法令を合わせた20科目・240点満点で60%以上が基準、口述は4科目。法律初学者は400〜600時間程度の学習計画例もあり、既習者は短縮可能。",
+    "passRate": "令和8年（2026年）筆記56.0%（受験者516人・合格者289人）、口述90.9%（受験者298人・合格者271人）",
+    "applyMethod": "受験願書に収入印紙を貼付し、受験希望地を管轄する地方運輸局等へ提出（郵送は書留）"
   },
   {
     "id": "information-security-management",
@@ -4607,7 +4615,11 @@ var EXAMS = [
         "label": "新版 仏検3級スピード合格",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18646573%2F"
       }
-    ]
+    ],
+    "studyHours": 200,
+    "studyText": "公式の標準学習時間は200時間以上（大学2年修了程度、語彙約1,700語）。1次試験のみで筆記60分・聞き取り約15分、100点満点で原則60点が合格目安。",
+    "passRate": "2025年度秋季66.0%、春季59.6%（1次試験のみ）",
+    "applyMethod": "インターネット申込または願書の郵送申込（公益財団法人フランス語教育振興協会）"
   },
   {
     "id": "dokken",
@@ -4629,7 +4641,17 @@ var EXAMS = [
     "fee": "7,500円（3級・単願、税込）",
     "detail": "ドイツ語学文学振興会が実施する、5級から1級までのドイツ語検定です（代表級として3級を掲載）。",
     "srcUrl": "https://dokken.or.jp/",
-    "srcLabel": "公式ページ（ドイツ語学文学振興会）"
+    "srcLabel": "公式ページ（ドイツ語学文学振興会）",
+    "studyHours": 120,
+    "studyText": "公式目安はドイツ語授業約120時間以上受講程度（語彙約2,000語、CEFR A2程度）。筆記60分・聞き取り約30分で、初級文法全般の完成が求められる。",
+    "passRate": "2026年度夏期53.25%（受験者969人・合格者516人）",
+    "applyMethod": "インターネット出願または願書の郵送出願（公益財団法人ドイツ語学文学振興会・独検事務局）",
+    "materials": [
+      {
+        "label": "独検対策4級・3級問題集［五訂版］（白水社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17557860%2F"
+      }
+    ]
   },
   {
     "id": "seiken-spanish",
@@ -4651,7 +4673,17 @@ var EXAMS = [
     "fee": "11,000円（3級、2026年度・決済手数料別）",
     "detail": "日本スペイン協会が実施する、6級から1級までのスペイン語検定です（代表級として3級を掲載）。",
     "srcUrl": "https://casa-esp.com/?page_id=1800",
-    "srcLabel": "公式ページ（日本スペイン協会）"
+    "srcLabel": "公式ページ（日本スペイン協会）",
+    "studyHours": 300,
+    "studyText": "公式の対象目安はスペイン語授業約300時間以上受講または相当する学習経験（語彙約2,500語）。接続法過去・過去完了等を含む文法範囲で、筆記・リスニングが中心（3級は二次面接なし）。",
+    "passRate": "公式統計は非公表（級別の受験者数・合格者数・合格率は公式では確認できず）",
+    "applyMethod": "オンライン申込、郵送申込または店頭申込（公益財団法人日本スペイン協会）",
+    "materials": [
+      {
+        "label": "スペイン語検定対策3級問題集（白水社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F11321309%2F"
+      }
+    ]
   },
   {
     "id": "iken-italian",
@@ -4673,7 +4705,11 @@ var EXAMS = [
     "fee": "8,220円（3級・単願、事務手数料220円含む）",
     "detail": "イタリア語検定協会が実施する、5級から1級までのイタリア語検定です（代表級として3級を掲載）。",
     "srcUrl": "https://www.iken.gr.jp/news/20261201-exam-2027spring.html",
-    "srcLabel": "公式ページ（イタリア語検定協会）"
+    "srcLabel": "公式ページ（イタリア語検定協会）",
+    "studyHours": 300,
+    "studyText": "公式の勉強時間目安はないため推定。ゼロから約300時間が目安（4級合格後からなら150〜200時間程度）。3級はCEFR B1相当・大学2年修了程度で、100分の試験にリスニング・文法・読解に加え作文を含む。",
+    "passRate": "公式の年度別統計は公式サイトで確認できず非公表扱い",
+    "applyMethod": "Web申込のみ（2025年実施分から窓口・郵送申込は廃止）。申込先はイタリア語検定協会のマイページ（要ユーザー登録）"
   },
   {
     "id": "boeki-jitsumu",
@@ -4695,7 +4731,17 @@ var EXAMS = [
     "fee": "6,270円（C級、税込）",
     "detail": "日本貿易実務検定協会が実施する、貿易取引の流れや書類・決済・貿易英語を問う検定です（代表級としてC級を掲載）。",
     "srcUrl": "https://www.boujitsu.com/info/schedule",
-    "srcLabel": "公式ページ（日本貿易実務検定協会）"
+    "srcLabel": "公式ページ（日本貿易実務検定協会）",
+    "studyHours": 100,
+    "studyText": "公式の勉強時間目安はないため推定で約100時間（前提により80〜130時間）。出題範囲10分野の学習、配点比に応じた英語、模擬演習の積み上げ。合格基準が200点中160点（80%）を基準とする高水準のため基礎の取りこぼし対策が必要。",
+    "passRate": "58.8%（第115回・令和8年10月実施、実受験者1,664人・合格者978人）",
+    "applyMethod": "オンライン申込（郵送申込不可）。申込先は日本貿易実務検定協会。試験も自宅等で受けるWeb試験",
+    "materials": [
+      {
+        "label": "貿易実務検定C級合格ガイド 第3版（税務経理協会）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16502038%2F"
+      }
+    ]
   },
   {
     "id": "doboku-seko-2",
@@ -4717,7 +4763,17 @@ var EXAMS = [
     "fee": "第一次・第二次 各6,000円（同時受検12,000円、令和8年度）",
     "detail": "土木工事の主任技術者になるための国家資格で、第一次検定は17歳以上なら実務経験なしで受けられます。",
     "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001850493.pdf",
-    "srcLabel": "公式ページ（国土交通省）"
+    "srcLabel": "公式ページ（国土交通省）",
+    "studyHours": 200,
+    "studyText": "公式の勉強時間目安はないため推定で約200時間（現場経験者は100〜150時間程度、初学者は300時間前後）。第一次検定は択一式、第二次検定は記述式で、土木一般・施工管理法・法規と記述対策の両方が必要なため。",
+    "passRate": "令和7年度（全種別合計、公表人数から算出）：第一次検定50.5%（受検者38,945人・合格者19,683人）、第二次検定53.5%（受検者21,432人・合格者11,473人）",
+    "applyMethod": "一般財団法人全国建設研修センターへ申込。インターネット申込が基本で、新受検資格での申込はインターネットのみ",
+    "materials": [
+      {
+        "label": "2級土木施工管理 第一次・第二次検定問題解説集2026年版（地域開発研究所）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18514176%2F"
+      }
+    ]
   },
   {
     "id": "kenchiku-seko-2",
@@ -4739,7 +4795,17 @@ var EXAMS = [
     "fee": "第一次・第二次 各6,150円（同時受検12,300円、令和8年度）",
     "detail": "建築工事の主任技術者になるための国家資格で、建築・躯体・仕上げの3種別があります。",
     "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001850495.pdf",
-    "srcLabel": "公式ページ（国土交通省）"
+    "srcLabel": "公式ページ（国土交通省）",
+    "studyHours": 200,
+    "studyText": "公式の勉強時間目安はないため推定で約200時間（資格講座各社の目安は第一次・第二次合わせて100〜300時間）。第一次検定は択一式、第二次検定は記述式のため、知識の暗記に加え記述練習が必要。",
+    "passRate": "令和7年度（公表人数から算出）：第一次検定39.5%（受検者35,852人・合格者14,163人）、第二次検定32.7%（受検者18,320人・合格者5,991人）",
+    "applyMethod": "一般財団法人建設業振興基金へ申込。インターネット申請と書面申請があり区分により異なる",
+    "materials": [
+      {
+        "label": "新版 2級建築施工管理技士 第一次検定・第二次検定 要点テキスト（市ヶ谷出版社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18545411%2F"
+      }
+    ]
   },
   {
     "id": "zouen-seko-1",
@@ -4761,7 +4827,17 @@ var EXAMS = [
     "fee": "第一次・第二次 各17,200円（令和8年度）",
     "detail": "造園工事の監理技術者・主任技術者になるための国家資格です。",
     "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001850503.pdf",
-    "srcLabel": "公式ページ（国土交通省）"
+    "srcLabel": "公式ページ（国土交通省）",
+    "studyHours": 350,
+    "studyText": "公式の勉強時間目安はないため推定で約350時間（資格講座の目安は第一次・第二次合わせて300〜400時間）。第一次検定は全65問必須の択一式、第二次検定は全問必須の記述式で、造園・土木・建築・法規と広範囲のため。",
+    "passRate": "令和7年度（公表人数から算出）：第一次検定52.1%（受検者3,290人・合格者1,713人）、第二次検定45.0%（受検者1,979人・合格者890人）",
+    "applyMethod": "一般財団法人全国建設研修センターへ申込。インターネット申込が基本で、新受検資格での申込はインターネットのみ",
+    "materials": [
+      {
+        "label": "ミヤケン先生の合格講義 1級造園施工管理技士（改訂2版）（オーム社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18592385%2F"
+      }
+    ]
   },
   {
     "id": "denkitsushin-seko-1",
@@ -4783,7 +4859,13 @@ var EXAMS = [
     "fee": "第一次・第二次 各14,300円（令和8年度）",
     "detail": "電気通信工事の監理技術者・主任技術者になるための国家資格です。",
     "srcUrl": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001850501.pdf",
-    "srcLabel": "公式ページ（国土交通省）"
+    "srcLabel": "公式ページ（国土交通省）",
+    "materials": [
+      {
+        "label": "1級電気通信工事施工管理第一次検定問題解説集2026年版（地域開発研究所）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18569856%2F"
+      }
+    ]
   },
   {
     "id": "reito3",
@@ -4805,7 +4887,13 @@ var EXAMS = [
     "fee": "電子申請9,800円・書面申請10,300円（令和8年度）",
     "detail": "1日の冷凍能力100トン未満の冷凍設備の保安を担当できる国家資格で、受験資格の制限はありません。",
     "srcUrl": "https://web.pref.hyogo.lg.jp/sr12/pa19_000000001.html",
-    "srcLabel": "公式ページ（兵庫県）"
+    "srcLabel": "公式ページ（兵庫県）",
+    "materials": [
+      {
+        "label": "トコトンわかりやすい！ 第3種冷凍機械責任者試験完全テキスト 第3版（ナツメ社）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18209325%2F"
+      }
+    ]
   },
   {
     "id": "ginkou-houmu-3",
@@ -4827,7 +4915,13 @@ var EXAMS = [
     "fee": "5,500円（税込、CBT方式は事務手数料330円が別途必要）",
     "detail": "預金・融資などの銀行実務に必要な法務知識を問う、金融機関職員向けの検定です。",
     "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
-    "srcLabel": "公式ページ（銀行業務検定協会）"
+    "srcLabel": "公式ページ（銀行業務検定協会）",
+    "materials": [
+      {
+        "label": "法務3級 直前整理70 2026年度受験用（経済法令研究会）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18543246%2F"
+      }
+    ]
   },
   {
     "id": "ginkou-zaimu-3",
@@ -4893,7 +4987,13 @@ var EXAMS = [
     "fee": "7,700円（税込、2027年4月1日以降の受験申込からは8,250円）",
     "detail": "確定拠出年金を中心に年金制度全般と投資知識を問う、日本商工会議所・金融財政事情研究会の認定試験です。",
     "srcUrl": "https://shikakusagashi.com/list/anytime/",
-    "srcLabel": "日程ページ（資格さがし図鑑）"
+    "srcLabel": "日程ページ（資格さがし図鑑）",
+    "materials": [
+      {
+        "label": "2026年度版 DCプランナー2級試験問題集（金融財政事情研究会）",
+        "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18624853%2F"
+      }
+    ]
   },
   {
     "id": "business-kaikei-2",
@@ -10152,5 +10252,445 @@ var EXAMS = [
     "detail": "日本レクリエーション協会公認の指導者資格で、ゲームや運動などのレクリエーション活動を通じて心と体の健康づくりや集団づくりを支援する。福祉・教育・地域活動の現場で活用される入門的な公認指導者資格。",
     "srcUrl": "https://recreation.or.jp/WP_ORJP/wp-content/uploads/koninshidosya_shikaku_toroku_kitei_recent.pdf",
     "srcLabel": "公益財団法人 日本レクリエーション協会"
+  },
+  {
+    "id": "microsoft-ab900",
+    "cat": "it",
+    "name": "Microsoft 365 Copilot and Agent Administration Fundamentals（AB-900）",
+    "search": "まいくろそふと 365 こぱいろっと えーじぇんと かんり AB-900 MS-900後継",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "MS-900は2026年3月31日に廃止され、現行の入門資格はAB-900"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで予約して受験"
+    },
+    "fee": "要確認（予約画面で確認、2026年12月確認）",
+    "detail": "Microsoft 365のコアサービス、データ保護・ガバナンス、Copilotとエージェントの基本管理を問う入門資格です。廃止されたMicrosoft 365 Fundamentals（MS-900）の後継方向に位置づけられます。",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/resources/study-guides/ab-900",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "comptia-tech-plus",
+    "cat": "it",
+    "name": "CompTIA Tech+（FC0-U71）",
+    "search": "こんぷてぃあ てっくぷらす FC0-U71 ITF+後継 ITふぁんだめんたるず",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "旧IT Fundamentals（ITF+）の後継資格"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "最大70問・60分、日本語対応"
+    },
+    "fee": "要確認（予約画面で確認、2026年12月確認）",
+    "detail": "IT未経験者向けに、コンピューティングの基礎、データ、セキュリティ、トラブルシューティングを問う入門資格です。旧CompTIA IT Fundamentals（ITF+）から名称と内容が刷新されました。",
+    "srcUrl": "https://www.comptia.org/en/certifications/tech/",
+    "srcLabel": "CompTIA公式"
+  },
+  {
+    "id": "comptia-data-plus",
+    "cat": "it",
+    "name": "CompTIA Data+（DA0-002）",
+    "search": "こんぷてぃあ でーたぷらす DA0-002 でーたあなりすと",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "現行版は2025年10月14日開始のDA0-002"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "最大90問・90分、日本語対応"
+    },
+    "fee": "要確認（予約画面で確認、2026年12月確認）",
+    "detail": "特定ツールに依存せず、データの取得・整備・分析・可視化とガバナンスを問うデータ分析資格です。データアナリスト職1年半〜2年程度の経験が推奨されています。",
+    "srcUrl": "https://www.comptia.org/en/certifications/data/",
+    "srcLabel": "CompTIA公式"
+  },
+  {
+    "id": "cisco-ccna-automation",
+    "cat": "it",
+    "name": "CCNA Automation（200-901 CCNAAUTO）",
+    "search": "しすこ CCNA おーとめーしょん 200-901 DEVASC DevNet Associate後継",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "旧DevNet Associateが2026年2月3日に改称"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "120分、英語・日本語対応"
+    },
+    "fee": "300米ドル（税別）",
+    "detail": "API利用、アプリケーション開発・セキュリティ、Ciscoプラットフォームの自動化を問うアソシエイト資格です。旧Cisco Certified DevNet Associate（200-901 DEVASC）の現行名称です。",
+    "srcUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnaauto.html",
+    "srcLabel": "Cisco公式"
+  },
+  {
+    "id": "oci-foundations-associate",
+    "cat": "it",
+    "name": "Oracle Cloud Infrastructure Foundations Associate（1Z0-1085-26）",
+    "search": "おらくる くらうど OCI ふぁうんでーしょんず 1Z0-1085-26",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "現行版は2026年版1Z0-1085-26、日本語版は末尾-JPN"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "40問・60分、合格ライン65%"
+    },
+    "fee": "無償",
+    "detail": "OCIのコアサービス、セキュリティ、ガバナンスなどクラウドの基礎知識を問う入門資格です。実務経験は不要で、他のOCI資格の前提条件でもありません。",
+    "srcUrl": "https://education.oracle.com/oracle-cloud-infrastructure-foundations-associate/pexam_1Z0-1085-26",
+    "srcLabel": "Oracle University公式"
+  },
+  {
+    "id": "databricks-data-engineer-associate",
+    "cat": "it",
+    "name": "Databricks Certified Data Engineer Associate",
+    "search": "でーたぶりっくす でーたえんじにあ あそしえいと",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "オンライン監督付き試験またはテストセンター"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "採点対象45問・90分、日本語対応"
+    },
+    "fee": "200米ドル（税別）",
+    "detail": "Databricks上でのデータ取り込み、変換・モデリング、ジョブ運用、ガバナンスを問うデータエンジニア資格です。Databricksでの6か月程度の実務経験が推奨されています。",
+    "srcUrl": "https://www.databricks.com/jp/sites/default/files/2026-11/Databricks-Certified-Data-Engineer-Associate-Exam-Guide-August-2026-JA.pdf",
+    "srcLabel": "Databricks公式試験ガイド"
+  },
+  {
+    "id": "tableau-desktop-foundations",
+    "cat": "it",
+    "name": "Salesforce Certified Tableau Desktop Foundations",
+    "search": "たぶろー でいすくとっぷ ふぁうんでーしょんず Desktop Specialist後継",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "旧Tableau Desktop Specialistの現行名称、Trailhead Academyで申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Tableau Desktopの基礎知識と活用経験が対象"
+    },
+    "fee": "10,000円（税別）",
+    "detail": "Tableau Desktopによるデータ接続、可視化、分析の基礎を証明する入門資格です。旧Tableau Desktop SpecialistはSalesforceの認定制度へ移行し、現行名に改称されました。",
+    "srcUrl": "https://trailhead.salesforce.com/en/credentials/tableaudesktopfoundations",
+    "srcLabel": "Salesforce Trailhead公式"
+  },
+  {
+    "id": "management-kentei-2",
+    "cat": "sonota",
+    "name": "マネジメント検定 II級（旧・経営学検定 中級相当）",
+    "search": "まねじめんとけんてい 2きゅう けいえいがくけんてい ちゅうきゅう",
+    "deadline": "2027-01-28T23:59:00",
+    "exam": "2027-01-31",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月28日",
+      "note": "2026年度下期。試験日の3日前まで受付のため最終日は1月28日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2026年10月15日〜2027年1月31日",
+      "note": "全国のテストセンターで日時を選んで受験。2027年度上期は6〜7月実施予定"
+    },
+    "fee": "11,000円（税込）",
+    "detail": "経営戦略、人的資源管理、マーケティング、経営財務など実践的なマネジメント知識を問う検定です。旧経営学検定は2023年度にマネジメント検定へ名称・制度が改められ、III級・II級・I級の構成になりました。",
+    "srcUrl": "https://www.noma.or.jp/Portals/0/images/kentei/management_web_202607.pdf",
+    "srcLabel": "日本経営協会公式"
+  },
+  {
+    "id": "cambridge-b2-first",
+    "cat": "eigo",
+    "name": "ケンブリッジ英語検定 B2 First",
+    "search": "けんぶりっじえいごけんてい B2 First FCE えいご",
+    "deadline": "",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "試験センターごとに異なる",
+      "note": "申込締切・定員は各試験センターで要確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月14日",
+      "note": "B2 First for Schoolsデジタル版・東京（河合塾）。他センター・他日程もあり"
+    },
+    "fee": "要確認（予約画面で確認、2026年12月確認）",
+    "detail": "CEFR B2レベルの英語力をReading・Writing・Listening・Speakingの4技能で測る国際的な英語検定です。",
+    "srcUrl": "https://www.cambridgeenglish.org/jp/Images/758122-2026-27_cambridge_japan_exam_dates5.pdf",
+    "srcLabel": "Cambridge English公式"
+  },
+  {
+    "id": "nissho-business-english",
+    "cat": "eigo",
+    "name": "日商ビジネス英語",
+    "search": "にっしょう びじねすえいご けんてい すこあ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表・例年7月と12月に実施",
+      "note": "2026年は7月5日と12月6日に実施済み。級別申込ではなくスコアでレベル判定"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表・例年7月と12月",
+      "note": "自宅PC等で受けるIBT方式"
+    },
+    "fee": "6,600円（税込）",
+    "detail": "ビジネスシーンのスピーキング、リスニング、リーディングなどを測る日本商工会議所の英語検定です。現在の制度では3級などの級を選んで受けるのではなく、得点によりレベルが判定されます。",
+    "srcUrl": "https://www.kentei.ne.jp/english",
+    "srcLabel": "日本商工会議所 検定公式"
+  },
+  {
+    "id": "ninchisho-care-senmonshi",
+    "cat": "fukushi",
+    "name": "認知症ケア専門士",
+    "search": "にんちしょうけあせんもんし 認知症 介護 日本認知症ケア学会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年度日程は未公表（見込み・例年は春に申請）",
+      "note": "2026年度は第1次申請が3月10日〜4月10日。2027年度から新制度に移行するため要確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年度日程は未公表（見込み・例年は夏に第1次試験）",
+      "note": "2026年度第1次（Web試験）は7月12日。2027年度は制度見直しと受験料・第2次試験方法の変更が告知されている"
+    },
+    "fee": "要確認（2027年度新制度で変更予定。2026年度は第1次12,000円・第2次8,000円）",
+    "detail": "日本認知症ケア学会が認定する民間資格で、認知症ケアの実務経験3年以上が受験資格の中心となる。2027年度から試験制度が見直されるため、申請時期と受験料は公式サイトの最新案内で確認が必要。",
+    "srcUrl": "https://www.dcq-ex.net/shiken_seido_nts.html",
+    "srcLabel": "認知症ケア専門士認定試験公式サイト"
+  },
+  {
+    "id": "kaigo-yobo-undo-shidoin",
+    "cat": "fukushi",
+    "name": "介護予防運動指導員",
+    "search": "かいごよぼううんどうしどういん 介護予防 運動指導 講習",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（指定事業者ごとに異なる）",
+      "note": "東京都健康長寿医療センター研究所の指定事業者へ直接申し込む講習型資格"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "講習修了時に各指定事業者で修了試験",
+      "note": "全24講座・33時間の講習を受講後に修了試験を実施。一部eラーニング可否は事業者による"
+    },
+    "fee": "要確認（受講料・テキスト代・修了試験受験料は指定事業者ごとに異なる）",
+    "detail": "東京都健康長寿医療センター研究所の養成事業で、指定事業者が実施する33時間の講習と修了試験を経て登録される。受講要件は医療・福祉の国家資格者、実務者研修修了者、初任者研修修了者で実務経験2年以上の人などに限られる。",
+    "srcUrl": "https://www.tmig.or.jp/research/training-program/instructor/",
+    "srcLabel": "東京都健康長寿医療センター研究所"
+  },
+  {
+    "id": "keibai-fudosan-toriatsukai-shuninsha",
+    "cat": "fudosan",
+    "name": "競売不動産取扱主任者",
+    "search": "けいばいふどうさんとりあつかいしゅにんしゃ 競売 不動産 FKR",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（見込み・例年10月31日）",
+      "note": "2026年度は8月1日〜10月31日受付、インターネットは10月31日23時59分59秒まで"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（見込み・例年12月中旬の日曜日）",
+      "note": "2026年度は12月13日14:00〜16:00、50問四肢択一"
+    },
+    "fee": "14,500円（2026年度・消費税込）",
+    "detail": "一般社団法人不動産競売流通協会が実施する民間資格で、受験資格は設けられていない。競売不動産の入札から落札、明渡しまでに必要な法律・実務知識を問う。",
+    "srcUrl": "https://fkr.or.jp/certification/summary.html",
+    "srcLabel": "不動産競売流通協会"
+  },
+  {
+    "id": "kikai-hozen-ginoshi-2kyu-kikaikei",
+    "cat": "gijutsu",
+    "name": "機械保全技能士 2級（機械系保全作業）",
+    "search": "きかいほぜんぎのうし 2きゅう きかいけいほぜんさぎょう 技能検定",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（見込み・例年第2回は9月下旬）",
+      "note": "2026年度第2回は8月24日10:00〜9月25日18:00、インターネット申請のみ"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（見込み・例年12月中旬に学科・実技）",
+      "note": "2026年度第2回2級は12月13日に学科試験を実施"
+    },
+    "fee": "20,000円（2026年度・学科4,600円＋実技15,400円）",
+    "detail": "厚生労働省所管の技能検定で、機械保全職種の指定試験機関である日本プラントメンテナンス協会が実施する。2級は機械系・電気系・設備診断の作業区分があり、学科と実技の両方に合格すると技能士と名乗れる。",
+    "srcUrl": "https://kikaihozenshi.jp/pdf/2026_kikaihozen_kentei_kouji.pdf",
+    "srcLabel": "日本プラントメンテナンス協会"
+  },
+  {
+    "id": "ogata-jidosha-menkyo-1shu",
+    "cat": "sonota",
+    "name": "大型自動車免許（第一種）",
+    "search": "おおがたじどうしゃめんきょ だいいっしゅ 大型免許 トラック",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（住所地の運転免許試験場・指定教習所で受付）",
+      "note": "原則21歳以上で普通・準中型・中型・大型特殊のいずれかの免許歴が通算3年以上。特例教習で19歳以上・1年以上も可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（試験場ごとに異なる）",
+      "note": "指定教習所を卒業すると技能試験が免除され、試験場で適性・学科試験を受ける形が一般的"
+    },
+    "fee": "4,000円（東京・指定教習所卒業時の受験料1,650円＋免許証交付料2,350円。教習料金は別）",
+    "detail": "車両総重量11トン以上の大型トラックやダンプカーなどを運転するための第一種運転免許である。旅客運送には使えず、取得は指定教習所卒業後に住所地の試験場で受験する方法が一般的。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/ogata/tetsuzuki08.html",
+    "srcLabel": "警視庁"
+  },
+  {
+    "id": "futsu-jidosha-2shu-menkyo",
+    "cat": "sonota",
+    "name": "普通自動車第二種免許",
+    "search": "ふつうじどうしゃだいにしゅめんきょ 普通二種 タクシー",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（住所地の運転免許試験場・指定教習所で受付）",
+      "note": "原則21歳以上で対象免許の経歴が通算3年以上。特例教習で19歳以上・1年以上も可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（試験場ごとに異なる）",
+      "note": "指定教習所を卒業すると技能試験が免除される"
+    },
+    "fee": "4,150円（東京・指定教習所卒業時の受験料1,800円＋免許証交付料2,350円。教習料金は別）",
+    "detail": "タクシーなど、乗客を乗せて運賃をもらう普通自動車を運転するために必要な第二種運転免許である。視力・深視力の基準が第一種より厳しく、指定教習所での教習を経て取得するのが一般的。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/nishu/tetsuzuki12.html",
+    "srcLabel": "警視庁"
+  },
+  {
+    "id": "jikayo-soshushi-hikoki",
+    "cat": "gijutsu",
+    "name": "自家用操縦士技能証明（飛行機）",
+    "search": "じかようそうじゅうし ぎのうしょうめい ひこうき パイロット ライセンス",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申請（地方航空局等へ技能証明申請）",
+      "note": "学科試験・実地試験の受験区分により申請先が異なる。日程は申請先で要確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（学科試験・実地試験）",
+      "note": "実地試験には飛行時間等の要件があり、自家用操縦士は40時間以上の飛行時間を含む飛行日誌の提出が求められる場合がある"
+    },
+    "fee": "学科試験5,600円＋実地試験46,400円（航空法関係手数料令・飛行機等。訓練費用は別）",
+    "detail": "航空法に基づく航空従事者技能証明の一つで、報酬を得ない自家用飛行で飛行機を操縦するための資格である。学科試験と実地試験に合格し、技能証明の交付を受ける必要がある。",
+    "srcUrl": "https://laws.e-gov.go.jp/law/409CO0000000284",
+    "srcLabel": "e-Gov法令検索「航空法関係手数料令」"
+  },
+  {
+    "id": "kaiho-daigakkou-gakusei-2027",
+    "cat": "komuin",
+    "name": "海上保安大学校学生採用試験（2027年度実施）",
+    "search": "かいじょうほあんだいがっこう がくせいさいようしけん 海上保安庁 公務員",
+    "deadline": "2027-09-06T23:59:00",
+    "exam": "2027-10-23",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年9月6日（受付2027年8月19日〜9月6日）",
+      "note": "人事院2027年度施行計画（2026年12月11日公表）による。受験案内掲載予定は2027年6月9日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "第1次2027年10月23日・24日／第2次12月10日",
+      "note": "最終合格発表は2028年1月13日予定"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "海上保安庁の幹部候補生を養成する海上保安大学校本科の学生を採用する国家公務員試験である。高等学校卒業程度を対象とし、第1次・第2次試験を経て翌年4月に入校する。",
+    "srcUrl": "https://www.jinji.go.jp/kouho_houdo/kisya/2612/2027sekoukeikaku_00004.html",
+    "srcLabel": "人事院"
+  },
+  {
+    "id": "boei-daigakkou-gakusei-2027",
+    "cat": "komuin",
+    "name": "防衛大学校学生採用試験（2027年度実施）",
+    "search": "ぼうえいだいがっこう がくせいさいようしけん 自衛隊 公務員",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年度実施分は未発表（見込み・例年一般は7月〜10月中旬）",
+      "note": "令和9年度入校の一般採用試験は2026年7月1日〜10月15日受付だった。推薦・総合選抜は例年9月上旬の短期間"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年度実施分は未発表（見込み・例年一般1次は10月下旬）",
+      "note": "令和9年度入校の一般1次は2026年10月31日、2次は11月27日〜12月2日の指定日だった"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "防衛省の防衛大学校本科学生を採用する試験で、推薦・総合選抜・一般の各採用試験がある。応募資格は高卒（見込含）で原則21歳未満など、区分ごとに条件が定められている。",
+    "srcUrl": "http://www.mod.go.jp/nda/admissions/info/requirements/",
+    "srcLabel": "防衛大学校「受験要項」"
+  },
+  {
+    "id": "kisho-daigakkou-gakusei-2027",
+    "cat": "komuin",
+    "name": "気象大学校学生採用試験（2027年度実施）",
+    "search": "きしょうだいがっこう がくせいさいようしけん 気象庁 公務員",
+    "deadline": "2027-09-06T23:59:00",
+    "exam": "2027-10-23",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年9月6日（受付2027年8月19日〜9月6日）",
+      "note": "人事院2027年度施行計画（2026年12月11日公表）による。受験案内掲載予定は2027年6月9日"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "第1次2027年10月23日・24日／第2次12月10日",
+      "note": "最終合格発表は2028年1月13日予定"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "気象庁の幹部候補生を養成する気象大学校の学生を採用する国家公務員試験で、高等学校卒業程度を対象とする。4年間の教育を受けた後、気象庁本庁や全国の気象台などに配属される。",
+    "srcUrl": "https://www.jinji.go.jp/kouho_houdo/kisya/2612/2027sekoukeikaku_00004.html",
+    "srcLabel": "人事院"
   }
 ];
