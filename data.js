@@ -72,20 +72,20 @@ var EXAMS = [
     "cat": "it",
     "name": "基本情報技術者試験",
     "search": "基本情報技術者試験 IPA",
-    "deadline": "2026-12-24T23:59:00",
+    "deadline": "",
     "exam": "",
     "deadlineBox": {
-      "label": "年内申込",
-      "value": "12月24日まで",
-      "note": "年内最終受験は12月27日"
+      "label": "申込締切",
+      "value": "2027年1月15日から申込受付開始予定",
+      "note": "システムリプレースのため2026年12月28日から試験実施を一時休止。年内申込分は2026年12月27日までに受験が必要だった（IPA 2026年12月23日更新）"
     },
     "examBox": {
       "label": "試験日",
-      "value": "CBT随時",
-      "note": "12月28日から一時休止"
+      "value": "2027年1月19日再開予定（CBT随時）",
+      "note": "2027年4月以降の試験は新試験制度での出題。現行制度で受ける場合は2027年3月までに受験"
     },
     "fee": "7,500円",
-    "detail": "再開は2027年1月下旬予定。",
+    "detail": "CBT方式で実施する国家試験。システムリプレースのため2026年12月28日から一時休止し、2027年1月19日に試験再開予定です。",
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
     "srcLabel": "公式ページ（IPA）",
     "studyHours": 175,
@@ -106,20 +106,20 @@ var EXAMS = [
     "cat": "it",
     "name": "ITパスポート試験",
     "search": "ITパスポート試験 IPA",
-    "deadline": "2026-12-27T23:59:00",
+    "deadline": "",
     "exam": "",
     "deadlineBox": {
-      "label": "年内最終受験",
-      "value": "12月27日",
-      "note": ""
+      "label": "申込締切",
+      "value": "2027年1月12日から申込受付開始予定",
+      "note": "システムリプレースのため2026年12月28日から試験実施を一時休止。年内申込分は2026年12月27日までに受験が必要だった（IPA 2026年12月23日更新）"
     },
     "examBox": {
       "label": "試験日",
-      "value": "CBT随時",
-      "note": "12月28日から一時休止"
+      "value": "2027年1月19日再開予定（CBT随時）",
+      "note": "2027年4月以降の試験は新試験制度での出題。現行制度で受ける場合は2027年3月までに受験"
     },
     "fee": "7,500円",
-    "detail": "再開は2027年1月下旬予定。",
+    "detail": "CBT方式で実施する国家試験。システムリプレースのため2026年12月28日から一時休止し、2027年1月19日に試験再開予定です。",
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
     "srcLabel": "公式ページ（IPA）",
     "studyHours": 125,
@@ -4502,17 +4502,17 @@ var EXAMS = [
     "exam": "",
     "deadlineBox": {
       "label": "申込締切",
-      "value": "CBT随時申込（試験日の3日前まで）",
-      "note": "2026年12月27日まで受験可能ですが、12月28日から一時休止し、2027年1月下旬に再開予定です。再開後の申込受付は2027年1月中旬以降に開始予定です。"
+      "value": "2027年1月15日から申込受付開始予定",
+      "note": "システムリプレースのため2026年12月28日から試験実施を一時休止。年内申込分は2026年12月27日までに受験が必要だった（IPA 2026年12月23日更新）"
     },
     "examBox": {
       "label": "試験日",
-      "value": "CBT方式で随時実施（2026年12月27日まで／2027年1月下旬再開予定）",
-      "note": "会場により開催日が異なるため、希望する試験日は申込時に選択してください。"
+      "value": "2027年1月19日再開予定（CBT随時）",
+      "note": "2027年4月以降の試験は新試験制度での出題。現行制度で受ける場合は2027年3月までに受験"
     },
     "fee": "7,500円",
     "detail": "組織の情報セキュリティを計画・運用・評価・改善する基本スキルを認定する国家試験です。",
-    "srcUrl": "https://www.ipa.go.jp/shiken/kubun/sg/about.html",
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
     "srcLabel": "公式ページ（IPA）",
     "studyHours": 90,
     "studyText": "IPA公式の目安なし。初学者80〜100時間、IT実務経験者30〜50時間が目安とする解説がある。",
@@ -4865,7 +4865,11 @@ var EXAMS = [
         "label": "1級電気通信工事施工管理第一次検定問題解説集2026年版（地域開発研究所）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18569856%2F"
       }
-    ]
+    ],
+    "studyHours": 300,
+    "studyText": "推定約300時間（公式目安なし）。第一次検定は電気通信・施工管理等の択一式、第二次検定は実務経験に基づく記述式のため、過去問演習と施工経験記述の作成・添削に時間を要する",
+    "passRate": "第一次検定57.5%（令和8年度）、第二次検定36.3%（令和7年度）",
+    "applyMethod": "全国建設研修センターの受検の手引を確認し、原則インターネット申込（旧受検資格で初めて第二次検定を受ける場合等は書面申込）。受検手数料をクレジットカード・コンビニ等で払い込む"
   },
   {
     "id": "reito3",
@@ -4893,7 +4897,11 @@ var EXAMS = [
         "label": "トコトンわかりやすい！ 第3種冷凍機械責任者試験完全テキスト 第3版（ナツメ社）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18209325%2F"
       }
-    ]
+    ],
+    "studyHours": 80,
+    "studyText": "推定約80時間（公式目安なし）。法令20問・保安管理技術15問の択一式2科目で、各科目60%程度が合格基準。冷凍サイクルの理解と過去問演習が中心",
+    "passRate": "45.0%（令和7年度・全科目受験者。保安管理技術免除者は87.9%）",
+    "applyMethod": "高圧ガス保安協会の受験案内を確認し、インターネットによる電子申請または紙の願書による書面申請（電子申請の方が手数料が安く受付期間も長い）"
   },
   {
     "id": "ginkou-houmu-3",
@@ -4921,7 +4929,11 @@ var EXAMS = [
         "label": "法務3級 直前整理70 2026年度受験用（経済法令研究会）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18543246%2F"
       }
-    ]
+    ],
+    "studyHours": 80,
+    "studyText": "推定約80時間（公式目安なし）。預金・融資・手形小切手等の法務知識を問う五肢択一50問・120分、100点満点中60点以上が合格目安",
+    "passRate": "31.83%（第162回）",
+    "applyMethod": "銀行業務検定協会（経済法令研究会）の公式サイトから全国一斉公開試験に申し込むか、CBT-SolutionsのマイページからCBT方式の日時・会場を予約する"
   },
   {
     "id": "ginkou-zaimu-3",
@@ -4943,7 +4955,11 @@ var EXAMS = [
     "fee": "5,500円（税込、CBT方式は事務手数料330円が別途必要）",
     "detail": "取引先企業の決算書を読み、収益性や返済能力を判断する財務知識を問う検定です。",
     "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
-    "srcLabel": "公式ページ（銀行業務検定協会）"
+    "srcLabel": "公式ページ（銀行業務検定協会）",
+    "studyHours": 80,
+    "studyText": "推定約80時間（公式目安なし）。財務諸表30問・財務分析20問の五肢択一50問・120分で、比率計算等の演習が必要。100点満点中60点以上が合格目安",
+    "passRate": "27.63%（第161回・2025年度）",
+    "applyMethod": "銀行業務検定協会（経済法令研究会）の公式サイトから全国一斉公開試験に申し込むか、CBT-SolutionsのマイページからCBT方式の日時・会場を予約する"
   },
   {
     "id": "ginkou-zeimu-3",
@@ -4965,7 +4981,11 @@ var EXAMS = [
     "fee": "5,500円（税込、CBT方式は事務手数料330円が別途必要）",
     "detail": "所得税・相続税など、金融機関の窓口・渉外業務に関わる税務知識を問う検定です。",
     "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
-    "srcLabel": "公式ページ（銀行業務検定協会）"
+    "srcLabel": "公式ページ（銀行業務検定協会）",
+    "studyHours": 80,
+    "studyText": "推定約80時間（公式目安なし）。所得税・法人税・相続税等の税務知識を問う五肢択一50問・120分、100点満点中60点以上が合格目安。税制改正の確認も必要",
+    "passRate": "32.64%（第162回・2025年度）",
+    "applyMethod": "銀行業務検定協会（経済法令研究会）の公式サイトから全国一斉公開試験に申し込むか、CBT-SolutionsのマイページからCBT方式の日時・会場を予約する"
   },
   {
     "id": "dc-planner-2",
@@ -4993,7 +5013,11 @@ var EXAMS = [
         "label": "2026年度版 DCプランナー2級試験問題集（金融財政事情研究会）",
         "url": "https://af.moshimo.com/af/c/click?a_id=5974333&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18624853%2F"
       }
-    ]
+    ],
+    "studyHours": 100,
+    "studyText": "推定約100時間（公式目安なし）。確定拠出年金制度を中心に公的年金・退職給付・投資知識まで幅広く、四肢択一と総合問題のCBT120分",
+    "passRate": "34.9%（2025年度）",
+    "applyMethod": "金融財政事情研究会の案内を確認し、CBT-Solutionsの専用ページでマイページ登録後、受験日時・テストセンターを選んでインターネット申込のみ"
   },
   {
     "id": "business-kaikei-2",
@@ -5015,7 +5039,11 @@ var EXAMS = [
     "fee": "7,480円（税込、申込システム利用手数料440円が別途必要）",
     "detail": "連結財務諸表やキャッシュフローなど、財務諸表を読み解き分析する力を問う大阪商工会議所主催の検定です。",
     "srcUrl": "https://sala-money.com/business-kaikei-exam-date/",
-    "srcLabel": "日程ページ（サラリーマンのための資格試験情報）"
+    "srcLabel": "日程ページ（サラリーマンのための資格試験情報）",
+    "studyHours": 80,
+    "studyText": "推定約80時間（公式目安なし）。連結財務諸表・キャッシュフロー分析・企業価値等を問うマークシート式2時間、100点満点中70点以上で合格。公式テキストと過去問題集の演習が中心",
+    "passRate": "43.6%（第38回・2026年3月実施）",
+    "applyMethod": "大阪商工会議所のビジネス会計検定公式サイトからインターネット受付のみで申し込む（一般申込はクレジットカード決済またはコンビニ店頭決済）"
   },
   {
     "cat": "fukushi",
@@ -5037,7 +5065,11 @@ var EXAMS = [
     "name": "医師国家試験",
     "search": "医師国家試験 医師 国試 第121回",
     "srcLabel": "厚生労働省「医師国家試験の施行について」",
-    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/ishi/"
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/ishi/",
+    "studyHours": 1500,
+    "studyText": "推定約1,500時間（公式目安なし。国試対策としての目安）。医学部6年間の課程修了が前提で、必修・一般・臨床実地の各問題を2日間で解く。大学のカリキュラムに加え卒業年次に集中的な過去問演習が必要",
+    "passRate": "91.6%（第120回・2026年実施。全体）",
+    "applyMethod": "厚生労働省の公示を確認し、受験願書・写真・卒業（見込）証明書等と収入印紙による受験手数料を、医師国家試験運営本部事務所へ書留郵送するか臨時事務所へ持参する（願書は各大学等で入手）"
   },
   {
     "cat": "fukushi",
@@ -5059,7 +5091,11 @@ var EXAMS = [
     "name": "歯科医師国家試験",
     "search": "歯科医師国家試験 歯科医師 国試 第120回",
     "srcLabel": "厚生労働省「歯科医師国家試験の施行について」",
-    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikaishi/"
+    "srcUrl": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikaishi/",
+    "studyHours": 1200,
+    "studyText": "推定約1,200時間（公式目安なし。国試対策としての目安）。歯学部6年間の課程修了が前提で、必修・総論・各論を2日間で解く。卒業年次に集中的な過去問演習が必要",
+    "passRate": "61.9%（第119回・2026年実施。全体、新卒は80.2%）",
+    "applyMethod": "厚生労働省の公示を確認し、受験願書・写真・卒業（見込）証明書等と収入印紙による受験手数料を、歯科医師国家試験運営本部事務所等へ書留郵送または持参する（現役生は大学経由が多い）"
   },
   {
     "cat": "fukushi",
@@ -5081,7 +5117,11 @@ var EXAMS = [
     "name": "獣医師国家試験",
     "search": "獣医師国家試験 獣医師 国試 第78回",
     "srcLabel": "農林水産省「第78回獣医師国家試験の細目」",
-    "srcUrl": "https://www.maff.go.jp/j/syouan/tikusui/zyui/shiken/attach/pdf/shiken-150.pdf"
+    "srcUrl": "https://www.maff.go.jp/j/syouan/tikusui/zyui/shiken/attach/pdf/shiken-150.pdf",
+    "studyHours": 1200,
+    "studyText": "推定約1,200時間（公式目安なし。国試対策としての目安）。獣医学課程6年間の修了が前提で、必須50問・学説160問・実地120問の計330問を2日間で解く",
+    "passRate": "68.4%（第77回・令和8年2月実施。全体、新卒は83.9%）",
+    "applyMethod": "農林水産省の試験細目を確認し、受験願書・写真・卒業（見込）証明書等と収入印紙による受験手数料を、簡易書留等の記録が残る方法で農林水産省獣医事審議会事務局へ郵送する"
   },
   {
     "cat": "sonota",
@@ -10692,5 +10732,445 @@ var EXAMS = [
     "detail": "気象庁の幹部候補生を養成する気象大学校の学生を採用する国家公務員試験で、高等学校卒業程度を対象とする。4年間の教育を受けた後、気象庁本庁や全国の気象台などに配属される。",
     "srcUrl": "https://www.jinji.go.jp/kouho_houdo/kisya/2612/2027sekoukeikaku_00004.html",
     "srcLabel": "人事院"
+  },
+  {
+    "id": "cissp",
+    "cat": "it",
+    "name": "CISSP（Certified Information Systems Security Professional）",
+    "search": "しーあいえすえすぴー せきゅりてぃ じょうほうせきゅりてぃ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "ピアソンVUEテストセンターで予約。認定には8ドメイン中2つ以上で通算5年の実務経験等が必要"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "CAT方式・3時間・100〜150問。日本語を含む5言語で受験可、合格は1000点中700点。2027年4月15日から新試験要綱に切替予定"
+    },
+    "fee": "749米ドル（アジア太平洋地域・2026年12月確認）",
+    "detail": "ISC2が認定する、情報セキュリティ全般の設計・実装・管理能力を証明する国際資格です。セキュリティ責任者やアーキテクトなど、経験者向けの上位資格として知られています。",
+    "srcUrl": "https://www.isc2.org/certifications/CISSP",
+    "srcLabel": "ISC2公式"
+  },
+  {
+    "id": "cisa",
+    "cat": "it",
+    "name": "CISA（公認情報システム監査人）",
+    "search": "しーあいえすえー こうにんじょうほうしすてむかんさにん あいていかんさ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "登録後6か月以内に受験。予約は90日先まで、支払い後48時間以降の日時から予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "CBT・150問・4時間。PSIテストセンターまたはリモート受験、日本語を含む7言語で受験可"
+    },
+    "fee": "ISACA会員575米ドル／非会員760米ドル（2026年12月確認）",
+    "detail": "ISACAが認定する、情報システムの監査・統制・セキュリティの専門資格です。受験自体に経験は不要ですが、認定申請には5年以上の関連実務経験が必要です。",
+    "srcUrl": "https://www.isaca.org/credentialing/cisa",
+    "srcLabel": "ISACA公式"
+  },
+  {
+    "id": "github-foundations",
+    "cat": "it",
+    "name": "GitHub Foundations（GH-900）",
+    "search": "ぎっとはぶ ふぁうんでーしょんず ぎっと",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft Learnから予約。受験料は受験する国・地域により異なる"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "試験コードGH-900。Git、リポジトリ、コラボレーション、プロジェクト管理等の基礎を問う。合格は700点以上、認定の更新は不要"
+    },
+    "fee": "99米ドル（受験国・地域により異なる、2026年12月確認）",
+    "detail": "GitHubの基本機能と共同作業の進め方を証明する入門レベルの認定資格です。開発者だけでなく、GitHubを使うすべての人を対象としています。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations?practice-assessment-type=certification",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "jstqb-foundation",
+    "cat": "it",
+    "name": "JSTQB認定テスト技術者資格 Foundation Level",
+    "search": "じぇいえすてぃーきゅーびー てすとぎじゅつしゃ ふぁうんでーしょん そふとうぇあてすと",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "受験資格なし。予約は受験日前日の23時59分まで（オンライン予約システム上）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "CBT方式・選択式40問・試験時間60分（総試験時間75分）。2023年10月以降いつでも受験可"
+    },
+    "fee": "22,000円（税込）",
+    "detail": "ソフトウェアテストの基礎知識を証明する、ISTQBと相互認証された日本語の認定資格です。テスト担当者だけでなく開発者や品質管理担当者にも対象が広がります。",
+    "srcUrl": "https://www.jstqb.jp/guidance",
+    "srcLabel": "JSTQB公式"
+  },
+  {
+    "id": "microsoft-pl-900",
+    "cat": "it",
+    "name": "Microsoft Certified: Power Platform Fundamentals（PL-900）",
+    "search": "ぱわーぷらっとふぉーむ ふぁんだめんたるず ぴーえるきゅうひゃく ろーこーど",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft Learnから予約。受験料は受験する国・地域により異なる"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "試験コードPL-900。Power Apps、Power Automate、Dataverse、Copilot Studio等の基礎を問う。合格は700点以上"
+    },
+    "fee": "12,180円（日本で受験の場合・2026年12月確認）",
+    "detail": "Microsoft Power Platformのビジネス価値と製品機能の基礎を証明する入門資格です。ローコードで業務ソリューション構築を始める人向けで、前提資格はありません。",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/power-platform-fundamentals/?practice-assessment-type=certification",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "futsu-jidosha-isshu-menkyo",
+    "cat": "sonota",
+    "name": "普通自動車第一種免許",
+    "search": "ふつうじどうしゃだいいっしゅめんきょ ふつうめんきょ うんてんめんきょ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（住所地の運転免許試験場・指定教習所で受付）",
+      "note": "警視庁の案内では受験資格は17歳6か月以上。学科試験は予約制の場合があるため、住所地の警察で確認。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（東京の例：平日のみ、試験場ごとに異なる）",
+      "note": "指定教習所を卒業すると試験場での技能試験が免除され、学科試験・適性試験を受ける。"
+    },
+    "fee": "東京・指定教習所卒業時4,250円（受験料1,900円＋免許証交付料2,350円、教習料金は別）",
+    "detail": "普通自動車を運転するための第一種運転免許です。指定教習所を卒業して住所地の運転免許試験場で学科試験等に合格する方法が一般的です。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/futsu/tetsuzuki01.html",
+    "srcLabel": "警視庁"
+  },
+  {
+    "id": "jun-chugata-menkyo",
+    "cat": "sonota",
+    "name": "準中型自動車免許",
+    "search": "じゅんちゅうがたじどうしゃめんきょ じゅんちゅうがためんきょ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（住所地の運転免許試験場・指定教習所で受付）",
+      "note": "警視庁の案内では受験資格は17歳6か月以上で、視力は両眼0.8以上・一眼それぞれ0.5以上、深視力検査もある。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（東京の例：平日のみ、試験場ごとに異なる）",
+      "note": "指定教習所を卒業すると試験場での技能試験が免除される。既に一定の免許を持つ人は学科試験が免除される場合がある。"
+    },
+    "fee": "東京・指定教習所卒業時4,000円（受験料1,650円＋免許証交付料2,350円、教習料金は別）",
+    "detail": "車両総重量3.5トン以上7.5トン未満等の準中型自動車に対応する運転免許です。普通免許より大きな貨物自動車等を運転する仕事で求められることがあります。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/junchugata/junchugata_tekisei.html",
+    "srcLabel": "警視庁"
+  },
+  {
+    "id": "chugata-isshu-menkyo",
+    "cat": "sonota",
+    "name": "中型自動車免許（第一種）",
+    "search": "ちゅうがたじどうしゃめんきょ ちゅうがためんきょ だいいっしゅ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（住所地の運転免許試験場・指定教習所で受付）",
+      "note": "原則20歳以上で、準中型・普通・大型特殊免許のいずれかを通算2年以上受けていること。受験資格特例教習を修了した場合は19歳以上・通算1年以上で受験できる。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（東京の例：平日のみ、試験場ごとに異なる）",
+      "note": "指定教習所を卒業すると試験場での技能試験が免除される。視力は両眼0.8以上・一眼それぞれ0.5以上で、深視力検査もある。"
+    },
+    "fee": "東京・指定教習所卒業時4,000円（受験料1,650円＋免許証交付料2,350円、教習料金は別）",
+    "detail": "中型自動車を運転するための第一種運転免許です。年齢と既存免許の保有期間に要件があるため、申込前に受験資格を確認してください。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/chugata/tetsuzuki21.html",
+    "srcLabel": "警視庁"
+  },
+  {
+    "id": "futsu-jido-nirin-menkyo",
+    "cat": "sonota",
+    "name": "普通自動二輪免許",
+    "search": "ふつうじどうにりんめんきょ ふつうにりん ばいくめんきょ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時（住所地の運転免許試験場・指定教習所で受付）",
+      "note": "警視庁の案内では普通二輪の受験資格は16歳以上。学科試験は予約制の場合があるため、住所地の警察で確認。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（東京の例：平日のみ、試験場ごとに異なる）",
+      "note": "指定教習所を卒業すると試験場での技能試験が免除され、学科試験・適性試験を受ける。既に一定の免許を持つ人は学科試験が免除される場合がある。"
+    },
+    "fee": "東京・指定教習所卒業時4,200円（受験料1,850円＋免許証交付料2,350円、教習料金は別）",
+    "detail": "普通自動二輪車を運転するための運転免許です。指定教習所を卒業して住所地の運転免許試験場で学科試験等に合格する方法が一般的です。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/nirin/tetsuzuki03.html",
+    "srcLabel": "警視庁"
+  },
+  {
+    "id": "duolingo-english-test",
+    "cat": "eigo",
+    "name": "Duolingo English Test",
+    "search": "でゅおりんごいんぐりっしゅてすと えいご",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "公式サイトでオンライン申込。予約不要と公式に明記"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "オンライン受験・約1時間、結果は2日以内（公式）"
+    },
+    "fee": "要確認（公式購入画面で確認）",
+    "detail": "Duolingoが提供するオンライン英語試験で、予約不要で自宅等から受験できる。結果は2日以内に通知され、海外大学等への出願に利用されている。",
+    "srcUrl": "https://englishtest.duolingo.com",
+    "srcLabel": "Duolingo English Test公式"
+  },
+  {
+    "id": "pte-academic",
+    "cat": "eigo",
+    "name": "PTE Academic",
+    "search": "ぴーてぃーいーあかでみっく えいご",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "公式サイトでテストセンターの空き日時を選んで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターで2時間のコンピュータ試験。直前予約枠もあると公式に明記"
+    },
+    "fee": "要確認（公式price finderで受験国を選んで確認）",
+    "detail": "Pearsonのコンピュータ方式英語4技能試験で、留学・就労・移住申請に使われる。結果は通常2日以内、スコア有効期限は試験日から2年間。",
+    "srcUrl": "https://www.pearsonpte.com/pte-academic/",
+    "srcLabel": "Pearson PTE公式"
+  },
+  {
+    "id": "seiri-shuno-advisor-1",
+    "cat": "sonota",
+    "name": "整理収納アドバイザー1級",
+    "search": "せいりしゅうのうあどばいざーいっきゅう かたづけ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "受験資格は準1級認定講座修了者。申込・入金確認後に席を予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "1次はCBT（100問・60分）。案内メール到着日の3日後から60日以内に受験、合格後に2次審査"
+    },
+    "fee": "1次22,000円（税込）／1次・2次セット38,170円（税込）",
+    "detail": "ハウスキーピング協会認定の民間資格で、プロとして活動できる級。準1級認定講座修了後、1次試験（CBT）と2次審査の両方に合格して取得する。",
+    "srcUrl": "https://housekeeping.or.jp/about_license/grade1/grade1-1-cbt/",
+    "srcLabel": "ハウスキーピング協会公式"
+  },
+  {
+    "id": "mental-health-management-1",
+    "cat": "sonota",
+    "name": "メンタルヘルス・マネジメント検定試験 I種（マスターコース）",
+    "search": "めんたるへるすまねじめんとけんてい いっしゅ ますたーこーす",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（見込み・例年9月）",
+      "note": "第41回は2026年9月4日〜17日（クレジット決済）で受付終了。2027年3月21日の第42回はII種・III種のみ"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（見込み・例年11月）",
+      "note": "I種は年1回。第41回は2026年11月1日実施済み"
+    },
+    "fee": "11,550円（税込）※別途申込システム利用料495円",
+    "detail": "人事労務管理スタッフ・経営幹部向けの最上位コースで、社内のメンタルヘルス対策推進の知識を問う。選択問題2時間と論述問題1時間で、合計105点以上かつ論述25点以上が合格基準。",
+    "srcUrl": "https://www.mental-health.ne.jp/procedure/pdf/guidance2026.pdf",
+    "srcLabel": "メンタルヘルス・マネジメント検定試験公式"
+  },
+  {
+    "id": "fukushi-jukankyo-3",
+    "cat": "fukushi",
+    "name": "福祉住環境コーディネーター検定試験 3級",
+    "search": "ふくしじゅうかんきょうこーでぃねーたーけんてい さんきゅう",
+    "deadline": "2027-06-15T18:00:00",
+    "exam": "2027-07-08",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年6月15日（火）18:00",
+      "note": "第58回申込期間は2027年6月4日10:00〜6月15日18:00"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年7月8日（木）〜7月29日（木）",
+      "note": "第58回試験期間。IBT（在宅）／CBT（テストセンター）から選択し期間内の日時を選ぶ"
+    },
+    "fee": "5,500円（税込）※CBT方式はテストセンター利用料2,200円が別途",
+    "detail": "高齢者や障がい者が住みやすい住環境を提案するための、福祉・医療・建築の基礎知識を問う検定。3級は福祉と住環境の関連分野の基礎的知識の理解度を確認する。",
+    "srcUrl": "https://kentei.tokyo-cci.or.jp/fukushi/",
+    "srcLabel": "東京商工会議所検定サイト"
+  },
+  {
+    "id": "kokka-komuin-ippanshoku-kosotsu-2027",
+    "cat": "komuin",
+    "name": "国家公務員採用一般職試験（高卒者試験）2027年度",
+    "search": "こっかこうむいん いっぱんしょく こうそつしゃ",
+    "deadline": "2027-06-23T23:59:00",
+    "exam": "2027-09-05",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年6月23日（水）",
+      "note": "インターネット申込受付は2027年6月11日（金）〜6月23日（水）。人事院2027年度施行計画の日程表で確認。受験案内掲載予定は2027年5月6日。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "第1次試験 2027年9月5日（日）",
+      "note": "第1次試験合格者発表は10月7日、第2次試験は10月13日〜22日、最終合格者発表は11月16日。"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "高校卒業程度の学力を対象に、各省庁などで政策の実施や事務の運営に携わる係員を採用する国家公務員試験です。事務・技術などの区分があり、第1次試験は基礎能力試験など、第2次試験は人物試験が行われます。",
+    "srcUrl": "https://www.jinji.go.jp/content/000015602.pdf",
+    "srcLabel": "人事院"
+  },
+  {
+    "id": "zeimu-shokuin-2027",
+    "cat": "komuin",
+    "name": "税務職員採用試験2027年度",
+    "search": "ぜいむしょくいん さいようしけん",
+    "deadline": "2027-06-23T23:59:00",
+    "exam": "2027-09-05",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年6月23日（水）",
+      "note": "インターネット申込受付は2027年6月11日（金）〜6月23日（水）。一般職試験（高卒者試験）と同日程で、人事院2027年度施行計画の日程表で確認。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "第1次試験 2027年9月5日（日）",
+      "note": "第1次試験合格者発表は10月7日、第2次試験は10月13日〜22日、最終合格者発表は11月16日。"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "高校卒業程度を対象に、国税局・税務署で税務行政に携わる税務職員を採用する試験です。合格後は税務大学校で研修を受けながら、税のスペシャリストを目指します。",
+    "srcUrl": "https://www.jinji.go.jp/content/000015602.pdf",
+    "srcLabel": "人事院"
+  },
+  {
+    "id": "nyukoku-keibikan-2027",
+    "cat": "komuin",
+    "name": "入国警備官採用試験2027年度",
+    "search": "にゅうこくけいびかん さいようしけん",
+    "deadline": "2027-07-22T23:59:00",
+    "exam": "2027-09-26",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年7月22日（木）",
+      "note": "インターネット申込受付は2027年7月9日（金）〜7月22日（木）。専門職試験（高卒程度試験）の共通日程として人事院2027年度施行計画の日程表で確認。受験案内掲載予定は2027年6月9日。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "第1次試験 2027年9月26日（日）",
+      "note": "第1次試験合格者発表は10月13日、最終合格者発表は11月24日。第2次試験の日程は受験案内で確認してください。"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "出入国在留管理庁に所属し、不法入国・不法滞在などの違反事件の調査や、収容・送還に関する業務に従事する公安職国家公務員の採用試験です。高校卒業程度を対象とし、筆記試験のほか人物試験・身体検査・体力検査などが行われます。",
+    "srcUrl": "https://www.jinji.go.jp/content/000015602.pdf",
+    "srcLabel": "人事院"
+  },
+  {
+    "id": "koku-kanseikan-2027",
+    "cat": "komuin",
+    "name": "航空管制官採用試験2027年度",
+    "search": "こうくうかんせいかん さいようしけん",
+    "deadline": "2027-03-01T23:59:00",
+    "exam": "2027-04-25",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月1日（月）",
+      "note": "申込受付期間は2027年2月1日（月）〜3月1日（月）。受験案内掲載日は2027年1月20日。2026年度より実施時期が前倒しされています。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "第1次試験 2027年4月25日（日）",
+      "note": "第1次試験合格発表は5月18日、第2次試験は6月2日、第3次試験は7月15日〜16日、最終合格発表は8月19日。"
+    },
+    "fee": "要確認（受験案内で確認）",
+    "detail": "空港や航空路で航空機の安全で円滑な運航を支える航空管制官を採用する、専門職試験（大卒程度試験）です。第3次試験まであり、適性や英語力なども含めて総合的に判定されます。",
+    "srcUrl": "https://www.cab.mlit.go.jp/asc/post-176.html",
+    "srcLabel": "航空保安大学校（国土交通省）"
+  },
+  {
+    "id": "jieikan-koho-sei",
+    "cat": "komuin",
+    "name": "自衛官候補生（随時募集）",
+    "search": "じえいかんこうほせい",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "年間を通じて受付（随時募集）",
+      "note": "防衛省・自衛隊の公式募集ページで「受付期間：年間を通じて受付」と確認。応募資格は18歳以上33歳未満（32歳の者は条件あり）。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "受付時に案内",
+      "note": "試験日程・合格発表・入隊時期はいずれも受付時や採用予定通知書で案内されます。筆記試験・口述試験・適性検査・身体検査などが行われます。"
+    },
+    "fee": "要確認（募集要項で確認）",
+    "detail": "採用後に自衛官候補生として基礎的教育訓練を受け、約3か月後に2等陸・海・空士（任期制自衛官）に任官する制度です。陸上・海上・航空自衛隊のいずれかで勤務し、年間を通じて応募できます。",
+    "srcUrl": "https://www.mod.go.jp/gsdf/jieikanbosyu/recruit/09.html",
+    "srcLabel": "防衛省・自衛隊"
+  },
+  {
+    "id": "ippan-sokoho-2027",
+    "cat": "komuin",
+    "name": "一般曹候補生2027年度",
+    "search": "いっぱんそうこうほせい",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（見込み・例年3月受付開始）",
+      "note": "2026年12月25日時点で公式募集ページに掲載されているのは令和8年度（2026年度）日程のみで、2027年度日程は未発表。参考：2026年度は第1回3月1日〜5月7日、第2回7月1日〜9月1日、第3回9月15日〜11月20日受付。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（見込み・例年5月中下旬に第1回第1次試験）",
+      "note": "参考：2026年度は第1回第1次試験5月16日〜24日・第2次試験6月13日〜28日で、第2回・第3回も実施。2027年度の正式日程は公式発表後に確認してください。"
+    },
+    "fee": "要確認（募集要項で確認）",
+    "detail": "陸上・海上・航空自衛隊の曹となる自衛官を養成する制度で、18歳以上33歳未満が対象です。入隊後2年9か月以降に選考により3曹へ昇任し、部隊の基幹隊員として勤務します。",
+    "srcUrl": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/ippansokoho.html",
+    "srcLabel": "防衛省・自衛隊"
   }
 ];
