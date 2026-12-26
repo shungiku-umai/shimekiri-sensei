@@ -5143,7 +5143,11 @@ var EXAMS = [
     "name": "日本語教育能力検定試験",
     "search": "日本語教育能力検定試験 日本語教師 JEES CBT",
     "srcLabel": "日本国際教育支援協会「日本語教育能力検定試験（CBT）実施要項」",
-    "srcUrl": "https://www.jees.or.jp/wp-content/uploads/2026/07/R8jisshiyoko.pdf"
+    "srcUrl": "https://www.jees.or.jp/wp-content/uploads/2026/07/R8jisshiyoko.pdf",
+    "applyMethod": "日本国際教育支援協会の公式サイトからオンラインで出願します。",
+    "passRate": "29.6%（2025年度）",
+    "studyHours": "400",
+    "studyText": "未経験から200〜400時間程度が目安とされます。"
   },
   {
     "cat": "sonota",
@@ -5165,7 +5169,11 @@ var EXAMS = [
     "name": "消費生活アドバイザー試験",
     "search": "消費生活アドバイザー 消費生活相談員 日本産業協会",
     "srcLabel": "日本産業協会「消費生活アドバイザー試験」",
-    "srcUrl": "https://www.nissankyo.or.jp/adviser/siken/about-test.html"
+    "srcUrl": "https://www.nissankyo.or.jp/adviser/siken/about-test.html",
+    "applyMethod": "日本産業協会の受験申込サイトからWeb申請のみで申し込みます。",
+    "passRate": "29.0%（2025年度・最終合格率）",
+    "studyHours": "200",
+    "studyText": "未経験から200時間程度が目安とされます。"
   },
   {
     "cat": "gijutsu",
@@ -5187,7 +5195,11 @@ var EXAMS = [
     "name": "工事担任者 総合通信",
     "search": "工事担任者 総合通信 工担",
     "srcLabel": "日本データ通信協会 電気通信国家試験センター",
-    "srcUrl": "https://www.dekyo.or.jp/shiken/"
+    "srcUrl": "https://www.dekyo.or.jp/shiken/",
+    "applyMethod": "日本データ通信協会へ原則インターネットで申し込みます。",
+    "passRate": "22.6%（2026年度第2回）",
+    "studyHours": "170",
+    "studyText": "初学者で170時間程度が目安とされます。"
   },
   {
     "cat": "gijutsu",
@@ -5209,7 +5221,11 @@ var EXAMS = [
     "name": "第一級陸上特殊無線技士",
     "search": "第一級陸上特殊無線技士 一陸特 1陸特",
     "srcLabel": "日本無線協会 令和8年度国家試験スケジュール",
-    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf"
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf",
+    "applyMethod": "日本無線協会の公式サイトからインターネットで申請します。",
+    "passRate": "36.3%（2024年度）",
+    "studyHours": "250",
+    "studyText": "未経験から150〜250時間程度が目安とされます。"
   },
   {
     "cat": "gijutsu",
@@ -5231,7 +5247,11 @@ var EXAMS = [
     "name": "2級小型船舶操縦士",
     "search": "2級小型船舶操縦士 二級小型船舶免許 船舶免許",
     "srcLabel": "国土交通省 小型船舶操縦士 試験の概要",
-    "srcUrl": "https://www.mlit.go.jp/maritime/maritime_mn10_000005.html"
+    "srcUrl": "https://www.mlit.go.jp/maritime/maritime_mn10_000005.html",
+    "applyMethod": "指定試験機関である日本海洋レジャー安全・振興協会の事務所へ受験申請書を提出します。",
+    "passRate": "約90%（2024年度・関東実績）",
+    "studyHours": "40",
+    "studyText": "学科・実技あわせて20〜40時間程度が目安とされます。"
   },
   {
     "cat": "gijutsu",
@@ -5253,7 +5273,11 @@ var EXAMS = [
     "name": "運行管理者試験（貨物）",
     "search": "運行管理者試験 貨物 運行管理者",
     "srcLabel": "運行管理者試験センター",
-    "srcUrl": "https://www.unkan.or.jp/"
+    "srcUrl": "https://www.unkan.or.jp/",
+    "applyMethod": "運行管理者試験センターの公式サイトからインターネット申請のみで申し込みます。",
+    "passRate": "41.1%（2026年度第1回）",
+    "studyHours": "100",
+    "studyText": "50〜100時間程度が目安とされます。"
   },
   {
     "cat": "gijutsu",
@@ -5275,7 +5299,11 @@ var EXAMS = [
     "name": "高圧ガス製造保安責任者 乙種機械",
     "search": "高圧ガス製造保安責任者 乙種機械 高圧ガス 乙機",
     "srcLabel": "高圧ガス保安協会 令和8年度受験案内書",
-    "srcUrl": "https://www.khk.or.jp/Portals/0/khk/exam/2026/R8FY_exam_seizouhanbai_%20rev.pdf"
+    "srcUrl": "https://www.khk.or.jp/Portals/0/khk/exam/2026/R8FY_exam_seizouhanbai_%20rev.pdf",
+    "applyMethod": "高圧ガス保安協会へ電子申請または書面申請で申し込みます。",
+    "passRate": "30.4%（2025年度・全科目受験）",
+    "studyHours": "210",
+    "studyText": "全科目受験で210時間程度が目安とされます。"
   },
   {
     "cat": "gijutsu",
@@ -5297,7 +5325,11 @@ var EXAMS = [
     "name": "毒物劇物取扱者試験（東京都）",
     "search": "毒物劇物取扱者 試験 東京都 毒劇物",
     "srcLabel": "東京都保健医療局 毒物劇物取扱者試験",
-    "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/anzen/iyaku/sonota/d_g/shiken"
+    "srcUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/anzen/iyaku/sonota/d_g/shiken",
+    "applyMethod": "東京都保健医療局へ電子申請または郵送で申し込みます。",
+    "passRate": "33.9%（2026年度・東京都一般）",
+    "studyHours": "100",
+    "studyText": "初学者で100時間程度が目安とされます。"
   },
   {
     "cat": "gijutsu",
@@ -5319,7 +5351,11 @@ var EXAMS = [
     "name": "浄化槽管理士試験",
     "search": "浄化槽管理士 試験",
     "srcLabel": "日本環境整備教育センター 浄化槽管理士試験のご案内",
-    "srcUrl": "https://www.jeces.or.jp/pages/154/"
+    "srcUrl": "https://www.jeces.or.jp/pages/154/",
+    "applyMethod": "日本環境整備教育センターの公式サイトからオンライン申請のみで申し込みます。",
+    "passRate": "31.5%（2026年度）",
+    "studyHours": "200",
+    "studyText": "独学で200時間以上が目安とされます。"
   },
   {
     "cat": "it",
@@ -5341,7 +5377,11 @@ var EXAMS = [
     "name": "ウェブデザイン技能検定 3級",
     "search": "ウェブデザイン技能検定 3級 Webデザイン",
     "srcLabel": "ウェブデザイン技能検定 受検申請の流れ",
-    "srcUrl": "https://www.webdesign.gr.jp/application/flow/"
+    "srcUrl": "https://www.webdesign.gr.jp/application/flow/",
+    "applyMethod": "公式サイトからインターネットで受検申請します（郵送申請も可）。",
+    "passRate": "69.0%（2025年度）",
+    "studyHours": "60",
+    "studyText": "HTML・CSS未経験から60時間程度が目安とされます。"
   },
   {
     "cat": "it",
@@ -11172,5 +11212,445 @@ var EXAMS = [
     "detail": "陸上・海上・航空自衛隊の曹となる自衛官を養成する制度で、18歳以上33歳未満が対象です。入隊後2年9か月以降に選考により3曹へ昇任し、部隊の基幹隊員として勤務します。",
     "srcUrl": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/ippansokoho.html",
     "srcLabel": "防衛省・自衛隊"
+  },
+  {
+    "id": "oogata-jidou-nirin-menkyo",
+    "cat": "sonota",
+    "name": "大型自動二輪免許",
+    "search": "おおがたじどうにりんめんきょ おおがたにりん だいじに",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時受付（平日のみ）",
+      "note": "東京都の例。学科試験はWEB予約による完全予約制、技能試験も予約制で適性試験当日は受験不可。住所地の都道府県警察で確認すること"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "平日のみ（予約制）",
+      "note": "東京都では府中・鮫洲運転免許試験場で実施。土曜・日曜・祝休日・年末年始（12月29日〜1月3日）は休み"
+    },
+    "fee": "東京都・試験場で直接受験の場合6,900円（受験料2,800円、試験車使用料1,750円、免許証交付料2,350円）。別途取得時講習受講料18,450円が必要（免除される場合あり）。指定教習所の教習料金は別途・要確認",
+    "detail": "大型自動二輪車を運転するための免許で、受験資格は18歳以上、視力は両眼0.7以上かつ一眼それぞれ0.3以上が基準です。指定教習所を卒業する方法と、運転免許試験場で直接受験する方法があります。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/nirin/tetsuzuki04.html",
+    "srcLabel": "警視庁「二輪免許試験（直接試験場で受験される方）」"
+  },
+  {
+    "id": "gendoukitsuki-jitensha-menkyo",
+    "cat": "sonota",
+    "name": "原動機付自転車免許（原付免許）",
+    "search": "げんどうきつきじてんしゃめんきょ げんつきめんきょ げんつき",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時受付（平日のみ）",
+      "note": "東京都の例。学科試験はWEB予約による完全予約制。住所地の都道府県警察で確認すること"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "平日のみ（予約制）",
+      "note": "東京都では府中・鮫洲運転免許試験場で実施。土曜・日曜・祝休日・年末年始（12月29日〜1月3日）は休み。合格後に原付講習の受講が必要"
+    },
+    "fee": "東京都の場合3,950円（受験料1,600円、免許証交付料2,350円）。別途原付講習受講料5,250円が必要",
+    "detail": "原動機付自転車を運転するための免許で、受験資格は16歳以上、視力は両眼0.5以上が基準です。学科試験に合格した後、原付講習を受講しなければ免許証は交付されません。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/gentsuki/tetsuzuki16.html",
+    "srcLabel": "警視庁「原付免許試験」"
+  },
+  {
+    "id": "kenin-menkyo",
+    "cat": "sonota",
+    "name": "牽引免許",
+    "search": "けんいんめんきょ けんいん トレーラー",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時受付（平日のみ）",
+      "note": "東京都の例。技能試験は予約制で適性試験当日は受験不可。住所地の都道府県警察で確認すること"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "平日のみ（予約制）",
+      "note": "東京都では府中・鮫洲運転免許試験場で実施。土曜・日曜・祝休日・年末年始（12月29日〜1月3日）は休み"
+    },
+    "fee": "東京都・試験場で直接受験の場合6,900円（受験料2,800円、試験車使用料1,750円、免許証交付料2,350円）。指定教習所の教習料金は別途・要確認",
+    "detail": "牽引自動車を運転するための免許で、受験資格は18歳以上かつ大型・中型・準中型・普通・大型特殊・第二種免許のいずれかを現に受けていることです。視力は両眼0.8以上かつ一眼それぞれ0.5以上で、深視力検査（三桿法で平均誤差2cm以下）もあります。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/kenin/tetsuzuki11.html",
+    "srcLabel": "警視庁「けん引免許試験（直接試験場で受験される方）」"
+  },
+  {
+    "id": "oogata-jidousha-dainishu-menkyo",
+    "cat": "sonota",
+    "name": "大型自動車第二種免許",
+    "search": "おおがたじどうしゃだいにしゅめんきょ おおがたにしゅ だいにしゅ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時受付（平日のみ）",
+      "note": "東京都の例。学科試験はWEB予約による完全予約制、技能試験も予約制で適性試験当日は受験不可。住所地の都道府県警察で確認すること"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "平日のみ（予約制）",
+      "note": "東京都では府中・鮫洲運転免許試験場で実施。土曜・日曜・祝休日・年末年始（12月29日〜1月3日）は休み"
+    },
+    "fee": "東京都・試験場で直接受験の場合9,800円（受験料4,500円、試験車使用料2,950円、免許証交付料2,350円）。別途取得時講習受講料30,300円が必要（免除される場合あり）。指定教習所の教習料金は別途・要確認",
+    "detail": "大型自動車で旅客を運送する場合などに必要な第二種免許で、受験資格は原則21歳以上かつ大型・中型・準中型・普通・大型特殊免許のいずれかの経歴が通算3年以上（他の二種免許取得者等を除く）です。一定の教習を修了すれば19歳以上・経歴1年以上で受験でき、視力は両眼0.8以上かつ一眼それぞれ0.5以上で深視力検査もあります。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/nishu/tetsuzuki13.html",
+    "srcLabel": "警視庁「大型二種・中型二種・普通二種免許試験（直接試験場で受験される方）」"
+  },
+  {
+    "id": "jieitai-kanbu-koho-ippan",
+    "cat": "komuin",
+    "name": "幹部候補生（一般・陸海空）自衛隊",
+    "search": "かんぶこうほせい いっぱん りくかいくう じえいたい",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（見込み・例年）",
+      "note": "2027年度日程は公式未発表。2026年度（令和8年度）は第1回受付3月1日〜4月3日、第2回4月22日〜6月5日、第3回（一般・専門（陸））9月1日〜9月25日。募集は毎年3月からと公式に記載"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（見込み・例年）",
+      "note": "2026年度は第1回1次4月11日・12日（12日は飛行要員のみ）、第2回1次6月13日・14日、第3回1次10月10日"
+    },
+    "fee": "公式募集要項に受験料の記載なし",
+    "detail": "陸上・海上・航空自衛隊の幹部自衛官を養成する一般幹部候補生の採用試験です。大卒程度試験は22歳以上26歳未満（条件により20歳以上・修士課程修了者等は28歳未満）、院卒者試験は修士課程修了者等で20歳以上28歳未満が対象です。",
+    "srcUrl": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/jieitaikambukoho.html",
+    "srcLabel": "防衛省・自衛隊 自衛官募集サイト「自衛隊幹部候補生」"
+  },
+  {
+    "id": "kogu-goeikan",
+    "cat": "komuin",
+    "name": "皇宮護衛官採用試験",
+    "search": "こうぐうごえいかん さいようしけん",
+    "deadline": "2027-03-01T23:59:00",
+    "exam": "2027-04-25",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月1日（月）",
+      "note": "2027年度専門職試験（大卒程度試験・皇宮護衛官を含む）申込受付期間は2月1日（月）〜3月1日（月）、インターネット申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年4月25日（日）",
+      "note": "2027年度専門職試験（大卒程度試験）第1次試験日。第1次合格発表は5月26日（水）、最終合格発表は7月1日（木）"
+    },
+    "fee": "公式日程資料に受験料の記載なし",
+    "detail": "皇室の方々の護衛と皇居・御所等の警備に従事する皇宮護衛官の採用試験で、人事院の専門職試験（大卒程度試験）として実施されます。2027年度は申込・第1次試験とも前年度より前倒しされています。",
+    "srcUrl": "https://www.jinji.go.jp/content/000019465.pdf",
+    "srcLabel": "人事院「2027年の総合職試験（春）等」日程資料（専門職試験・大卒程度）"
+  },
+  {
+    "id": "fukushi-jukankyo-1",
+    "cat": "fukushi",
+    "name": "福祉住環境コーディネーター検定試験 1級",
+    "search": "ふくしじゅうかんきょうこーでぃねーたー けんていしけん いっきゅう",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（見込み・例年）",
+      "note": "次回（2027年度）1級日程は公式未発表。2026年度第57回は申込2026年11月4日10:00〜11月11日18:00で受付終了"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（見込み・例年）",
+      "note": "2026年度第57回1級は2026年12月13日（日）にCBT統一試験で実施。1級は年1回・12月頃実施が例年"
+    },
+    "fee": "12,100円（税込、9,900円＋CBT利用料2,200円）",
+    "detail": "高齢者や障がい者に対して住みやすい住環境を提案するアドバイザーの検定で、東京商工会議所が主催します。1級は前半・多肢選択式と後半・記述式を同日に受けるCBT統一試験で、受験資格に学歴・年齢等の制限はありません。",
+    "srcUrl": "https://kentei.tokyo-cci.or.jp/fukushi/",
+    "srcLabel": "東京商工会議所検定サイト「福祉住環境コーディネーター検定試験」"
+  },
+  {
+    "id": "amate-musen-2",
+    "cat": "gijutsu",
+    "name": "第二級アマチュア無線技士",
+    "search": "だいにきゅう あまちゅあむせんぎし にあま",
+    "deadline": "2027-03-20T23:59:00",
+    "exam": "2027-05-15",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月20日（土）",
+      "note": "令和9年度5月期の申請受付期間は2027年3月1日（月）〜3月20日（土）。11月期は9月1日〜9月20日受付"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年5月15日（土）",
+      "note": "令和9年度5月期。11月期は2027年11月6日（土）。無線工学9:30開始、法規13:00開始"
+    },
+    "fee": "9,400円（別途振込手数料220円）",
+    "detail": "アマチュア無線技士の国家試験で、日本無線協会が実施します。試験科目は無線工学と法規で、年2回（5月期・11月期）実施されます。",
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/ama1-2.pdf",
+    "srcLabel": "日本無線協会「令和9年度 アマチュア無線技士国家試験案内」"
+  },
+  {
+    "id": "shobo-setsubishi-ko1-tokyo",
+    "cat": "gijutsu",
+    "name": "消防設備士 甲種第1類（東京都）",
+    "search": "しょうぼうせつびし こうしゅだいいちるい とうきょうと こういち",
+    "deadline": "2027-01-29T23:59:00",
+    "exam": "2027-03-13",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月29日（金）",
+      "note": "東京都（中央試験センター）2027年3月13日実施分の申請受付期間は1月18日〜1月29日。直近の2027年1月23日実施分は2026年12月11日で受付終了"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月13日（土）",
+      "note": "東京都（中央試験センター）甲種第1類。合格発表予定は2027年4月13日（火）"
+    },
+    "fee": "6,600円（甲種、消費税非課税）",
+    "detail": "屋内消火栓設備・スプリンクラー設備等の工事・整備に関する消防設備士甲種第1類の試験で、東京都では中央試験センターが実施します。甲種には所定の受験資格があり、試験日程・受付期間は受験地ごとに異なります。",
+    "srcUrl": "https://shinsei.shoubo-shiken.or.jp/shoubou_ia/iajs9001.do?shibu_cd=13&menjo_kbn=2",
+    "srcLabel": "消防試験研究センター 中央試験センター 試験情報検索（東京都・消防設備士）"
+  },
+  {
+    "id": "google-cloud-professional-cloud-security-engineer",
+    "cat": "it",
+    "name": "Google Cloud Professional Cloud Security Engineer",
+    "search": "ぐーぐるくらうど ぷろふぇっしょなる くらうど せきゅりてぃ えんじにあ PCSE",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "遠隔監視オンライン試験またはテストセンターでのオンサイト監視試験を選択可。必須条件なし"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "2時間、50～60問の多肢選択式。英語・日本語で受験可、有効期間2年間"
+    },
+    "fee": "$200（税別）",
+    "detail": "Google Cloudで安全なワークロードとインフラストラクチャを設計・実装する能力を評価するProfessionalレベルの認定資格です。アクセス構成、通信と境界の保護、データ保護、運用管理、コンプライアンス対応などが対象です。",
+    "srcUrl": "https://cloud.google.com/learn/certification/cloud-security-engineer?hl=ja",
+    "srcLabel": "Google Cloud公式"
+  },
+  {
+    "id": "comptia-pentest-plus",
+    "cat": "it",
+    "name": "CompTIA PenTest+（PT0-003）",
+    "search": "こんぷてぃあ ぺんてすとぷらす PT0-003",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "現行版はV3（PT0-003、2024年12月17日開始）。推奨経験はペネトレーションテスター職で3～4年、Network+・Security+相当の知識"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "最大90問（多肢選択・パフォーマンスベース）、165分、合格基準750点（100～900点尺度）。日本語受験可"
+    },
+    "fee": "要確認（公式ページで価格を確認できず）",
+    "detail": "ペネトレーションテストの計画・範囲設定から偵察、脆弱性発見、攻撃、事後悪用と横展開、報告までを評価するCompTIAの認定資格です。クラウド、Webアプリ、API、IoTなど幅広い攻撃対象を扱います。",
+    "srcUrl": "https://www.comptia.org/en/certifications/pentest/",
+    "srcLabel": "CompTIA公式"
+  },
+  {
+    "id": "cks",
+    "cat": "it",
+    "name": "Certified Kubernetes Security Specialist（CKS）",
+    "search": "しーけーえす くーばねてぃす せきゅりてぃ Kubernetes",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込",
+      "note": "受験には事前にCKA試験の合格が必要"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験",
+      "note": "オンライン監視付き実技形式。Kubernetesのコマンドラインで課題を解く"
+    },
+    "fee": "要確認",
+    "detail": "Linux FoundationとCNCFが提供する、Kubernetes環境のセキュリティ実務能力を証明する資格です。クラスタ設定・強化、サプライチェーンやランタイムのセキュリティなどが問われます。",
+    "srcUrl": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
+    "srcLabel": "Linux Foundation公式"
+  },
+  {
+    "id": "rhce-ex294",
+    "cat": "it",
+    "name": "Red Hat Certified Engineer（RHCE／EX294）",
+    "search": "あーるえいちしーいー れっどはっと EX294 Ansible",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込",
+      "note": "RHCE in Ansibleの取得にはEX200（RHCSA）とEX294の両方が必要"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験",
+      "note": "実技形式。Ansible Automation Platformのプレイブックを作成してシステムを構成する"
+    },
+    "fee": "要確認",
+    "detail": "Red Hat Enterprise Linux環境をAnsibleで自動化・運用する上級スキルを証明する資格です。EX294では複数システムへの構成適用など、実務に近いタスクが課されます。",
+    "srcUrl": "https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux",
+    "srcLabel": "Red Hat公式"
+  },
+  {
+    "id": "pspo-i",
+    "cat": "it",
+    "name": "Professional Scrum Product Owner I（PSPO I）",
+    "search": "ぴーえすぴーおー スクラム プロダクトオーナー Scrum.org",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込",
+      "note": "試験パスワードに有効期限はなく、1回分として利用可能"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験",
+      "note": "80問・60分、合格基準85%。選択式・複数選択・正誤問題で日本語受験も可能"
+    },
+    "fee": "200米ドル／回（税別途の場合あり）",
+    "detail": "Scrum.orgが認定する、プロダクトオーナーとしての基礎知識を証明する資格です。スクラムフレームワークと、製品価値の最大化やバックログ管理などが問われます。",
+    "srcUrl": "https://www.scrum.org/node/63377",
+    "srcLabel": "Scrum.org公式"
+  },
+  {
+    "id": "cia",
+    "cat": "kaikei",
+    "name": "公認内部監査人（CIA）",
+    "search": "こうにんないぶかんさにん しーあいえー 内部監査 IIA",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込",
+      "note": "プログラム受入日から3年以内に要件を完了する必要あり。北米以外は各国協会で料金確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験",
+      "note": "通常は3パート制（内部監査の基礎・業務・部門）。日本語受験可能"
+    },
+    "fee": "要確認（日本での料金は日本内部監査協会で確認）",
+    "detail": "内部監査人協会（IIA）が認定する、内部監査の国際資格です。内部監査の基礎から監査業務、内部監査部門の運営までを扱います。",
+    "srcUrl": "https://www.theiia.org/en/certifications/cia",
+    "srcLabel": "The IIA公式"
+  },
+  {
+    "id": "commercial-pilot-airplane",
+    "cat": "sonota",
+    "name": "事業用操縦士技能証明（飛行機）",
+    "search": "じぎょうようそうじゅうし ひこうき CPL パイロット 航空従事者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年3月期：当局申請 2027年2月8日〜2月16日（消印有効）",
+      "note": "CBT会場予約は2027年1月21日〜2月16日。技能証明には年齢・飛行経歴等の要件あり"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "学科試験 2027年3月2日〜3月11日（2027年3月期）",
+      "note": "学科は年6回CBT方式（各期10日程度）、航法・法規・気象・工学・通信は各40分。別途実地試験あり"
+    },
+    "fee": "学科試験：手数料5,600円＋CBT配信費用7,500円（飛行機・全科目、2026年度）",
+    "detail": "航空法に基づく航空従事者技能証明の一つで、事業用操縦士として航空業務に従事するための国家資格です。資格別・航空機の種類別に証明され、学科試験と実地試験の合格が必要です。",
+    "srcUrl": "https://www.mlit.go.jp/koku/content/001997504.pdf",
+    "srcLabel": "国土交通省公式"
+  },
+  {
+    "id": "cisco-cyberops-associate-200-201-cbrops",
+    "cat": "it",
+    "name": "Cisco Certified CyberOps Associate（200-201 CBROPS）",
+    "search": "しすこ さいばーおぷす あそしえいと",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "オンラインまたはPearson VUE会場で予約。現行公式では認定名CCNA Cybersecurity、試験200-201 CCNACBRと表記"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "120分・英語。合格基準スコアは公式ページに非公表"
+    },
+    "fee": "US$300（Cisco Learning Credits利用可）",
+    "detail": "セキュリティオペレーションセンター（SOC）で脅威を検出・対応する実務知識を証明する認定。セキュリティ概念、監視、ホストベース分析、ネットワーク侵入分析、ポリシーと手順を問う。",
+    "srcUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html",
+    "srcLabel": "Cisco公式"
+  },
+  {
+    "id": "microsoft-azure-ai-apps-agents-developer-associate-ai-103",
+    "cat": "it",
+    "name": "Microsoft Certified: Azure AI Apps and Agents Developer Associate（AI-103）",
+    "search": "まいくろそふと あじゅーる えーあい あっぷす あんど えーじぇんつ でべろっぱー あそしえいと",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft Learnから試験日程を予約。受験料は試験実施国・地域により異なる"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "AI-103。合格基準は700点以上、認定は年1回の無料オンライン評価で更新"
+    },
+    "fee": "$165 USD（試験実施国・地域により異なる）",
+    "detail": "PythonとMicrosoft Foundryを使い、Azure上でAIアプリやエージェントを設計・開発・展開する力を認定する資格です。生成AI・コンピュータービジョン・テキスト分析・情報抽出などの実装能力が問われます。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "microsoft-power-platform-developer-associate-ab-400",
+    "cat": "it",
+    "name": "Microsoft Certified: Power Platform Developer Associate（AB-400）",
+    "search": "まいくろそふと ぱわーぷらっとふぉーむ でべろっぱー あそしえいと",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "PL-400の後継試験AB-400。Microsoft Learnから試験日程を予約し、受験料は試験実施国・地域により異なる"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "AB-400。合格基準は700点以上、認定は年1回の無料オンライン評価で更新"
+    },
+    "fee": "$165 USD（試験実施国・地域により異なる）",
+    "detail": "Power Platformの拡張ポイントを使い、コードとAIでソリューションコンポーネントを設計・開発・テストする力を認定する資格です。カスタムUXやビジネスロジック、システム統合、データ変換、プロセス自動化などが対象です。",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/power-platform-developer-associate/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "google-cloud-professional-cloud-developer",
+    "cat": "it",
+    "name": "Google Cloud Professional Cloud Developer",
+    "search": "ぐーぐるくらうど ぷろふぇっしょなる くらうど でべろっぱー",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "遠隔監視オンライン試験またはテストセンターで受験日を選択して登録"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "2時間、50～60問の多肢選択式。英語・日本語対応、有効期間2年間"
+    },
+    "fee": "$200（税別）",
+    "detail": "Google Cloudでスケーラブルかつ安全なクラウドネイティブアプリケーションを設計・構築・デプロイする力を認定する資格です。生成AI APIやAI開発ツールを活用した開発も対象に含まれます。",
+    "srcUrl": "https://cloud.google.com/certification/cloud-developer/?hl=ja",
+    "srcLabel": "Google Cloud公式"
   }
 ];
