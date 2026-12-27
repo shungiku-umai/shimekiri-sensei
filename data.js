@@ -1051,22 +1051,22 @@ var EXAMS = [
     "cat": "fukushi",
     "name": "医療事務技能審査試験（メディカルクラーク）",
     "search": "医療事務 メディカルクラーク",
-    "deadline": "2026-12-19T23:59:00",
-    "exam": "2026-12-26",
+    "deadline": "2027-01-02T23:59:00",
+    "exam": "2027-01-09",
     "deadlineBox": {
       "label": "申込締切",
-      "value": "12月19日",
-      "note": "12月26日の回・申込は試験日の1か月前〜1週間前まで"
+      "note": "公式案内では申込受付期間は試験日の1か月前から1週間前まで。締切時刻は公式ページに明記がないため日付末として扱う。満席の場合は申込画面に時間枠が表示されない",
+      "value": "2027年1月2日（次回試験日の1週間前）"
     },
     "examBox": {
       "label": "試験日",
-      "value": "2026年12月26日",
-      "note": "自宅PCで受けるIBT方式"
+      "note": "IBT方式（自宅等のパソコンで受験、試験官がカメラで監視）。以降も2027年1月10日・16日・17日など毎月土日を中心に複数回実施",
+      "value": "2027年1月9日（土）"
     },
-    "fee": "8,800円",
+    "fee": "8,800円（税込、医科・歯科とも）",
     "detail": "申込は各試験日の1か月前〜1週間前まで。",
     "srcUrl": "https://www.jme.or.jp/exam/schedule/index.html",
-    "srcLabel": "日本医療教育財団 試験日程",
+    "srcLabel": "日本医療教育財団「試験日程・会場」",
     "studyHours": 175,
     "studyText": "約150〜200時間",
     "salaryText": "約220〜320万円",
@@ -5403,7 +5403,11 @@ var EXAMS = [
     "name": "Python3エンジニア認定基礎試験",
     "search": "Python3 エンジニア認定 基礎試験 Python",
     "srcLabel": "Pythonエンジニア育成推進協会 Python基礎試験",
-    "srcUrl": "https://www.pythonic-exam.com/exam/basic"
+    "srcUrl": "https://www.pythonic-exam.com/exam/basic",
+    "applyMethod": "オデッセイIDを登録し、全国のオデッセイ コミュニケーションズCBTテストセンターへ直接申し込んで会場で受験（通年）。オンライン受験ではなく会場受験。",
+    "passRate": "公式には非公表（受験者数・合格率の定期公表なし）",
+    "studyHours": 50,
+    "studyText": "一般的な学習目安として、プログラミング未経験者は40〜100時間、他言語経験者は20〜30時間程度。公式推奨時間ではない。"
   },
   {
     "cat": "it",
@@ -5425,7 +5429,11 @@ var EXAMS = [
     "name": "AWS認定ソリューションアーキテクト アソシエイト (SAA-C03)",
     "search": "AWS SAA ソリューションアーキテクト アソシエイト SAA-C03",
     "srcLabel": "AWS Certified Solutions Architect - Associate 公式",
-    "srcUrl": "https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/"
+    "srcUrl": "https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/",
+    "applyMethod": "AWS認定アカウントから申し込み、Pearson VUEのテストセンター受験またはオンライン監督付き試験を選択して日時を予約。",
+    "passRate": "公式には非公表（合格基準は100〜1,000点の換算スコアで720点以上）",
+    "studyHours": 100,
+    "studyText": "一般的な学習目安として、IT・AWS経験者は60〜130時間程度、IT未経験者は150〜200時間程度。AWS公式の推奨勉強時間ではない（公式はAWS設計実務1年以上を想定）。"
   },
   {
     "cat": "it",
@@ -5447,7 +5455,11 @@ var EXAMS = [
     "name": "Oracle Certified Java Programmer, Silver SE 17",
     "search": "Java Silver SE17 OCJP 1Z0-825-JPN",
     "srcLabel": "Oracle University 新着ニュース",
-    "srcUrl": "https://www.oracle.com/jp/education/news/"
+    "srcUrl": "https://www.oracle.com/jp/education/news/",
+    "applyMethod": "Oracleアカウント／CertView手続き後、Pearson VUEで1Z0-825-JPN（Java SE 17 Programmer I）を予約し、テストセンターまたはオンライン監督付き試験で受験。受験料はPearson VUE予約時の支払い、または事前の受験チケット購入。",
+    "passRate": "公式には非公表（合格ラインは正答率65%以上）",
+    "studyHours": 100,
+    "studyText": "一般的な学習目安として、プログラミング未経験者は80〜120時間程度、Java実務経験者は20〜50時間程度。Oracle公式推奨時間ではない。なお日本語試験1Z0-825-JPNは2027年2月28日配信終了予定。"
   },
   {
     "cat": "fukushi",
@@ -5469,7 +5481,11 @@ var EXAMS = [
     "name": "調剤事務管理士技能認定試験",
     "search": "調剤事務管理士 JSMA 技能認定振興協会",
     "srcLabel": "技能認定振興協会（JSMA）公式",
-    "srcUrl": "https://www.ginou.co.jp/qualifications/chozai-jimu.html"
+    "srcUrl": "https://www.ginou.co.jp/qualifications/chozai-jimu.html",
+    "applyMethod": "技能認定振興協会（JSMA）へ申し込み、在宅（紙）受験（毎月・第4土曜日の翌日曜日、問題郵送・返送）またはインターネット受験IBT（アカウント作成・試験購入後、申込から2週間以内に任意の日時で受験）を選択。",
+    "passRate": "公式合格実績（2026年6〜11月）で月別69.8〜82.9%（6月69.8%、7月79.9%、8月73.2%、9月81.4%、10月75.9%、11月82.9%）。協会FAQでは概数として「60%位」との案内もあり。",
+    "studyHours": 45,
+    "studyText": "一般的な学習目安として、未経験から独学で30〜60時間程度（1〜3か月）。公式推奨時間ではない。"
   },
   {
     "cat": "sonota",
@@ -5491,7 +5507,11 @@ var EXAMS = [
     "name": "サービス接遇検定",
     "search": "サービス接遇検定 実務技能検定協会 第69回",
     "srcLabel": "実務技能検定協会 公式受験要項",
-    "srcUrl": "https://jitsumu-ginou-kentei.jp/SV/guide"
+    "srcUrl": "https://jitsumu-ginou-kentei.jp/SV/guide",
+    "applyMethod": "ペーパー試験は実務技能検定協会公式サイト等から申込期間内に申し込む（回により個人受験・団体受験の対象が異なる）。2級・3級はCBT-Solutions経由のインターネット申込みで、全国のテストセンターで随時受験も可能。",
+    "passRate": "公益財団法人実務技能検定協会公表の第67回（2026年6月14日実施）：3級81.5%、2級74.1%、準1級83.5%、1級44.2%。回により変動する。",
+    "studyHours": 40,
+    "studyText": "一般的な学習目安として、2級・3級は30〜50時間程度、準1級・1級は50〜100時間以上。公式の受験案内には勉強時間の目安は示されていないため、級や接客経験により幅がある。"
   },
   {
     "id": "azure-az900",
@@ -5513,7 +5533,11 @@ var EXAMS = [
     "fee": "12,180円（税別・日本で受験する場合。2026年11月時点の確認情報、申込経路により異なる）",
     "detail": "クラウドの概念とAzureのコアサービス、管理・ガバナンスの基礎知識を証明するMicrosoftの入門認定です。",
     "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/azure-fundamentals/",
-    "srcLabel": "Microsoft Learn 公式ページ"
+    "srcLabel": "Microsoft Learn 公式ページ",
+    "applyMethod": "Microsoft LearnのAZ-900認定ページから個人のMicrosoftアカウントでサインインし、Pearson VUE経由でテストセンター受験またはオンライン受験の日時を予約して受験料を支払う。",
+    "passRate": "公式には非公表。Microsoftは合格率を公式に公開していない（合格スコアは1,000点満点中700点以上）。",
+    "studyHours": 30,
+    "studyText": "一般的な学習目安として20〜40時間程度。IT実務経験者では20〜30時間、クラウド未経験者では40時間前後かかる場合がある。Microsoft公式の勉強時間目安ではない。"
   },
   {
     "id": "comptia-security-plus",
@@ -5535,7 +5559,11 @@ var EXAMS = [
     "fee": "58,321円（税込・国内一般価格。2026年11月時点の確認情報）",
     "detail": "脅威・脆弱性への対応やネットワーク・クラウドの防御など、サイバーセキュリティの基礎スキルを証明するベンダー中立の国際認定です。",
     "srcUrl": "https://www.comptia.org/en/certifications/security/",
-    "srcLabel": "CompTIA 公式ページ"
+    "srcLabel": "CompTIA 公式ページ",
+    "applyMethod": "CompTIA Centralアカウントを作成・ログインし、Manage ExamsからPearson VUEへ進んで試験コード・言語・テストセンター受験またはOnVUEオンライン受験・日時を選択し、クレジットカードまたは試験バウチャーで支払って予約する。",
+    "passRate": "公式には非公表。CompTIAはSecurity+を含む認定資格の合格率を公式に公開していない（合格スコアは100〜900スケールで750）。",
+    "studyHours": 80,
+    "studyText": "一般的な学習目安として60〜100時間程度。セキュリティ実務経験者では50〜100時間程度、IT未経験者では150〜300時間以上かかる場合もある。CompTIA公式教材の推奨学習時間等を踏まえた一般目安であり、公式の合格保証時間ではない。"
   },
   {
     "id": "pmp",
@@ -5557,7 +5585,11 @@ var EXAMS = [
     "fee": "PMI会員405米ドル／非会員655米ドル（日本のアカウントでの表示。2026年12月時点の確認情報、地域により異なる）",
     "detail": "予測型・アジャイル型・ハイブリッド型を問わずプロジェクトを率いる能力を証明する、PMI認定の国際資格です。",
     "srcUrl": "https://www.pmi.org/certifications/project-management-pmp?https",
-    "srcLabel": "PMI 公式ページ"
+    "srcLabel": "PMI 公式ページ",
+    "applyMethod": "PMI公式サイトでMyPMIアカウントを作成し、学歴・プロジェクトマネジメント経験・35時間研修の修了内容をオンライン申請。PMIの審査（監査対象になる場合あり）承認後に受験料を支払い、テストセンターまたはオンライン試験の日時を予約する",
+    "passRate": "公式には非公表（PMIは合格率を公表していない）",
+    "studyHours": 125,
+    "studyText": "約100〜150時間（受験資格の35時間研修を含む）。PMI公式の勉強時間の目安はなく、研修・復習・問題演習から組み立てた民間解説の推計。経験や用語への慣れで増減する"
   },
   {
     "id": "itil4-foundation",
@@ -5579,7 +5611,11 @@ var EXAMS = [
     "fee": "US$690〜（PeopleCert公式ストアの教材込みバンドル価格・税込表示。2026年10月時点の確認情報、地域・バンドル内容により異なる）",
     "detail": "ITサービスマネジメントの共通言語であるITIL 4の基本概念・原則・プラクティスを証明する入門認定です。",
     "srcUrl": "https://www.peoplecert.org/jp/browse-certifications/it-governance-and-service-management/itil-1/itil-4-foundation-2565/",
-    "srcLabel": "PeopleCert 公式ページ"
+    "srcLabel": "PeopleCert 公式ページ",
+    "applyMethod": "PeopleCertアカウントを作成し、公式サイト等で受験バウチャーを購入してオンライン試験を予約するか、プロメトリックIDを作成してプロメトリックのサイトからテストセンター（CBT）の日時・会場を予約し受験料を支払う",
+    "passRate": "公式には非公表（PeopleCertは合格率を公表していない。合格基準は40問中26問正解＝65%）",
+    "studyHours": 25,
+    "studyText": "約15〜30時間（ITSM経験者は15〜20時間、未経験者は20〜30時間が目安）。PeopleCert公式の必須勉強時間はなく、民間学習ガイドの推奨時間"
   },
   {
     "id": "pm-ipa",
@@ -5601,7 +5637,11 @@ var EXAMS = [
     "fee": "7,500円（税込）",
     "detail": "システム開発プロジェクトの計画・実行・管理を担うプロジェクトマネージャを対象とした、IPAの高度試験（レベル4）です。",
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
-    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）"
+    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）",
+    "applyMethod": "IPAの試験申込サイトからインターネットで申し込み、受験料を支払う。2026年度後期からはCBT方式で、実施期間内に会場・日時を選んで受験する",
+    "passRate": "14.3%（令和7年度秋期・2025年度、IPA公式発表：受験者8,511人・合格者1,219人）",
+    "studyHours": 200,
+    "studyText": "約100〜300時間（応用情報の合格状況や論文に書けるプロジェクト経験の有無で変わる）。IPA公式の勉強時間の目安はなく、民間解説の推計で、IT基礎知識がある場合に200〜300時間とする解説もある"
   },
   {
     "id": "it-strategist",
@@ -11652,5 +11692,445 @@ var EXAMS = [
     "detail": "Google Cloudでスケーラブルかつ安全なクラウドネイティブアプリケーションを設計・構築・デプロイする力を認定する資格です。生成AI APIやAI開発ツールを活用した開発も対象に含まれます。",
     "srcUrl": "https://cloud.google.com/certification/cloud-developer/?hl=ja",
     "srcLabel": "Google Cloud公式"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "遠隔監視オンライン試験またはテストセンターで随時受験できます。",
+      "value": "随時申込"
+    },
+    "detail": "Google Cloudのネットワークインフラの設計・実装・管理を証明するProfessionalレベルの認定資格です。VPC、ルーティング、負荷分散、Cloud InterconnectやCloud VPNによるハイブリッド接続、ネットワークセキュリティなどが問われます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2時間・50〜60問の多肢選択式で、英語・日本語で受験できます。有効期間は2年間です。",
+      "value": "随時受験"
+    },
+    "fee": "200米ドル（税別）",
+    "id": "google-cloud-professional-cloud-network-engineer",
+    "name": "Google Cloud Professional Cloud Network Engineer",
+    "search": "ぐーぐるくらうど ぷろふぇっしょなる くらうど ねっとわーく えんじにあ gcp pcne",
+    "srcLabel": "Google Cloud公式 Professional Cloud Network Engineer認定資格",
+    "srcUrl": "https://cloud.google.com/learn/certification/cloud-network-engineer?hl=ja"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "Pearson VUEテストセンターまたはオンラインで随時受験できます。",
+      "value": "随時申込"
+    },
+    "detail": "ベンダーニュートラルなサーバー管理の国際認定資格です。データセンターやオンプレミス、ハイブリッド環境でのサーバーの設置・管理・セキュリティ・トラブルシューティングのスキルを証明します。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "サーバーハードウェア、管理、セキュリティと災害復旧、トラブルシューティングが出題範囲です。",
+      "value": "随時受験"
+    },
+    "fee": "US$399（申込時に要確認）",
+    "id": "comptia-server-plus",
+    "name": "CompTIA Server+（SK0-005）",
+    "search": "こんぷてぃあ さーばーぷらす server+ sk0-005",
+    "srcLabel": "CompTIA公式 Server+認定資格",
+    "srcUrl": "https://www.comptia.org/en/certifications/server/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "Oracle MyLearn等からオンラインで申し込んで受験します。",
+      "value": "随時申込"
+    },
+    "detail": "Oracle Cloud Infrastructure（OCI）を使ったインフラ設計の基礎知識を証明するAssociateレベルの認定資格です。IAM、ネットワーク、コンピュート、ストレージが主な出題分野で、2026年版からトレーニングと認定試験が無償になりました。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "日本語版は90分・50問・合格ライン68%です。",
+      "value": "随時受験"
+    },
+    "fee": "無償",
+    "id": "oci-architect-associate",
+    "name": "Oracle Cloud Infrastructure Architect Associate（1Z0-1072-26-JPN）",
+    "search": "おらくる くらうど いんふらすとらくちゃ あーきてくと あそしえいと oci",
+    "srcLabel": "Oracle日本公式 認定試験一覧",
+    "srcUrl": "https://www.oracle.com/jp/education/certification/certification-exam-list/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "Trailheadから随時申し込んで受験できます。",
+      "value": "随時申込"
+    },
+    "detail": "Salesforce Marketing Cloud Engagementでパーソナライズされたメール・モバイルメッセージングキャンペーンを構築・自動化・最適化するスキルを証明する認定資格です。セグメンテーションやアナリティクスを活用した顧客エンゲージメントが問われます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "旧Marketing Cloud Email Specialistから名称変更された認定資格です。",
+      "value": "随時受験"
+    },
+    "fee": "30,000円（税別）／再受験15,000円（税別）",
+    "id": "salesforce-marketing-cloud-engagement-specialist",
+    "name": "Salesforce認定Marketing Cloud Engagement Specialist（旧Email Specialist）",
+    "search": "せーるすふぉーす まーけてぃんぐくらうど えんげーじめんと すぺしゃりすと いーめーる",
+    "srcLabel": "Salesforce Trailhead公式 認定試験の料金",
+    "srcUrl": "https://trailhead.salesforce.com/help?article=Registration-Cost-for-an-Exam"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "公式トレーニング受講または実務経験等による受験資格の確認が必要です。",
+      "value": "随時申込"
+    },
+    "detail": "EC-Councilが提供する倫理的ハッキングの国際認定資格です。攻撃者の手法やツールを理解し、脆弱性の発見と対策に活かす知識が問われます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "4時間・125問の多肢選択式オンライン試験です。",
+      "value": "随時受験"
+    },
+    "fee": "US$950（オンライン）／US$1,199（Pearson VUE）※条件により別途費用・要確認",
+    "id": "certified-ethical-hacker-ceh",
+    "name": "Certified Ethical Hacker（CEH）",
+    "search": "さーてぃふぁいど えしかる はっかー ceh いーしーかうんしる",
+    "srcLabel": "EC-Council公式 CEH（日本向け）",
+    "srcUrl": "https://ethicalhacking.eccouncil.org/ethical-hacking-course-japan/"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-01-15T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "東京都（中央試験センター）申請期間は2027年1月4日〜1月15日。電子申請は最終日23時59分まで。会場の関係上、期間中でも受付を終了する場合あり。甲種は受験資格が必要。",
+      "value": "2027年1月15日"
+    },
+    "detail": "泡消火設備、パッケージ型消火設備、パッケージ型自動消火設備、特定駐車場用泡消火設備の工事・整備・点検ができる甲種消防設備士の資格。甲種は所定の学歴・資格・実務経験などの受験資格が必要。",
+    "exam": "2027-02-28",
+    "examBox": {
+      "label": "試験日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で実施。特類・甲種第2・3・5類の同日実施回。",
+      "value": "2027年2月28日"
+    },
+    "fee": "6,600円（甲種・非課税）",
+    "id": "shoubou-setsubi-kou2-tokyo",
+    "name": "消防設備士 甲種第2類（東京都・2027年2月28日実施）",
+    "search": "消防設備士 甲種第2類 甲2 泡消火設備 東京 中央試験センター",
+    "srcLabel": "消防試験研究センター 令和8年度 消防設備士試験案内〔東京試験〕",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/setubishiannai.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-01-15T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "東京都（中央試験センター）申請期間は2027年1月4日〜1月15日。電子申請は最終日23時59分まで。会場の関係上、期間中でも受付を終了する場合あり。甲種は受験資格が必要。",
+      "value": "2027年1月15日"
+    },
+    "detail": "不活性ガス消火設備、ハロゲン化物消火設備、粉末消火設備、パッケージ型消火設備・パッケージ型自動消火設備の工事・整備・点検ができる甲種消防設備士の資格。甲種は所定の受験資格が必要。",
+    "exam": "2027-02-28",
+    "examBox": {
+      "label": "試験日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で実施。特類・甲種第2・3・5類の同日実施回。",
+      "value": "2027年2月28日"
+    },
+    "fee": "6,600円（甲種・非課税）",
+    "id": "shoubou-setsubi-kou3-tokyo",
+    "name": "消防設備士 甲種第3類（東京都・2027年2月28日実施）",
+    "search": "消防設備士 甲種第3類 甲3 不活性ガス消火設備 ハロゲン化物 粉末 東京",
+    "srcLabel": "消防試験研究センター 令和8年度 消防設備士試験案内〔東京試験〕",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/setubishiannai.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-01-15T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "東京都（中央試験センター）申請期間は2027年1月4日〜1月15日。電子申請は最終日23時59分まで。会場の関係上、期間中でも受付を終了する場合あり。甲種は受験資格が必要。",
+      "value": "2027年1月15日"
+    },
+    "detail": "金属製避難はしご、救助袋、緩降機の工事・整備・点検ができる甲種消防設備士の資格。甲種は所定の学歴・資格・実務経験などの受験資格が必要。",
+    "exam": "2027-02-28",
+    "examBox": {
+      "label": "試験日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で実施。特類・甲種第2・3・5類の同日実施回。",
+      "value": "2027年2月28日"
+    },
+    "fee": "6,600円（甲種・非課税）",
+    "id": "shoubou-setsubi-kou5-tokyo",
+    "name": "消防設備士 甲種第5類（東京都・2027年2月28日実施）",
+    "search": "消防設備士 甲種第5類 甲5 避難はしご 救助袋 緩降機 東京",
+    "srcLabel": "消防試験研究センター 令和8年度 消防設備士試験案内〔東京試験〕",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/setubishiannai.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-01-15T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "東京都（中央試験センター）申請期間は2027年1月4日〜1月15日。電子申請は最終日23時59分まで。会場の関係上、期間中でも受付を終了する場合あり。",
+      "value": "2027年1月15日"
+    },
+    "detail": "酸化性固体（塩素酸塩類、過塩素酸塩類、無機過酸化物、亜塩素酸塩類等）の取扱作業と立会いができる乙種危険物取扱者の資格。乙種は受験資格不要で誰でも受験できる。",
+    "exam": "2027-02-27",
+    "examBox": {
+      "label": "試験日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で実施。乙種第1・2・3・5・6類の同日実施回。",
+      "value": "2027年2月27日"
+    },
+    "fee": "5,300円（乙種・非課税）",
+    "id": "kikenbutsu-otsu1-tokyo",
+    "name": "危険物取扱者 乙種第1類（東京都・2027年2月27日実施）",
+    "search": "危険物取扱者 乙種第1類 乙1 酸化性固体 東京 中央試験センター",
+    "srcLabel": "消防試験研究センター 令和8年度 危険物取扱者試験案内〔東京試験〕",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/kikenbutsuannai.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "次回（令和9年度）日程は未発表。前回令和8年度は電子申請2026年8月17日10時〜9月2日17時までだった。",
+      "value": "未発表（見込み・例年8月〜9月）"
+    },
+    "detail": "冷凍のための高圧ガス製造に必要な高度の保安管理技術と、通常の応用化学・機械工学の学識を問う経済産業大臣試験。法令・保安管理技術は択一式、学識は記述式。受験資格はなく誰でも受験できる。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "次回（令和9年度）日程は未発表。前回令和8年度は2026年11月8日に実施された。年1回実施。",
+      "value": "未発表（見込み・例年11月）"
+    },
+    "fee": "17,300円（電子申請・令和8年度実績、非課税）",
+    "id": "reito1",
+    "name": "第一種冷凍機械責任者（次回未発表・例年11月）",
+    "search": "第一種冷凍機械責任者 1種冷凍 高圧ガス製造保安責任者 大臣試験",
+    "srcLabel": "高圧ガス保安協会 令和8年度 高圧ガス製造保安責任者試験 受験案内書（電子申請用）",
+    "srcUrl": "https://www.khk.or.jp/Portals/0/khk/exam/2026/R8FY_exam_seizouhanbai_%20rev.pdf"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "全国一斉の申込締切はなく、都道府県知事の指定を受けた研修事業者が随時募集。開講日・締切・定員は実施機関ごとに異なるため、受講先の案内を確認",
+      "value": "随時（都道府県・指定研修事業者ごと）"
+    },
+    "detail": "視覚障害により移動に著しい困難を有する障害者等の外出時に同行し、移動に必要な情報提供（視覚的情報の支援、代筆・代読を含む）や移動の援助を行う同行援護の従業者を養成する研修です。一般課程28時間で基礎的な知識・技術を、応用課程6時間でサービス提供責任者としての知識・技術を習得します。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "一般課程28時間、応用課程6時間（神奈川県公式掲載）。課程を修了して同行援護従業者として従事する",
+      "value": "試験なし（研修修了型）"
+    },
+    "fee": "受講料は研修事業者・コースにより異なる（要確認）",
+    "id": "doukou-engo-juugyousha-yousei-kenshu",
+    "name": "同行援護従業者養成研修（一般課程・応用課程）",
+    "search": "同行援護従業者養成研修 どうこうえんご 視覚障害 外出支援 ガイドヘルパー",
+    "srcLabel": "神奈川県公式（居宅介護従業者等の養成研修事業について）",
+    "srcUrl": "https://www.pref.kanagawa.jp/docs/n7j/cnt/f3954/index.html"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "全国一斉の申込締切はなく、都道府県知事の指定を受けた研修事業者が随時募集。開講日・締切・定員は実施機関ごとに異なるため、受講先の案内を確認",
+      "value": "随時（都道府県・指定研修事業者ごと）"
+    },
+    "detail": "知的障害又は精神障害により行動上著しい困難を有し常時介護を要する障害者等について、特性の理解や評価、支援シートの作成、居宅内や外出時における危険を伴う行動を予防・回避するために必要な援護等に関する知識及び技術を習得する24時間の研修です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "研修時間は24時間（神奈川県公式掲載）。課程修了に加え、従業者要件として実務経験等が別途求められる場合があるため、勤務先・自治体で確認",
+      "value": "試験なし（研修修了型）"
+    },
+    "fee": "受講料は研修事業者・コースにより異なる（要確認）",
+    "id": "koudou-engo-juugyousha-yousei-kenshu",
+    "name": "行動援護従業者養成研修",
+    "search": "行動援護従業者養成研修 こうどうえんご 強度行動障害 外出支援",
+    "srcLabel": "神奈川県公式（居宅介護従業者等の養成研修事業について）",
+    "srcUrl": "https://www.pref.kanagawa.jp/docs/n7j/cnt/f3954/index.html"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "全国一斉の申込締切はなく、都道府県又は登録研修機関が随時実施。開講日・締切は研修機関ごとに異なるため、受講先の案内を確認",
+      "value": "随時（都道府県・登録研修機関ごと）"
+    },
+    "detail": "介護職員等が喀痰吸引や経管栄養などの特定行為を行うために必要な研修で、実施できる行為に応じて第一号・第二号・第三号研修に区分されます。第一号は不特定多数の利用者に対する5種類すべての行為、第二号はそのうち実地研修を修了した行為、第三号は特定の利用者に対する行為が対象です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "第一号・第二号研修は講義50時間＋演習＋実地研修、第三号研修は講義8時間＋演習1時間＋実地研修（新潟県公式掲載）",
+      "value": "試験なし（研修修了型）"
+    },
+    "fee": "受講料は研修機関・研修区分により異なる（要確認）",
+    "id": "kakutan-kyuuin-tou-kenshu",
+    "name": "喀痰吸引等研修（第一号・第二号・第三号研修）",
+    "search": "喀痰吸引等研修 かくたんきゅういん たん吸引 経管栄養 介護職員",
+    "srcLabel": "新潟県公式（喀痰吸引等研修の種類について）",
+    "srcUrl": "https://www.pref.niigata.lg.jp/sec/kourei/kakutan-kenshu-syurui.html"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "全国一斉の申込締切はなく、都道府県・指定都市等の実施主体ごとに募集。対象は原則として認知症介護基礎研修修了者等で概ね実務経験2年程度の者（厚生労働省通知）",
+      "value": "自治体・実施主体ごとに随時"
+    },
+    "detail": "認知症についての理解のもと本人主体の介護を行い、生活の質の向上を図るとともに行動・心理症状（BPSD）を予防できるよう、認知症介護の理念・知識・技術を修得する研修です。対象は原則として認知症介護基礎研修を修了した者等で、身体介護に関する基本的知識・技術を修得し、概ね実務経験2年程度の者とされています。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "講義・演習24時間＋実習（課題設定・職場実習4週間・実習のまとめ）。全カリキュラム受講し適当と認められた者に修了証書を交付（厚生労働省通知）",
+      "value": "試験なし（研修修了型）"
+    },
+    "fee": "受講料は実施主体により異なる（要確認）",
+    "id": "ninchishou-kaigo-jissensha-kenshu",
+    "name": "認知症介護実践者研修",
+    "search": "認知症介護実践者研修 にんちしょうかいごじっせんしゃ 認知症ケア BPSD",
+    "srcLabel": "厚生労働省（認知症介護実践者等養成事業の円滑な運営について）",
+    "srcUrl": "https://www.mhlw.go.jp/content/12300000/001228051.pdf"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "全国一斉の申込締切はなく、実施主体は都道府県又は都道府県知事の指定した研修事業者。開講日・締切は実施機関ごとに異なるため、受講先の案内を確認",
+      "value": "随時（都道府県・指定研修事業者ごと）"
+    },
+    "detail": "自傷・他害など危険を伴う行動を頻回に示す強度行動障害を有する者に対し、適切な支援を行う職員を育成する基礎研修と、適切な支援計画を作成できる職員を育成する実践研修からなる研修です。対象は原則として障害福祉サービス事業所等で知的障害・精神障害のある児者を支援する業務に従事している者や今後従事予定の者等です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "基礎研修12時間（講義6.5時間・演習5.5時間）、実践研修12時間（講義3.5時間・演習8.5時間）。修了者に修了証書を交付（厚生労働省運営要領）",
+      "value": "試験なし（研修修了型）"
+    },
+    "fee": "受講料等は実施機関により異なる（要確認）",
+    "id": "kyoudo-koudou-shougai-shiensha-yousei-kenshu",
+    "name": "強度行動障害支援者養成研修（基礎研修・実践研修）",
+    "search": "強度行動障害支援者養成研修 きょうどこうどうしょうがい 基礎研修 実践研修",
+    "srcLabel": "厚生労働省（強度行動障害支援者養成研修事業の実施について・運営要領）",
+    "srcUrl": "https://www.mhlw.go.jp/content/001270358.pdf"
+  },
+  {
+    "cat": "komuin",
+    "deadline": "2027-03-01T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "インターネット申込2027年2月1日〜3月1日。締切時刻は受験案内で要確認。2027年度は例年より前倒し",
+      "value": "2027年3月1日まで"
+    },
+    "detail": "人事院が実施する専門職試験（大卒程度）で、合格者は厚生労働省検疫所で輸入食品の監視等に従事します。2027年度は申込・第1次試験とも例年より前倒しされています。",
+    "exam": "2027-04-25",
+    "examBox": {
+      "label": "試験日",
+      "note": "第1次合格発表2027年5月26日、最終合格発表2027年7月1日予定",
+      "value": "2027年4月25日（第1次試験）"
+    },
+    "fee": "要確認（2027年度受験案内は準備中）",
+    "id": "shokuhin-eisei-kanshiin-2027",
+    "name": "食品衛生監視員採用試験 2027年度",
+    "search": "食品衛生監視員 しょくひんえいせいかんしいん 採用試験 検疫所 専門職 2027年度",
+    "srcLabel": "人事院 2027年専門職試験（大卒程度）の日程",
+    "srcUrl": "https://www.jinji.go.jp/content/000019465.pdf"
+  },
+  {
+    "cat": "komuin",
+    "deadline": "2027-03-01T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "インターネット申込2027年2月1日〜3月1日。締切時刻は受験案内で要確認。2027年度は例年より前倒し",
+      "value": "2027年3月1日まで"
+    },
+    "detail": "法務省専門職員（人間科学）採用試験の法務教官区分で、少年院・刑事施設等で被収容者の改善更生・社会復帰を支援する専門職を採用します。2027年度は申込・第1次試験とも例年より前倒しされています。",
+    "exam": "2027-04-25",
+    "examBox": {
+      "label": "試験日",
+      "note": "第1次合格発表2027年5月18日、最終合格発表2027年7月1日予定",
+      "value": "2027年4月25日（第1次試験）"
+    },
+    "fee": "要確認（2027年度受験案内で要確認）",
+    "id": "houmu-kyokan-2027",
+    "name": "法務省専門職員（人間科学）採用試験 法務教官区分 2027年度",
+    "search": "法務教官 ほうむきょうかん 法務省専門職員 人間科学 採用試験 2027年度",
+    "srcLabel": "人事院 2027年専門職試験（大卒程度）の日程",
+    "srcUrl": "https://www.jinji.go.jp/content/000019465.pdf"
+  },
+  {
+    "cat": "komuin",
+    "deadline": "2027-04-05T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込受付2027年3月12日午前10時〜4月5日。締切時刻は受験案内で要確認",
+      "value": "2027年4月5日まで"
+    },
+    "detail": "最高裁判所が人事院とは別に実施する総合職試験で、家庭裁判所調査官補（院卒者区分・大卒程度区分）を採用します。令和9年度日程が裁判所公式サイトに掲載されています。",
+    "exam": "2027-05-08",
+    "examBox": {
+      "label": "試験日",
+      "note": "第2次筆記2027年6月5日、人物試験6月7日〜6月18日、最終合格発表7月7日予定",
+      "value": "2027年5月8日（第1次試験）"
+    },
+    "fee": "公式受験案内で要確認",
+    "id": "katei-saibansho-chosakan-ho-2027",
+    "name": "家庭裁判所調査官補（裁判所職員採用総合職試験）令和9年度",
+    "search": "家庭裁判所調査官補 かていさいばんしょちょうさかんほ 裁判所職員 総合職 令和9年度",
+    "srcLabel": "裁判所 採用試験情報（令和9年度日程）",
+    "srcUrl": "https://www.courts.go.jp/saiyo/sikenjoho/siken/index.html"
+  },
+  {
+    "cat": "komuin",
+    "deadline": "2027-02-26T17:00:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "インターネット申込2027年2月1日10:00〜2月26日17:00［受信有効］",
+      "value": "2027年2月26日17:00まで"
+    },
+    "detail": "防衛省独自の採用試験（大学卒業程度）で、2027年度の試験区分は英語・ロシア語・中国語・朝鮮語・アラビア語です。語学力を生かして防衛行政・情報収集分析等に従事します。例年とスケジュールが異なるため受験案内の確認が必要です。",
+    "exam": "2027-04-25",
+    "examBox": {
+      "label": "試験日",
+      "note": "第2次試験は東京都6月19日・大阪市6月21日、最終合格発表2027年7月1日",
+      "value": "2027年4月25日（第1次試験）"
+    },
+    "fee": "公式受験案内で要確認",
+    "id": "boeisho-senmon-shokuin-2027",
+    "name": "防衛省専門職員採用試験 2027年度",
+    "search": "防衛省専門職員 ぼうえいしょうせんもんしょくいん 採用試験 語学 2027年度",
+    "srcLabel": "防衛省 2027年度防衛省専門職員採用試験 受験案内",
+    "srcUrl": "https://www.mod.go.jp/j/saiyou/ippan_senmon/pdf/se_shiken_2027.txt"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "次回未発表。前回第29回は個人申込2026年8月17日〜10月19日",
+      "value": "未発表（見込み・例年）"
+    },
+    "detail": "京都商工会議所が主催し、京都の歴史・文化・観光に関する知識を問う検定です。1級の受験は2級合格者に限られます。次回日程は未発表のため、公式サイトで確認してください。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "次回未発表。前回第29回は2026年12月13日実施（京都・東京会場）",
+      "value": "未発表（見込み・例年）"
+    },
+    "fee": "3級3,850円・2級4,950円・1級7,700円（個人受験料・税込、第29回実績）",
+    "id": "kyoto-kanko-bunka-kentei",
+    "name": "京都・観光文化検定試験（京都検定）次回未発表",
+    "search": "京都観光文化検定 きょうとかんこうぶんかけんてい 京都検定 京都商工会議所",
+    "srcLabel": "京都・観光文化検定試験公式サイト 第29回実施要項",
+    "srcUrl": "https://www.kyotokentei.ne.jp/exam/winter.html"
   }
 ];
