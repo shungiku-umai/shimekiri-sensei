@@ -5663,7 +5663,13 @@ var EXAMS = [
     "fee": "7,500円（税込・令和8年度の受験手数料）",
     "detail": "経営戦略に基づくIT戦略の策定・推進を担う人材を対象とした、IPAの高度試験（レベル4）です。",
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
-    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）"
+    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）",
+    "applyMethod": "IPA公式サイトからインターネット申込みのみ（申込期間内に受験者マイページ等から申込み、受験手数料を支払う）。現行区分は2026年度前期で終了し、次回日程は未発表のため、申込前にIPA公式で最新情報を確認",
+    "passRate": "15.0%（令和7年度春期、受験者5,586人・合格者836人）",
+    "salaryNote": "資格保有者の平均ではなく、厚生労働省job tagのITコンサルタント等を含む広い職業区分の平均（令和7年賃金構造基本統計調査ベース、平均年齢38.3歳）。ITストラテジスト単独の数値ではない",
+    "salaryText": "約889万円",
+    "studyHours": 225,
+    "studyText": "約150〜300時間"
   },
   {
     "id": "system-architect",
@@ -5685,7 +5691,13 @@ var EXAMS = [
     "fee": "7,500円（税込・令和8年度の受験手数料）",
     "detail": "要件定義からシステムのアーキテクチャ設計までを主導する人材を対象とした、IPAの高度試験（レベル4）です。",
     "srcUrl": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
-    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）"
+    "srcLabel": "IPA 公式ページ（令和8年度 申込受付期間・試験実施期間）",
+    "applyMethod": "IPA公式サイトからインターネット申込みのみ（申込期間内に受験者マイページ等から申込み、受験手数料を支払う）。現行区分は2026年度前期で終了し、次回日程は未発表のため、申込前にIPA公式で最新情報を確認",
+    "passRate": "15.5%（令和7年度春期、受験者3,963人・合格者616人）",
+    "salaryNote": "資格保有者の平均ではなく、JAC Recruitment取扱求人におけるシステムアーキテクト職の平均想定年収（2025年12月時点の求人データ）。転職求人の提示額であり実支給額ではない",
+    "salaryText": "約863万円",
+    "studyHours": 150,
+    "studyText": "約100〜200時間"
   },
   {
     "id": "salesforce-admin",
@@ -5707,7 +5719,11 @@ var EXAMS = [
     "fee": "30,000円（税別・日本居住者は円払い。再受験は15,000円・税別）",
     "detail": "Salesforce組織のユーザー・データ・アプリの管理とセキュリティ確保を行う管理者のスキルを証明する認定です。",
     "srcUrl": "https://trailheadacademy.salesforce.com/certificate/exam-platform-admin---Plat-Admn-201",
-    "srcLabel": "Salesforce Trailhead Academy 公式ページ"
+    "srcLabel": "Salesforce Trailhead Academy 公式ページ",
+    "applyMethod": "Trailhead Academyにログインして対象試験を選択し、Pearson VUEでオンライン監視試験またはテストセンター受験の日時を選んで支払い・予約する",
+    "passRate": "公式公表なし（Salesforceは合格率を公表していない）",
+    "studyHours": 90,
+    "studyText": "約60〜120時間"
   },
   {
     "id": "cka",
@@ -5729,7 +5745,11 @@ var EXAMS = [
     "fee": "445米ドル（税別扱い、地域の税が加算される場合あり）",
     "detail": "Kubernetesクラスタの構築・構成・管理とトラブルシューティングの実務能力を証明する、CNCFとLinux Foundationの認定です。",
     "srcUrl": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
-    "srcLabel": "Linux Foundation 公式ページ"
+    "srcLabel": "Linux Foundation 公式ページ",
+    "applyMethod": "Linux Foundation公式サイトでCKA試験を購入し、My PortalからPSIのオンライン監視試験の日時を予約する（購入から12か月以内に受験）",
+    "passRate": "公式公表なし（CNCF／Linux Foundationは合格率を公表していない。合格ラインは66%）",
+    "studyHours": 90,
+    "studyText": "約60〜120時間"
   },
   {
     "id": "terraform-associate",
@@ -5751,7 +5771,11 @@ var EXAMS = [
     "fee": "70.50米ドル（税別、地域の税・手数料が加算される場合あり。再受験は含まれない）",
     "detail": "Infrastructure as CodeツールTerraformの基礎知識と、構成の読み書き・状態管理などの基本スキルを証明する入門認定です。",
     "srcUrl": "https://docs.hashicorp.com/certifications",
-    "srcLabel": "HashiCorp Developer 公式ページ"
+    "srcLabel": "HashiCorp Developer 公式ページ",
+    "applyMethod": "HashiCorp公式の認定ページからTerraform Associateを選択して登録・支払いし、オンライン監視試験の日時を予約して受験する",
+    "passRate": "公式公表なし（HashiCorpは合格率を公表していない）",
+    "studyHours": 60,
+    "studyText": "約40〜80時間"
   },
   {
     "id": "qc2",
@@ -5773,7 +5797,13 @@ var EXAMS = [
     "fee": "7,150円（税込・個人申込）",
     "detail": "品質管理の手法と実践に関する知識を問う検定で、2級は職場で品質改善を主導する層を対象としています。",
     "srcUrl": "https://webdesk.jsa.or.jp/common/W10K0500/index/qc/qc_next_kentei/",
-    "srcLabel": "日本規格協会 QC検定"
+    "srcLabel": "日本規格協会 QC検定",
+    "applyMethod": "日本規格協会QC検定公式サイトから個人申込（インターネット）。団体申込もあり。受検料はクレジットカード・コンビニ決済等で支払い",
+    "passRate": "2級：第42回（2026年9月）31.36%（受検者7,258人・合格者2,276人）。第41回（2026年3月）は27.15%、第40回（2025年9月）は31.33%",
+    "salaryNote": "QC検定2級取得者だけの公式年収統計はなし。上記は品質管理担当者という職種の目安で、業界・役職・経験で大きく変動。検査員300〜350万円、係長・課長450〜550万円という整理もある",
+    "salaryText": "品質管理担当者で年収350〜450万円程度",
+    "studyHours": 100,
+    "studyText": "約80〜120時間（初学者は100〜150時間程度）"
   },
   {
     "id": "kojin-joho-hogoshi",
@@ -5795,7 +5825,11 @@ var EXAMS = [
     "fee": "14,300円（税込・一般、公開会場）",
     "detail": "個人情報保護に関する法令や安全管理措置などの知識を認定する試験です。CBT受験は1,500円、オンラインIBT受験は3,000円の追加費用がかかります。",
     "srcUrl": "https://www.joho-gakushu.or.jp/piip/",
-    "srcLabel": "個人情報保護士認定試験 公式"
+    "srcLabel": "個人情報保護士認定試験 公式",
+    "applyMethod": "全日本情報学習振興協会公式サイトから申込。受験方式は公開会場（マークシート）・CBT（テストセンター）・オンラインIBT（自宅等）から選択",
+    "passRate": "過去の平均合格率41.5%（全日本情報学習振興協会公式公表）。回ごとの受験者数・合格率の表は公式ページに公表なし",
+    "studyHours": 50,
+    "studyText": "約30〜100時間（公式目安なし。合格者の多くは10〜50時間という講座会社紹介がある一方、テキスト1周＋過去問題集2周では約100時間の計画例もある）"
   },
   {
     "id": "hangul-kentei",
@@ -5817,7 +5851,11 @@ var EXAMS = [
     "fee": "5級4,300円〜1級11,000円（税込・単願）",
     "detail": "日本語母語話者向けに韓国語の理解・表現力を級別に測る検定です。",
     "srcUrl": "https://hangul.or.jp/",
-    "srcLabel": "ハングル能力検定協会"
+    "srcLabel": "ハングル能力検定協会",
+    "applyMethod": "ハングル能力検定協会公式サイトからオンライン申込、または願書による郵送申込。オンライン試験（入門級・IBT5級）は協会サイトからのみ申込",
+    "passRate": "代表級・3級：第66回（2026年秋）63.3%。同回は5級79.3%、4級74.7%、準2級54.6%、2級26.7%、1級1次22.8%。なお第65回（2026年春）3級は43.6%で回により大きく変動",
+    "studyHours": 300,
+    "studyText": "約200〜400時間（代表級・3級をゼロから目指す場合の目安。5級約50〜100時間、4級約100〜200時間、2級約400〜700時間）"
   },
   {
     "id": "jlpt",
@@ -5839,7 +5877,11 @@ var EXAMS = [
     "fee": "7,500円（2026年第2回・国内受験、税込。次回分は未発表）",
     "detail": "日本語を母語としない人の日本語能力をN1〜N5の5段階で測定する試験です。",
     "srcUrl": "https://info.jees-jlpt.jp/info/2026-2jisshiannnai.html",
-    "srcLabel": "JEES JLPT公式"
+    "srcLabel": "JEES JLPT公式",
+    "applyMethod": "日本国内はMyJLPT（日本国際教育支援協会）からインターネット申込のみ。1回につき1レベルのみ受験可。受験料7,500円をクレジットカード・Pay-easy・コンビニ等で支払い",
+    "passRate": "代表レベル・N2：2025年12月33.0%（日本・海外合計）。同回N1 29.8%、N3 31.2%、N4 34.6%、N5 50.2%。2024年12月はN2 33.1%、N1 28.7%",
+    "studyHours": 800,
+    "studyText": "約600〜1,000時間（代表レベル・N2をゼロから目指す累計目安。母語・漢字知識・学習環境で大きく変動し、1,000〜1,700時間とする計画例もある）"
   },
   {
     "id": "nail-kentei",
@@ -5861,7 +5903,13 @@ var EXAMS = [
     "fee": "3級6,820円・2級9,900円（税込、2027年冬期。別途システム手数料）",
     "detail": "ネイルケアやカラーリングなどの実技と筆記で、ネイリストとしての技能と知識を審査する検定です。",
     "srcUrl": "https://www.nail-kentei.or.jp/guide/#guide_cont_3",
-    "srcLabel": "日本ネイリスト検定試験センター"
+    "srcLabel": "日本ネイリスト検定試験センター",
+    "applyMethod": "JNEC公式サイトからインターネット申込のみ。3級は義務教育修了者、2級は3級取得者、1級は2級取得者が受験可で、申込時に下位級の合格認定番号を入力",
+    "passRate": "代表級・2級：2025年秋期までの累計43.94%。同累計で3級85.46%、1級39.98%。単回では2025年春期2級55.4%、3級90.9%、1級52.5%など累計より高い回もある",
+    "salaryNote": "厚生労働省job tag「ネイリスト」全国平均353.9万円（令和7年賃金構造基本統計調査の加工値、エステティシャン等を含む区分）。JNEC級別の年収統計ではない。雇用形態・歩合・指名・開業有無で変動",
+    "salaryText": "ネイリスト平均年収約354万円",
+    "studyHours": 200,
+    "studyText": "約150〜250時間（代表級・2級まで。3級60〜100時間＋2級でさらに150時間以上の反復練習が目安。公式の必要時間公表なし）"
   },
   {
     "id": "seiri-shuno2",
@@ -12132,5 +12180,445 @@ var EXAMS = [
     "search": "京都観光文化検定 きょうとかんこうぶんかけんてい 京都検定 京都商工会議所",
     "srcLabel": "京都・観光文化検定試験公式サイト 第29回実施要項",
     "srcUrl": "https://www.kyotokentei.ne.jp/exam/winter.html"
+  },
+  {
+    "id": "microsoft-md-102",
+    "cat": "it",
+    "name": "Microsoft 365 Certified: Endpoint Administrator Associate（MD-102）",
+    "search": "MD-102 エンドポイントアドミニストレーター Intune マイクロソフト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "165米ドル（受験国・地域により異なる）",
+    "detail": "Microsoft Intune等でWindowsやモバイル端末の展開・構成・保護を行うエンドポイント管理者のAssociate認定です。Entra IDやWindows Autopilot、Defender for Endpointの活用も問われます。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "github-actions-gh-200",
+    "cat": "it",
+    "name": "GitHub Actions Certification（GH-200）",
+    "search": "GH-200 GitHub Actions ギットハブ アクションズ CI CD",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "99米ドル（受験国・地域により異なる）",
+    "detail": "GitHub Actionsのワークフロー作成・管理やランナー運用、セキュリティを認定する資格です。CI/CD自動化を組織規模で運用するスキルが問われます。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/",
+    "srcLabel": "Microsoft Learn公式 GitHub Actions"
+  },
+  {
+    "id": "hashicorp-vault-associate",
+    "cat": "it",
+    "name": "HashiCorp Certified: Vault Associate（003）",
+    "search": "Vault Associate ハシコープ ボルト シークレット管理",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "オンライン監督試験で随時受験可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "オンライン監督試験で随時受験可"
+    },
+    "fee": "70.50米ドル（税・手数料別）",
+    "detail": "HashiCorp Vaultの認証、ポリシー、トークン、シークレットエンジン等の基礎知識を認定します。クラウド環境のシークレット管理・データ保護を担うエンジニア向けです。",
+    "srcUrl": "https://developer.hashicorp.com/vault/tutorials/associate-cert-003/associate-study-003",
+    "srcLabel": "HashiCorp Developer公式"
+  },
+  {
+    "id": "salesforce-agentforce-sales-consultant",
+    "cat": "it",
+    "name": "Salesforce認定 Agentforce Salesコンサルタント（旧Sales Cloudコンサルタント）",
+    "search": "Salesforce Sales Cloud コンサルタント Agentforce セールスフォース",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "30,000円（税抜、再受験15,000円・税抜）",
+    "detail": "営業プロセスに沿ったSalesforceソリューションの設計・導入を認定するコンサルタント資格です。2026年7月24日にSales Cloudコンサルタントから名称変更され、前提資格は認定Platformアドミニストレーターです。",
+    "srcUrl": "https://help.salesforce.com/s/articleView?id=005298929&type=1",
+    "srcLabel": "Salesforce Help公式 認定資格概要"
+  },
+  {
+    "id": "servicenow-cad",
+    "cat": "it",
+    "name": "ServiceNow Certified Application Developer（CAD）",
+    "search": "ServiceNow CAD Certified Application Developer サービスナウ アプリ開発",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "300米ドル",
+    "detail": "ServiceNowプラットフォーム上でのアプリケーション設計・開発・展開スキルを認定します。スクリプティング、UI、アクセス制御、自動化、外部データ連携などが問われます。",
+    "srcUrl": "https://learning.servicenow.com/lxp/en/credentials/certified-application-developer-mainline-exam-blueprint?id=kb_article_view&sysparm_article=KB0011498",
+    "srcLabel": "ServiceNow University公式 CADブループリント"
+  },
+  {
+    "id": "comptia-project-plus",
+    "cat": "it",
+    "name": "CompTIA Project+（PK0-005）",
+    "search": "CompTIA Project+ PK0-005 プロジェクトプラス プロジェクトマネジメント",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "399米ドル（米国価格、バウチャー）",
+    "detail": "ITプロジェクトの計画・実行・管理に関する基礎を認定するベンダーニュートラル資格です。アジャイルを含むプロジェクトライフサイクルやコスト・スケジュール管理が問われ、日本語でも受験できます。",
+    "srcUrl": "https://www.comptia.org/en-em/certifications/project/",
+    "srcLabel": "CompTIA公式 Project+"
+  },
+  {
+    "id": "prince2-foundation",
+    "cat": "it",
+    "name": "PRINCE2 Project Management Foundation（Version 7）",
+    "search": "PRINCE2 Foundation プリンス2 プロジェクトマネジメント PeopleCert",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "PeopleCertで随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "PeopleCertで随時申込可"
+    },
+    "fee": "701米ドル（米国価格、公式eBook等を含むExamバンドル・VAT込）",
+    "detail": "プロジェクトマネジメント手法PRINCE2の原則・プラクティス・プロセスの基礎を認定する入門資格です。60問・60分、合格ライン60%で、日本語でも受験できます。",
+    "srcUrl": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579",
+    "srcLabel": "PeopleCert公式 PRINCE2 Foundation"
+  },
+  {
+    "id": "psm-ii",
+    "cat": "it",
+    "name": "Professional Scrum Master II（PSM II）",
+    "search": "PSM II Professional Scrum Master スクラムマスター Scrum.org",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "オンラインで随時受験可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "オンラインで随時受験可"
+    },
+    "fee": "250米ドル（1回あたり、税別途）",
+    "detail": "スクラムマスターとしての高度な理解と、複雑な問題へのスクラム適用力を認定する上級資格です。30問・90分、合格ライン85%で、認定は生涯有効です。",
+    "srcUrl": "https://www.scrum.org/node/63587",
+    "srcLabel": "Scrum.org公式 PSM II"
+  },
+  {
+    "id": "ccnp-security",
+    "cat": "it",
+    "name": "CCNP Security（Cisco Certified Network Professional Security）",
+    "search": "CCNP Security SCOR 350-701 シスコ セキュリティ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "コア試験350-701 SCOR 400米ドル＋コンセントレーション試験300米ドル（計700米ドル）",
+    "detail": "Ciscoのプロフェッショナルレベル・セキュリティ認定で、コア試験SCORとコンセントレーション試験1科目の合格が必要です。ネットワーク・クラウド・エンドポイント等のセキュリティ技術の実装・運用が問われます。",
+    "srcUrl": "https://www.Cisco.com/site/us/en/learn/training-certifications/exams/scor.html",
+    "srcLabel": "Cisco公式 350-701 SCOR"
+  },
+  {
+    "id": "oracle-java-bronze-se",
+    "cat": "it",
+    "name": "Oracle Certified Java Programmer, Bronze SE",
+    "search": "Java Bronze SE 1Z0-818-JPN オラクル ジャバ ブロンズ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "オラクル配信・随時申込可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "オラクル配信・随時申込可"
+    },
+    "fee": "14,725円（税抜、Oracle Foundations Exam Subscription）",
+    "detail": "Javaの基本文法とオブジェクト指向プログラミングの基礎知識を証明する入門資格です。試験はJava SE Bronze（1Z0-818-JPN）で、2026年12月1日からオラクル配信となっています。",
+    "srcUrl": "https://www.oracle.com/jp/education/certification/javase-25-certification/",
+    "srcLabel": "Oracle公式 Java SE認定資格"
+  },
+  {
+    "id": "shoubou-setsubi-otsu1-tokyo",
+    "cat": "gijutsu",
+    "name": "消防設備士 乙種第1類（東京都）（見込み）",
+    "search": "消防設備士 乙種第1類 乙1 屋内消火栓 スプリンクラー 東京都 しょうぼうせつびし",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（見込み・例年）",
+      "note": "次回日程は未発表。東京都（令和8年度）の乙種第1・2・3・5類は2026年5月31日試験分が4月6日〜4月17日、10月12日試験分が8月17日〜8月28日に申請受付され、いずれも終了。次年度の日程発表を確認してください。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（見込み・例年）",
+      "note": "次回試験日は未発表。東京都（令和8年度）の乙種第1・2・3・5類は2026年5月31日と10月12日に実施されました（中央試験センター）。"
+    },
+    "fee": "4,400円（乙種・消費税非課税）",
+    "detail": "屋内消火栓設備、スプリンクラー設備、水噴霧消火設備、屋外消火栓設備などの整備・点検ができる国家資格です。乙種は受験資格がなく誰でも受験でき、筆記30問と実技（鑑別等）5問の合計1時間45分で実施されます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/setubishiannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 消防設備士試験案内〔東京試験〕」"
+  },
+  {
+    "id": "shoubou-setsubi-otsu2-tokyo",
+    "cat": "gijutsu",
+    "name": "消防設備士 乙種第2類（東京都）（見込み）",
+    "search": "消防設備士 乙種第2類 乙2 泡消火設備 東京都 しょうぼうせつびし",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（見込み・例年）",
+      "note": "次回日程は未発表。東京都（令和8年度）の乙種第1・2・3・5類は2026年5月31日試験分が4月6日〜4月17日、10月12日試験分が8月17日〜8月28日に申請受付され、いずれも終了。次年度の日程発表を確認してください。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（見込み・例年）",
+      "note": "次回試験日は未発表。東京都（令和8年度）の乙種第1・2・3・5類は2026年5月31日と10月12日に実施されました（中央試験センター）。"
+    },
+    "fee": "4,400円（乙種・消費税非課税）",
+    "detail": "泡消火設備などの整備・点検ができる国家資格です。乙種は受験資格がなく誰でも受験でき、筆記30問と実技（鑑別等）5問の合計1時間45分で実施されます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/setubishiannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 消防設備士試験案内〔東京試験〕」"
+  },
+  {
+    "id": "shoubou-setsubi-otsu3-tokyo",
+    "cat": "gijutsu",
+    "name": "消防設備士 乙種第3類（東京都）（見込み）",
+    "search": "消防設備士 乙種第3類 乙3 不活性ガス ハロゲン化物 粉末消火 東京都 しょうぼうせつびし",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（見込み・例年）",
+      "note": "次回日程は未発表。東京都（令和8年度）の乙種第1・2・3・5類は2026年5月31日試験分が4月6日〜4月17日、10月12日試験分が8月17日〜8月28日に申請受付され、いずれも終了。次年度の日程発表を確認してください。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（見込み・例年）",
+      "note": "次回試験日は未発表。東京都（令和8年度）の乙種第1・2・3・5類は2026年5月31日と10月12日に実施されました（中央試験センター）。"
+    },
+    "fee": "4,400円（乙種・消費税非課税）",
+    "detail": "不活性ガス消火設備、ハロゲン化物消火設備、粉末消火設備などの整備・点検ができる国家資格です。乙種は受験資格がなく誰でも受験でき、筆記30問と実技（鑑別等）5問の合計1時間45分で実施されます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/setubishiannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 消防設備士試験案内〔東京試験〕」"
+  },
+  {
+    "id": "shoubou-setsubi-otsu5-tokyo",
+    "cat": "gijutsu",
+    "name": "消防設備士 乙種第5類（東京都）（見込み）",
+    "search": "消防設備士 乙種第5類 乙5 避難はしご 救助袋 緩降機 東京都 しょうぼうせつびし",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "未発表（見込み・例年）",
+      "note": "次回日程は未発表。東京都（令和8年度）の乙種第1・2・3・5類は2026年5月31日試験分が4月6日〜4月17日、10月12日試験分が8月17日〜8月28日に申請受付され、いずれも終了。次年度の日程発表を確認してください。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "未発表（見込み・例年）",
+      "note": "次回試験日は未発表。東京都（令和8年度）の乙種第1・2・3・5類は2026年5月31日と10月12日に実施されました（中央試験センター）。"
+    },
+    "fee": "4,400円（乙種・消費税非課税）",
+    "detail": "金属製避難はしご、救助袋、緩降機の整備・点検ができる国家資格です。乙種は受験資格がなく誰でも受験でき、筆記30問と実技（鑑別等）5問の合計1時間45分で実施されます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/setubishiannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 消防設備士試験案内〔東京試験〕」"
+  },
+  {
+    "id": "shoubou-setsubi-otsu7-tokyo",
+    "cat": "gijutsu",
+    "name": "消防設備士 乙種第7類（東京都・2027年1月16日実施）",
+    "search": "消防設備士 乙種第7類 乙7 漏電火災警報器 東京都 しょうぼうせつびし",
+    "deadline": "2026-12-04T23:59:00",
+    "exam": "2027-01-16",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2026年12月4日（終了）",
+      "note": "東京都（令和8年度）の申請期間は2026年11月24日〜12月4日で受付終了。電子申請は最終日23時59分まででした。次回日程は未発表です。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月16日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で乙種第4・7類を実施。"
+    },
+    "fee": "4,400円（乙種・消費税非課税）",
+    "detail": "漏電火災警報器の整備・点検ができる国家資格です。乙種は受験資格がなく誰でも受験でき、電気工事士免状保有者は科目の一部免除を受けられます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/setubishiannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 消防設備士試験案内〔東京試験〕」"
+  },
+  {
+    "id": "kikenbutsu-otsu2-tokyo",
+    "cat": "gijutsu",
+    "name": "危険物取扱者 乙種第2類（東京都・2027年2月27日実施）",
+    "search": "危険物取扱者 乙種第2類 乙2 可燃性固体 東京 中央試験センター きけんぶつ",
+    "deadline": "2027-01-15T23:59:00",
+    "exam": "2027-02-27",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月15日",
+      "note": "東京都（中央試験センター）の申請期間は2027年1月4日〜1月15日。電子申請は最終日23時59分まで。会場の関係上、期間中でも受付を終了する場合があります。なお2027年1月31日試験分の受付（2026年12月7日〜12月18日）は終了しています。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月27日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で実施。乙種第1・2・3・5・6類の同日実施回です。"
+    },
+    "fee": "5,300円（乙種・消費税非課税）",
+    "detail": "可燃性固体（硫化リン、赤りん、硫黄、鉄粉、金属粉、マグネシウムなど）の取扱作業と立会いができる乙種危険物取扱者の資格です。乙種は受験資格がなく誰でも受験でき、既に乙種免状を持つ人は法令・物化科目が免除されます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/kikenbutsuannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 危険物取扱者試験案内〔東京試験〕」"
+  },
+  {
+    "id": "kikenbutsu-otsu3-tokyo",
+    "cat": "gijutsu",
+    "name": "危険物取扱者 乙種第3類（東京都・2027年2月27日実施）",
+    "search": "危険物取扱者 乙種第3類 乙3 自然発火性 禁水性 東京 中央試験センター きけんぶつ",
+    "deadline": "2027-01-15T23:59:00",
+    "exam": "2027-02-27",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月15日",
+      "note": "東京都（中央試験センター）の申請期間は2027年1月4日〜1月15日。電子申請は最終日23時59分まで。会場の関係上、期間中でも受付を終了する場合があります。なお2027年1月31日試験分の受付（2026年12月7日〜12月18日）は終了しています。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月27日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で実施。乙種第1・2・3・5・6類の同日実施回です。"
+    },
+    "fee": "5,300円（乙種・消費税非課税）",
+    "detail": "自然発火性物質及び禁水性物質（カリウム、アルキルアルミニウム、黄りんなど）の取扱作業と立会いができる乙種危険物取扱者の資格です。乙種は受験資格がなく誰でも受験でき、既に乙種免状を持つ人は法令・物化科目が免除されます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/kikenbutsuannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 危険物取扱者試験案内〔東京試験〕」"
+  },
+  {
+    "id": "kikenbutsu-otsu5-tokyo",
+    "cat": "gijutsu",
+    "name": "危険物取扱者 乙種第5類（東京都・2027年2月27日実施）",
+    "search": "危険物取扱者 乙種第5類 乙5 自己反応性物質 東京 中央試験センター きけんぶつ",
+    "deadline": "2027-01-15T23:59:00",
+    "exam": "2027-02-27",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月15日",
+      "note": "東京都（中央試験センター）の申請期間は2027年1月4日〜1月15日。電子申請は最終日23時59分まで。会場の関係上、期間中でも受付を終了する場合があります。なお2027年1月31日試験分の受付（2026年12月7日〜12月18日）は終了しています。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月27日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で実施。乙種第1・2・3・5・6類の同日実施回です。"
+    },
+    "fee": "5,300円（乙種・消費税非課税）",
+    "detail": "自己反応性物質（有機過酸化物、硝酸エステル類、ニトロ化合物など）の取扱作業と立会いができる乙種危険物取扱者の資格です。乙種は受験資格がなく誰でも受験でき、既に乙種免状を持つ人は法令・物化科目が免除されます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/kikenbutsuannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 危険物取扱者試験案内〔東京試験〕」"
+  },
+  {
+    "id": "kikenbutsu-otsu6-tokyo",
+    "cat": "gijutsu",
+    "name": "危険物取扱者 乙種第6類（東京都・2027年2月27日実施）",
+    "search": "危険物取扱者 乙種第6類 乙6 酸化性液体 東京 中央試験センター きけんぶつ",
+    "deadline": "2027-01-15T23:59:00",
+    "exam": "2027-02-27",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月15日",
+      "note": "東京都（中央試験センター）の申請期間は2027年1月4日〜1月15日。電子申請は最終日23時59分まで。会場の関係上、期間中でも受付を終了する場合があります。なお2027年1月31日試験分の受付（2026年12月7日〜12月18日）は終了しています。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年2月27日",
+      "note": "東京都・中央試験センター（渋谷区幡ヶ谷）で実施。乙種第1・2・3・5・6類の同日実施回です。"
+    },
+    "fee": "5,300円（乙種・消費税非課税）",
+    "detail": "酸化性液体（過塩素酸、過酸化水素、硝酸など）の取扱作業と立会いができる乙種危険物取扱者の資格です。乙種は受験資格がなく誰でも受験でき、既に乙種免状を持つ人は法令・物化科目が免除されます。",
+    "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/content/kikenbutsuannai.pdf",
+    "srcLabel": "消防試験研究センター「令和8年度 危険物取扱者試験案内〔東京試験〕」"
+  },
+  {
+    "id": "rikujou-koutoukouka-seito",
+    "cat": "komuin",
+    "name": "陸上自衛隊高等工科学校生徒採用試験（一般・令和9年度入校）",
+    "search": "陸上自衛隊 高等工科学校生徒 一般 採用試験 こうとうこうか",
+    "deadline": "2027-01-14T23:59:00",
+    "exam": "2027-01-23",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月14日（必着）",
+      "note": "一般試験の受付期間は2026年10月1日〜2027年1月14日（締切日必着）。推薦試験の受付（2026年11月27日まで）は終了しています。"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年1月23日・24日のいずれか指定日（一般1次）",
+      "note": "一般2次試験は2027年2月11日〜14日の間の指定する1日。最終合格発表は2027年2月26日、入校は2027年4月上旬です。"
+    },
+    "fee": "要確認（公式ページに受験料の記載なし）",
+    "detail": "中学校卒業（見込み含む）で17歳未満の男子を対象に、将来の陸上自衛官を養成する高等工科学校の生徒を採用する試験です。一般1次は国語・社会・数学・理科・英語の筆記試験で、2次は口述試験と身体検査が行われます。",
+    "srcUrl": "https://www.mod.go.jp/pco/hyogo/recruit/syumoku/koko.html",
+    "srcLabel": "自衛官募集サイト「高等工科学校生徒」（防衛省・自衛隊）"
   }
 ];
