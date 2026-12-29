@@ -5931,7 +5931,11 @@ var EXAMS = [
     "fee": "24,700円（税込、テキスト代・認定料込。会場・オンライン講座）",
     "detail": "整理収納の基本理論と実践方法を1日講座で学び、認定を受ける資格です。",
     "srcUrl": "https://housekeeping.or.jp/about_license/grade2/",
-    "srcLabel": "整理収納アドバイザー公式"
+    "srcLabel": "整理収納アドバイザー公式",
+    "applyMethod": "ハウスキーピング協会公式サイトから、希望する日程の2級認定講座（会場・オンライン・WEB講座）を申し込む。",
+    "passRate": "年度別公表なし・協会FAQでほぼ100%（講座最後のまとめテスト。講習修了型でほぼ全員修了）",
+    "studyHours": 7,
+    "studyText": "約6〜7時間（1日の認定講座。WEB講座は動画視聴＋演習）"
   },
   {
     "id": "shokuseikatsu2",
@@ -5953,7 +5957,11 @@ var EXAMS = [
     "fee": "8,000円（税込、第56回）",
     "detail": "食を提供する立場から、栄養・衛生・食文化など食生活全般の知識を問う検定です。",
     "srcUrl": "https://flanet.jp/",
-    "srcLabel": "FLAネットワーク協会"
+    "srcLabel": "FLAネットワーク協会",
+    "applyMethod": "FLAネットワーク協会公式サイトの申込フォームから申し込み、クレジットカードまたは郵便局・ゆうちょ銀行の払込取扱票で受験料を支払う。",
+    "passRate": "2026年6月第55回 40.0%（協会が示す平均も40%）",
+    "studyHours": 100,
+    "studyText": "約80〜120時間"
   },
   {
     "id": "shokuhin-hyoji-chukyu",
@@ -5975,7 +5983,11 @@ var EXAMS = [
     "fee": "公式サイトで確認（中級の受験料は公式確認できず）",
     "detail": "食品表示を作成し、読み取るための実務知識を問う中級の検定です。",
     "srcUrl": "https://www.shokuhyoji.jp",
-    "srcLabel": "食品表示検定協会"
+    "srcLabel": "食品表示検定協会",
+    "applyMethod": "食品表示検定協会のマイページを作成し、インターネットでCBTの試験会場・日時を予約して受験料を支払う。",
+    "passRate": "2026年後期第34回 52.2%（2026年前期は50.8%）",
+    "studyHours": 90,
+    "studyText": "約60〜120時間（食品表示の実務経験があれば短め、初学者は長め）"
   },
   {
     "id": "songai-hoken-boshunin",
@@ -5997,7 +6009,11 @@ var EXAMS = [
     "fee": "1単位2,700円〜4単位6,100円（税込、申込単位数による）",
     "detail": "損害保険の募集に必要な基礎知識と商品知識を、基礎単位と商品単位で確認する試験です。",
     "srcUrl": "https://agt.sonpo-shikaku.jp/",
-    "srcLabel": "損害保険募集人・資格情報システム"
+    "srcLabel": "損害保険募集人・資格情報システム",
+    "applyMethod": "日本損害保険協会の「募集人・資格情報システム」から受験単位・日時を選び申し込む（所属保険会社・代理店のコード入力が必要な場合がある）。",
+    "passRate": "公式の年度別合格率は確認できず、各単位80〜90%程度とされる（推定。各単位100点満点中70点以上で合格）",
+    "studyHours": 20,
+    "studyText": "約15〜25時間（基礎単位＋商品3単位をすべて受ける場合。1単位だけなら数時間）"
   },
   {
     "id": "hoshasen-1",
@@ -6019,7 +6035,11 @@ var EXAMS = [
     "fee": "19,800円（令和8年度・消費税等込。次回分は未発表）",
     "detail": "放射性同位元素などの取扱いを監督・管理するための国家資格試験です。",
     "srcUrl": "https://www.nustec.or.jp/syunin/syunin01.html",
-    "srcLabel": "放射線取扱主任者試験 公式"
+    "srcLabel": "放射線取扱主任者試験 公式",
+    "applyMethod": "原子力安全技術センターの公式サイトから、申込期間内にインターネットで受験申込みをする。",
+    "passRate": "2026年度（令和8年度）16.2%（受験者2,867人・合格者464人）",
+    "studyHours": 400,
+    "studyText": "約300〜500時間（物理・化学など理系基礎の有無で大きく変わる）"
   },
   {
     "id": "cfp",
@@ -6041,7 +6061,11 @@ var EXAMS = [
     "fee": "1課目6,600円〜6課目23,100円（税込）",
     "detail": "AFP認定者等を対象に、金融資産運用・不動産・相続など6課目でFPの専門性を審査する試験です。",
     "srcUrl": "https://www.jafp.or.jp/info/exam.shtml",
-    "srcLabel": "日本FP協会 試験情報"
+    "srcLabel": "日本FP協会 試験情報",
+    "applyMethod": "AFP認定者等が日本FP協会の「Myページ」からインターネット出願し、受験課目を選んで受験料を支払う。",
+    "passRate": "2026年度第1回 課目別32.1〜35.9%（その回で全6課目合格がそろった人は受験者の7.1%）",
+    "studyHours": 400,
+    "studyText": "約300〜500時間（全6課目合計。AFP認定者前提で、課目ごとに60時間程度が目安とされる）"
   },
   {
     "id": "business-manager",
@@ -6063,7 +6087,11 @@ var EXAMS = [
     "fee": "7,700円（税込、CBT方式は利用料2,200円が別途）",
     "detail": "管理職に共通して必要なマネジメントの基礎知識を測る東京商工会議所の検定です。",
     "srcUrl": "https://kentei.tokyo-cci.or.jp/bijimane",
-    "srcLabel": "東京商工会議所 ビジネスマネジャー検定試験"
+    "srcLabel": "東京商工会議所 ビジネスマネジャー検定試験",
+    "applyMethod": "東京商工会議所の検定サイトから申し込み、IBT（自宅等）またはCBT（テストセンター）を選んで受験日時を予約・支払う。",
+    "passRate": "2026年度第24回 34.0%（2026年度2回合計40.7%。回による変動が大きい）",
+    "studyHours": 60,
+    "studyText": "約30〜90時間（管理職経験があれば短め、未経験者は長め）"
   },
   {
     "id": "genai-passport",
@@ -6085,7 +6113,11 @@ var EXAMS = [
     "fee": "11,000円（税込、学生5,500円）",
     "detail": "生成AIの基礎知識と情報漏洩・権利侵害などのリスク予防を問うGUGAのオンライン試験です。",
     "srcUrl": "https://guga.or.jp/generativeaiexam/",
-    "srcLabel": "GUGA 生成AIパスポート"
+    "srcLabel": "GUGA 生成AIパスポート",
+    "applyMethod": "生成AI活用普及協会（GUGA）の受験申込フォームから申し込み（無料会員登録も同時）、クレジットカードまたはPayPayで受験料を支払う。",
+    "passRate": "2026年10月試験 81.74%（受験者40,147人・合格者32,815人）",
+    "studyHours": 20,
+    "studyText": "約10〜30時間（生成AIに慣れていれば短め、知識ゼロなら約30時間）"
   },
   {
     "id": "ds-kentei-literacy",
@@ -6107,7 +6139,13 @@ var EXAMS = [
     "fee": "一般10,000円・学生5,000円・大学会員学生4,000円（いずれも税抜）",
     "detail": "データサイエンス・データエンジニアリング・ビジネス力の見習いレベルを証明するCBT検定です。",
     "srcUrl": "https://www.datascientist.or.jp/dskentei/",
-    "srcLabel": "データサイエンティスト協会 DS検定"
+    "srcLabel": "データサイエンティスト協会 DS検定",
+    "applyMethod": "CBT-Solutionsの申込ページで受験者登録をし、試験期間内の受験日・会場を予約して受験料を支払う。",
+    "passRate": "2026年6月第13回 約49%（受験者約2,220人・合格者1,083人）",
+    "salaryNote": "データサイエンティスト職の年収目安（厚生労働省job tag、令和7年賃金構造基本統計調査をもとにした値611.9万円）。資格保有者の平均ではなく、リテラシーレベル取得だけでこの水準になるわけではない。",
+    "salaryText": "約612万円",
+    "studyHours": 100,
+    "studyText": "約60〜140時間（統計・ITの経験があれば短め、初めて学ぶ分野が多い場合は長め）"
   },
   {
     "id": "jdla-e-shikaku",
@@ -6129,7 +6167,13 @@ var EXAMS = [
     "fee": "一般33,000円・学生22,000円・会員27,500円（税込）",
     "detail": "ディープラーニングの理論理解と実装能力を認定するエンジニア向け試験です。",
     "srcUrl": "https://www.jdla.org/certificate/engineer/",
-    "srcLabel": "日本ディープラーニング協会 E資格とは"
+    "srcLabel": "日本ディープラーニング協会 E資格とは",
+    "applyMethod": "JDLA認定プログラムを試験日の過去2年以内に修了したうえで、ピアソンE資格受験サイトからオンラインで試験予約・支払いをする。",
+    "passRate": "2026年第2回 67.04%（受験者1,062人・合格者712人。認定プログラム修了者のみが受験）",
+    "salaryNote": "AIエンジニア職の年収目安（厚生労働省job tag、令和7年賃金構造基本統計調査をもとにした値609.8万円。広い職業分類の平均で、資格保有者の平均ではない）。",
+    "salaryText": "約610万円",
+    "studyHours": 150,
+    "studyText": "約100〜200時間（JDLA認定プログラムの受講を含む）"
   },
   {
     "id": "kenchikubutsu-kankyo-eisei",
@@ -12620,5 +12664,445 @@ var EXAMS = [
     "detail": "中学校卒業（見込み含む）で17歳未満の男子を対象に、将来の陸上自衛官を養成する高等工科学校の生徒を採用する試験です。一般1次は国語・社会・数学・理科・英語の筆記試験で、2次は口述試験と身体検査が行われます。",
     "srcUrl": "https://www.mod.go.jp/pco/hyogo/recruit/syumoku/koko.html",
     "srcLabel": "自衛官募集サイト「高等工科学校生徒」（防衛省・自衛隊）"
+  },
+  {
+    "id": "comptia-securityx",
+    "cat": "it",
+    "name": "CompTIA SecurityX（CAS-005）",
+    "search": "SecurityX CASP+ CAS-005 コンプティア セキュリティ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUEで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで受験"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "旧CASP+の後継で、セキュリティアーキテクトや上級セキュリティエンジニア向けの上級資格です。最大90問・最大165分で、実技型問題を含みます。",
+    "srcUrl": "https://www.comptia.org/en/certifications/securityx/",
+    "srcLabel": "CompTIA公式"
+  },
+  {
+    "id": "microsoft-sc-100",
+    "cat": "it",
+    "name": "Microsoft Cybersecurity Architect Expert（SC-100）",
+    "search": "SC-100 Cybersecurity Architect マイクロソフト サイバーセキュリティ アーキテクト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft LearnからPearson VUEで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで受験"
+    },
+    "fee": "165 USD（米国価格、地域により異なる）",
+    "detail": "ゼロトラスト原則に基づくセキュリティソリューションの設計を証明するエキスパート資格です。取得にはSC-200・SC-300・SC-500のいずれかのアソシエイト資格も必要です。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "microsoft-ab-410",
+    "cat": "it",
+    "name": "Microsoft Intelligent Applications Builder Associate（AB-410）",
+    "search": "AB-410 Intelligent Applications Builder Power Platform PL-200後継 マイクロソフト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft LearnからPearson VUEで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで受験"
+    },
+    "fee": "165 USD（米国価格、地域により異なる）",
+    "detail": "2026年8月31日に廃止されたPL-200の後継で、Power PlatformとCopilot・低コードツールでAI活用ソリューションを構築するスキルを証明します。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/intelligent-applications-builder-associate?practice-assessment-type=certification",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "microsoft-dp-600",
+    "cat": "it",
+    "name": "Microsoft Fabric Analytics Engineer Associate（DP-600）",
+    "search": "DP-600 Fabric Analytics Engineer マイクロソフト ファブリック 分析",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft LearnからPearson VUEで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで受験"
+    },
+    "fee": "165 USD（米国価格、地域により異なる）",
+    "detail": "Microsoft Fabricでセマンティックモデルやウェアハウス、レイクハウスなどの分析資産を設計・作成・管理するスキルを証明します。SQL・KQL・DAXによるクエリと分析も問われます。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate?practice-assessment-type=certification",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "github-copilot-gh-300",
+    "cat": "it",
+    "name": "GitHub Copilot Certification（GH-300）",
+    "search": "GH-300 GitHub Copilot ギットハブ コパイロット AI",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Microsoft LearnからPearson VUEで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで受験"
+    },
+    "fee": "99 USD（米国価格、地域により異なる）",
+    "detail": "GitHub Copilotを活用して開発生産性・品質・セキュリティを高めるスキルを証明するGitHub認定資格です。Microsoft Learn経由で受験を予約します。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot?practice-assessment-type=certification",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "databricks-data-analyst-associate",
+    "cat": "it",
+    "name": "Databricks Certified Data Analyst Associate",
+    "search": "Databricks Data Analyst データブリックス データアナリスト SQL",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Databricks Academy／Webassessorで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "オンラインまたはテストセンターで受験"
+    },
+    "fee": "200 USD（税別）",
+    "detail": "Databricks SQLを使ったデータ分析、ダッシュボード作成、クエリ分析のスキルを証明します。45問・90分の選択式試験です。",
+    "srcUrl": "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Analyst-Associate-Exam-Guide-August-2026.pdf",
+    "srcLabel": "Databricks公式試験ガイド"
+  },
+  {
+    "id": "salesforce-tableau-data-analyst",
+    "cat": "it",
+    "name": "Salesforce Certified Tableau Data Analyst",
+    "search": "Tableau Data Analyst タブロー データアナリスト Analytics-DA-201",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Trailhead Academyで申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで受験"
+    },
+    "fee": "30,000円（200 USD、税別）",
+    "detail": "旧Tableau Certified Data Analystの現行名称で、Tableauでデータ探索・分析から意思決定に役立つ洞察の提示までを行うスキルを証明します。60問・105分の試験です。",
+    "srcUrl": "https://trailheadacademy.salesforce.com/certificate/exam-tableau-data-analyst---Analytics-DA-201",
+    "srcLabel": "Salesforce Trailhead Academy公式"
+  },
+  {
+    "id": "servicenow-cis-itsm",
+    "cat": "it",
+    "name": "ServiceNow Certified Implementation Specialist – IT Service Management（CIS-ITSM）",
+    "search": "CIS-ITSM ServiceNow サービスナウ ITSM 実装スペシャリスト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "ServiceNow Learningで登録後、90日以内に予約・受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUEテストセンターまたはオンラインで受験"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "ServiceNow ITSMアプリケーションの構成・実装・維持の知識とスキルを証明します。登録にはCIS – Data Foundations（CMDB and CSDM）の保有が必要です。",
+    "srcUrl": "https://learning.servicenow.com/lxp/en/pages/now-learning-get-certified?achievement_id=6c8e1d77dbc27f40de3cdb85ca961970&id=amap_detail",
+    "srcLabel": "ServiceNow公式"
+  },
+  {
+    "id": "salesforce-marketing-cloud-engagement-administrator",
+    "cat": "it",
+    "name": "Salesforce認定 Marketing Cloud Engagement Administrator",
+    "search": "Marketing Cloud Administrator マーケティングクラウド 管理者 Salesforce",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Trailhead Academyで申込"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンラインで受験"
+    },
+    "fee": "30,000円（200 USD、税別）",
+    "detail": "旧Marketing Cloud Administratorの現行名称で、Marketing Cloud Engagement製品をベストプラクティスに基づき構成するスキルを証明します。60問・105分の試験で日本語でも受験できます。",
+    "srcUrl": "https://help.salesforce.com/s/articleView?id=005466316&type=1",
+    "srcLabel": "Salesforce公式試験ガイド"
+  },
+  {
+    "id": "oracle-oci-developer-professional",
+    "cat": "it",
+    "name": "Oracle Cloud Infrastructure Developer Professional（1Z0-1084）",
+    "search": "OCI Developer Professional 1Z0-1084 オラクル クラウド 開発者",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Oracle MyLearnで試験を購入し予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "オンラインで受験"
+    },
+    "fee": "公式サイトで確認",
+    "detail": "OCI上でクラウドネイティブアプリケーションを開発・運用するスキルを証明するプロフェッショナル資格です。コンテナ化、サーバーレス、セキュリティ、監視などが問われます。",
+    "srcUrl": "https://education.oracle.com/ouexam-pexam_1z0-1084-25/pexam_1Z0-1084-25",
+    "srcLabel": "Oracle University公式"
+  },
+  {
+    "cat": "kaikei",
+    "deadline": "2026-12-01T17:30:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受検申請期間は2026年10月28日10:00〜12月1日17:30。学科は年3回（1月・5月・9月）実施で、次回分は公式サイトで確認",
+      "value": "2026年12月1日 17:30（2027年1月実施分・受付終了）"
+    },
+    "detail": "1級ファイナンシャル・プランニング技能士を目指す学科試験で、金融財政事情研究会（きんざい）が実施する。学科合格後に実技試験を受検できる。",
+    "exam": "2027-01-24",
+    "examBox": {
+      "label": "試験日",
+      "note": "基礎編10:00〜12:30、応用編13:30〜16:00",
+      "value": "2027年1月24日（日）"
+    },
+    "fee": "8,900円（非課税）",
+    "id": "fp1-gakka",
+    "name": "FP技能検定1級 学科試験（きんざい）",
+    "search": "FP1級 学科 ファイナンシャルプランニング技能検定 きんざい 金融財政事情研究会",
+    "srcLabel": "金融財政事情研究会（きんざい）FP技能検定",
+    "srcUrl": "https://www.kinzai.or.jp/fp"
+  },
+  {
+    "cat": "kaikei",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2027年度分は未発表。前回（令和8年度）は2026年9月1日〜9月18日受付",
+      "value": "未発表（見込み・例年9月上旬〜中旬）"
+    },
+    "detail": "第1次試験合格者等が対象の筆記試験で、事例企業の経営課題への助言能力が問われる。申込はオンライン申込システムのみ。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "前回（令和8年度）は2026年10月25日（日）実施",
+      "value": "未発表（見込み・例年10月下旬の日曜）"
+    },
+    "fee": "15,100円（令和8年度実績）",
+    "id": "shindanshi-2ji",
+    "name": "中小企業診断士 第2次試験",
+    "search": "中小企業診断士 2次試験 二次試験",
+    "srcLabel": "中小企業庁 令和8年度の中小企業診断士試験について",
+    "srcUrl": "https://www.chusho.meti.go.jp/shindanshi/2026/260406shindanshi.html"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2026-12-18T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受付期間は2026年12月14日〜18日。締切時刻は各都道府県の整備振興会案内で確認",
+      "value": "2026年12月18日（令和8年度第2回登録試験・受付終了）"
+    },
+    "detail": "自動車整備士の最上級資格で、多くの受験者は日本自動車整備振興会連合会の登録試験を経て技能検定の免除を受ける。受験資格として実務経験等が必要。",
+    "exam": "2027-03-14",
+    "examBox": {
+      "label": "試験日",
+      "note": "一級小型は口述2027年5月9日、実技2027年8月22日（学科合格者のみ）",
+      "value": "学科（筆記）2027年3月14日（日）"
+    },
+    "fee": "登録試験 学科13,500円・実技18,000円",
+    "id": "jidosha-seibishi-1kyu",
+    "name": "一級自動車整備士技能検定",
+    "search": "一級自動車整備士 1級自動車整備士 自動車整備技能登録試験",
+    "srcLabel": "日本自動車整備振興会連合会 令和8年度登録試験日程",
+    "srcUrl": "https://www.jaspa.or.jp/Portals/0/resources/jaspahp/user/mechanic/pdf/schedule_R08.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-02-01T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "試験受験には講習受講が必須（2026年度受講者は免除）。受験申込は別途2027年4月予定。締切時刻は公式案内で確認",
+      "value": "2027年2月1日（2027年度講習eラーニング申込締切）"
+    },
+    "detail": "日本コンクリート工学会が認定する、既設コンクリート構造物の劣化診断・維持管理の専門資格。受験資格と事前講習の修了が必要。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2027年度試験の詳細は2027年3月頃発表予定。前回は2026年7月26日実施",
+      "value": "未発表（見込み・例年7月下旬の日曜）"
+    },
+    "fee": "受験料 非会員16,170円・会員15,400円（税込、2026年度）＋講習受講料24,750円（税込）",
+    "id": "concrete-shindanshi",
+    "name": "コンクリート診断士",
+    "search": "コンクリート診断士 JCI 日本コンクリート工学会",
+    "srcLabel": "日本コンクリート工学会 2027年度コンクリート診断士講習・試験案内",
+    "srcUrl": "https://www.jci-net.or.jp/j/exam/shindan/pdf/shindan_announcement_20261106_a.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "都道府県労働局長登録機関（労働基準協会等）が随時開催し、締切は各機関・開催日ごとに異なる",
+      "value": "随時・登録機関ごと"
+    },
+    "detail": "常時10人以上50人未満の労働者を使用する事業場で選任される衛生推進者になるための講習。修了により選任要件の一つを満たす。",
+    "exam": "",
+    "examBox": {
+      "label": "講習日",
+      "note": "会場受講のほかオンライン開催もある。日程は各登録機関の案内で確認",
+      "value": "随時開催（1日・学科5時間）"
+    },
+    "fee": "登録機関により異なる（例：9,900円〜12,100円）",
+    "id": "eisei-suishinsha-koshu",
+    "name": "衛生推進者養成講習",
+    "search": "衛生推進者 養成講習 安全衛生推進者",
+    "srcLabel": "淀川労働基準協会 衛生推進者養成講習案内（例）",
+    "srcUrl": "https://yodokyo.com/wp-content/uploads/2026/03/R8-衛生推進者養成講習_申込書.pdf"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "基礎・実践・更新研修ごとに募集時期が異なり、推薦が必要な自治体もある。受講希望地の都道府県案内で確認",
+      "value": "都道府県・研修事業者ごと"
+    },
+    "detail": "障害福祉サービス事業所で個別支援計画の作成等を担うサービス管理責任者になるための法定研修。実務経験要件と研修修了の両方が必要。",
+    "exam": "",
+    "examBox": {
+      "label": "研修日",
+      "note": "基礎研修修了後、実務経験を経て実践研修を修了すると配置可能。その後5年度ごとに更新研修が必要",
+      "value": "都道府県・研修事業者ごとに開催"
+    },
+    "fee": "都道府県・事業者により異なる（例：香川県基礎研修8,000円）",
+    "id": "service-kanri-sekininsha-kenshu",
+    "name": "サービス管理責任者研修",
+    "search": "サービス管理責任者 サビ管 基礎研修 実践研修 更新研修",
+    "srcLabel": "香川県 令和8年度サービス管理責任者等基礎研修（例）",
+    "srcUrl": "https://www.pref.kagawa.lg.jp/kenko/fukushi/1022075/1003138/1003157/1022388/1003159.html"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "サービス管理責任者研修と共通で実施されることが多く、募集時期・申込方法は自治体ごとに異なる",
+      "value": "都道府県・研修事業者ごと"
+    },
+    "detail": "児童発達支援・放課後等デイサービス等で個別支援計画の作成等を担う児童発達支援管理責任者になるための法定研修。",
+    "exam": "",
+    "examBox": {
+      "label": "研修日",
+      "note": "基礎研修・実践研修・更新研修の段階があり、実務経験要件も必要",
+      "value": "都道府県・研修事業者ごとに開催"
+    },
+    "fee": "都道府県・事業者により異なる（例：香川県実践研修8,000円）",
+    "id": "jido-hattatsu-shien-kanri-kenshu",
+    "name": "児童発達支援管理責任者研修",
+    "search": "児童発達支援管理責任者 児発管 基礎研修 実践研修",
+    "srcLabel": "香川県 令和8年度サービス管理責任者等実践研修（例）",
+    "srcUrl": "https://www.pref.kagawa.lg.jp/kenko/fukushi/1022075/1003138/1003157/1022388/1003160.html"
+  },
+  {
+    "cat": "fukushi",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "例：福岡県令和8年度は2026年5月15日が保険者から県への申込期限。勤務先事業所・所在地の自治体案内で確認",
+      "value": "都道府県ごと（年1回程度募集）"
+    },
+    "detail": "介護支援専門員（ケアマネジャー）としての実務経験等を満たした人が、主任介護支援専門員になるために受講する法定研修。",
+    "exam": "",
+    "examBox": {
+      "label": "研修日",
+      "note": "例：福岡県令和8年度は7月〜1月に3コース実施",
+      "value": "都道府県ごとに開催（12日間程度）"
+    },
+    "fee": "都道府県により異なる（例：福岡県30,000円・テキスト代込）",
+    "id": "shunin-kaigo-shien-senmonin-kenshu",
+    "name": "主任介護支援専門員研修",
+    "search": "主任介護支援専門員 主任ケアマネ 研修",
+    "srcLabel": "福岡県 主任介護支援専門員にかかる各種研修（例）",
+    "srcUrl": "https://www.pref.fukuoka.lg.jp/contents/syuninnkaigoshiennsennmonninn.html"
+  },
+  {
+    "cat": "eigo",
+    "deadline": "2027-02-10T15:00:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2027年3月14日実施分の申込期間は2026年12月8日10:00〜2027年2月10日15:00",
+      "value": "2027年2月10日 15:00"
+    },
+    "detail": "英語初級者から中級者向けに、日常生活で使う英語のリスニングとリーディング力を測るテスト。合否ではなくスコアで結果が出る。",
+    "exam": "2027-03-14",
+    "examBox": {
+      "label": "試験日",
+      "note": "公開テストは年6回・全国23受験地で実施",
+      "value": "2027年3月14日（日）"
+    },
+    "fee": "4,950円（税込）",
+    "id": "toeic-bridge-lr",
+    "name": "TOEIC Bridge L&R 公開テスト",
+    "search": "TOEIC Bridge Listening Reading ブリッジ",
+    "srcLabel": "IIBC TOEIC Bridge L&R 試験日程・申込",
+    "srcUrl": "https://www.iibc-global.org/english/toeic/test/bridge/guide02.html"
+  },
+  {
+    "cat": "kaikei",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "ペーパー試験は年4回（例年2月・5月・7月・11月）。次回ペーパー試験日・申込締切は公式サイトで確認",
+      "value": "ネット試験は随時／ペーパー試験は回ごと"
+    },
+    "detail": "全国経理教育協会が実施する簿記検定で、2級は経理担当者として必要な商業簿記・工業簿記の知識と実務処理能力を問う。受験資格の制限はない。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2級は商業簿記と工業簿記の科目ごとに受験できる",
+      "value": "ネット試験随時／ペーパー年4回"
+    },
+    "fee": "ペーパー1科目3,100円／ネット試験1科目4,300円（事務手数料込）",
+    "id": "zenkei-boki-2kyu",
+    "name": "全経簿記能力検定2級",
+    "search": "全経簿記 簿記能力検定 全国経理教育協会 2級",
+    "srcLabel": "全国経理教育協会 簿記能力検定",
+    "srcUrl": "http://www.zenkei.or.jp/exam/bookkeeping"
   }
 ];
