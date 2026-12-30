@@ -6195,7 +6195,11 @@ var EXAMS = [
     "fee": "17,900円（非課税、2026年度）",
     "detail": "特定建築物の環境衛生上の維持管理を監督する厚生労働大臣免許の国家資格試験です。",
     "srcUrl": "https://www.jahmec.or.jp/",
-    "srcLabel": "日本建築衛生管理教育センター"
+    "srcLabel": "日本建築衛生管理教育センター",
+    "studyHours": 300,
+    "studyText": "約250〜400時間（設備系資格・実務の基礎がある人は約300時間、経験が浅い人は50〜100時間上乗せが目安）",
+    "passRate": "令和8年度（2026年度）16.2％（受験者6,663人・合格者1,078人、厚生労働省発表）",
+    "applyMethod": "公益財団法人日本建築衛生管理教育センターの受験手引を取り寄せ、実務従事証明書等を添えて願書を郵送で申し込みます（インターネット申込は不可、実務2年以上が受験資格）。"
   },
   {
     "id": "riku-musen-1",
@@ -6217,7 +6221,11 @@ var EXAMS = [
     "fee": "公式サイトで確認",
     "detail": "陸上の無線設備の技術操作に制限がない最上位の無線従事者国家資格です。",
     "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf",
-    "srcLabel": "日本無線協会 令和8年度国家試験スケジュール"
+    "srcLabel": "日本無線協会 令和8年度国家試験スケジュール",
+    "studyHours": 450,
+    "studyText": "約300〜600時間（電気・通信系の基礎がある人は250〜350時間程度、初学者は600時間以上かかる場合がある）",
+    "passRate": "公式の合格率公表なし（日本無線協会の公開資料で合格率を確認できず。推定は記載しない）",
+    "applyMethod": "公益財団法人日本無線協会の公式サイトから試験期（年2回、1月期・7月期）の申請期間内にインターネットまたは書面で申し込みます。"
   },
   {
     "id": "gijutsushi-2ji",
@@ -6239,7 +6247,11 @@ var EXAMS = [
     "fee": "20,500円（1技術部門につき）",
     "detail": "技術士補の資格と所定の実務経験を前提に、筆記・口頭試験で技術士資格を審査する国家試験です。",
     "srcUrl": "https://www.engineer.or.jp/",
-    "srcLabel": "日本技術士会"
+    "srcLabel": "日本技術士会",
+    "studyHours": 600,
+    "studyText": "約300〜900時間（論文作成・添削の往復が中心で、実務経験と文章力により大きく変わる。講座事業者の目安は600〜1,200時間）",
+    "passRate": "令和7年度（2025年度）11.4％（受験者24,135人・最終合格者2,752人、文部科学省・日本技術士会公表）",
+    "applyMethod": "公益社団法人日本技術士会へ、例年4月の受付期間にWEBまたは郵送（書留）で受験申込書と実務経験証明書等を提出します。"
   },
   {
     "id": "denken-2",
@@ -6261,7 +6273,11 @@ var EXAMS = [
     "fee": "インターネット申込13,800円・書面申込14,200円（非課税）",
     "detail": "電圧17万V未満の事業用電気工作物の保安監督ができる国家資格で、一次・二次の二段階試験です。",
     "srcUrl": "https://www.shiken.or.jp/",
-    "srcLabel": "電気技術者試験センター"
+    "srcLabel": "電気技術者試験センター",
+    "studyHours": 1000,
+    "studyText": "約800〜1,200時間（一次約300時間＋二次記述約700時間が一つの目安。電験三種の知識が残っている場合は短縮できる）",
+    "passRate": "令和7年度（2025年度）一次35.0％・二次16.5％（電気技術者試験センター公表。令和8年度一次は24.7％）",
+    "applyMethod": "一般財団法人電気技術者試験センターの公式サイトからインターネット申込（または郵送）で申し込みます。"
   },
   {
     "id": "kikenbutsu-koshu-tokyo",
@@ -6283,7 +6299,11 @@ var EXAMS = [
     "fee": "7,200円（非課税）",
     "detail": "すべての種類の危険物の取扱いと立会いができる甲種危険物取扱者の国家試験で、受験資格が必要です。",
     "srcUrl": "https://www.shoubo-shiken.or.jp/branch/13center/",
-    "srcLabel": "消防試験研究センター 中央試験センター"
+    "srcLabel": "消防試験研究センター 中央試験センター",
+    "studyHours": 150,
+    "studyText": "約100〜200時間（化学系の基礎や乙種保有の有無で変わり、初学者は250時間前後かかる場合がある）",
+    "passRate": "2025年度34.0％（全国計、消防試験研究センター公表の試験実施状況。東京都単独の合格率ではない）",
+    "applyMethod": "一般財団法人消防試験研究センター中央試験センター（東京都）へ電子申請または書面申請で申し込み、受験資格を証明する書類（卒業証明書・免状等）を提出します。"
   },
   {
     "id": "sangyo-counselor",
@@ -6305,7 +6325,11 @@ var EXAMS = [
     "fee": "公式サイトで確認",
     "detail": "産業カウンセラー養成講座修了者等が受験できる、職場のメンタルヘルスや人間関係の相談に対応する資格試験です。",
     "srcUrl": "https://www.counselor.or.jp/examination/tabid/116/Default.aspx",
-    "srcLabel": "日本産業カウンセラー協会"
+    "srcLabel": "日本産業カウンセラー協会",
+    "studyHours": 150,
+    "studyText": "約100〜200時間の自主学習（別途、産業カウンセラー養成講座6〜10か月・面接体験学習104時間等の受講が前提になる場合が多い）",
+    "passRate": "2026年度（2026年7月実施）総合47.4％（学科55.32％・実技71.88％、日本産業カウンセラー協会公表の試験結果）",
+    "applyMethod": "一般社団法人日本産業カウンセラー協会の受検要領に従い、養成講座修了等の受検資格を確認のうえ協会へ出願します。"
   },
   {
     "id": "rinsho-shinrishi",
@@ -6327,7 +6351,13 @@ var EXAMS = [
     "fee": "公式サイトで確認",
     "detail": "指定大学院等の修了を基本とする受験資格を得たうえで受ける、臨床心理士の資格審査です。",
     "srcUrl": "http://www.fjcbcp.or.jp/",
-    "srcLabel": "日本臨床心理士資格認定協会"
+    "srcLabel": "日本臨床心理士資格認定協会",
+    "studyHours": 300,
+    "studyText": "約200〜400時間（指定大学院修了後の試験対策の目安。大学院での学習・実習期間は含まない）",
+    "passRate": "令和7年度（2025年度）66.7％（受験者1,809人・合格者1,206人、日本臨床心理士資格認定協会公表）",
+    "applyMethod": "公益財団法人日本臨床心理士資格認定協会から申請書類を取り寄せ、指定大学院修了等の受験資格を証明する書類を添えて郵送で申請します。",
+    "salaryText": "約454万円",
+    "salaryNote": "厚生労働省job tag「カウンセラー（医療福祉分野）」の平均（令和7年賃金構造基本統計調査）。臨床心理士資格保有者の平均ではない。"
   },
   {
     "id": "cosme-kentei-1",
@@ -6349,7 +6379,11 @@ var EXAMS = [
     "fee": "13,200円",
     "detail": "化粧品の成分や法律など、化粧品を見分ける知識を問う文部科学省後援の検定です。",
     "srcUrl": "https://cosme-ken.org/school-campaign/",
-    "srcLabel": "日本化粧品検定"
+    "srcLabel": "日本化粧品検定",
+    "studyHours": 75,
+    "studyText": "約50〜100時間（2級・準2級の範囲も土台になるため、初学者は80時間以上が目安。第26回合格者アンケートでは約6割が学習期間2か月未満）",
+    "passRate": "過去5回の平均72.3％（日本化粧品検定協会公表、2026年12月確認）",
+    "applyMethod": "一般社団法人日本化粧品検定協会の公式サイトからインターネットで申し込みます（1級は年2回、5月・11月に会場受験）。"
   },
   {
     "id": "web-kaisekishi",
@@ -6371,7 +6405,11 @@ var EXAMS = [
     "fee": "17,600円（税込・認定費用込）",
     "detail": "アクセス解析をはじめとするデータ活用とWebマーケティングの知識を認定するオンライン試験です。",
     "srcUrl": "https://www.waca.or.jp/course/wac/",
-    "srcLabel": "ウェブ解析士協会"
+    "srcLabel": "ウェブ解析士協会",
+    "studyHours": 40,
+    "studyText": "約15〜60時間（ウェブ業界経験者は15〜30時間、未経験者は40〜60時間が協会案内の目安）",
+    "passRate": "公式の合格率公表なし（ウェブ解析士協会が合格率・合格基準とも非公表と案内）",
+    "applyMethod": "一般社団法人ウェブ解析士協会の公式サイトから認定試験の受験期間を選んでインターネットで申し込み、オンラインで受験します。"
   },
   {
     "id": "hotel-business-kentei",
@@ -6393,7 +6431,13 @@ var EXAMS = [
     "fee": "公式サイトで確認",
     "detail": "宿泊・料飲・宴会からマネジメント業務まで、ホテル業務の実務知識を体系的に測る検定です。",
     "srcUrl": "http://jec-jp.org/hken/groups/pdf/group_outline.pdf",
-    "srcLabel": "日本ホテル教育センター"
+    "srcLabel": "日本ホテル教育センター",
+    "studyHours": 60,
+    "studyText": "約30〜90時間（ベーシックレベル想定。公式テキストの通読と過去問題演習が中心で、ホテル実務経験の有無により変わる）",
+    "passRate": "公式の合格率公表なし（日本ホテル教育センターの全体合格率を確認できず。推定は記載しない）",
+    "applyMethod": "一般財団法人日本ホテル教育センターの実施要項に従い、学校・企業等の団体受験として団体登録のうえEシステム等から申し込むのが基本です（級により個人申込可否が異なるため公式案内で確認）。",
+    "salaryText": "約362万円",
+    "salaryNote": "厚生労働省job tag「接客担当（ホテル・旅館）」の全国平均（令和7年賃金構造基本統計調査を加工）。資格保有者の平均ではない。"
   },
   {
     "id": "mos-word",
@@ -13104,5 +13148,445 @@ var EXAMS = [
     "search": "全経簿記 簿記能力検定 全国経理教育協会 2級",
     "srcLabel": "全国経理教育協会 簿記能力検定",
     "srcUrl": "http://www.zenkei.or.jp/exam/bookkeeping"
+  },
+  {
+    "id": "microsoft-sc-200",
+    "cat": "it",
+    "name": "Microsoft Certified: Security Operations Analyst Associate（SC-200）",
+    "search": "SC-200 セキュリティ運用アナリスト Sentinel Defender SOC マイクロソフト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "20,300円（受験国・地域により異なる）",
+    "detail": "Microsoft Defender XDRやMicrosoft Sentinel等で脅威の監視・調査・対応を行うセキュリティ運用アナリスト向けのAssociate認定です。KQLによるハンティングや脅威対応の自動化も問われます。",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/security-operations-analyst/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "microsoft-az-700",
+    "cat": "it",
+    "name": "Microsoft Certified: Azure Network Engineer Associate（AZ-700）",
+    "search": "AZ-700 Azureネットワークエンジニア VNet VPN マイクロソフト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "165米ドル（受験国・地域により異なる）",
+    "detail": "Azureのネットワーク基盤、ハイブリッド接続、アプリケーション配信、プライベートアクセス、ネットワークセキュリティの設計・実装・管理を問うAssociate認定です。Azureのコンピューティング・ストレージ・ネットワークリソースの作成・管理経験が前提として想定されています。",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/resources/study-guides/az-700",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "microsoft-dp-700",
+    "cat": "it",
+    "name": "Microsoft Certified: Fabric Data Engineer Associate（DP-700）",
+    "search": "DP-700 Fabricデータエンジニア Microsoft Fabric マイクロソフト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "165米ドル（受験国・地域により異なる）",
+    "detail": "Microsoft Fabricでデータの取り込み・変換、分析ソリューションの保護・管理、監視・最適化を行うデータエンジニア向けのAssociate認定です。SQL、PySpark、KQLによるデータ操作のスキルが想定されています。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "microsoft-ab-100",
+    "cat": "it",
+    "name": "Microsoft Certified: Agentic AI Business Solutions Architect Expert（AB-100）",
+    "search": "AB-100 Agentic AI ビジネスソリューションアーキテクト マイクロソフト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "165米ドル（受験国・地域により異なる）",
+    "detail": "AI・エージェントを活用したビジネスソリューションの計画・設計・展開を行うソリューションアーキテクト向けのExpert認定です。認定取得にはAB-100合格に加え、公式リストにあるAssociateレベル認定を少なくとも1つ保有する必要があります。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "microsoft-ab-650",
+    "cat": "it",
+    "name": "Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate（AB-650）",
+    "search": "AB-650 Microsoft 365 AIサービス管理者 Copilot マイクロソフト",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "165米ドル（受験国・地域により異なる）",
+    "detail": "Microsoft 365テナントやワークロード、Microsoft 365 Copilotを含むAIサービスの構成・管理・保護・ガバナンスを行う管理者向けのAssociate認定です。Microsoft 365ワークロードとMicrosoft Entra IDの経験、Defender XDRの理解、Microsoft Graph PowerShellへの習熟が想定されています。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/ai-services-administrator-associate/",
+    "srcLabel": "Microsoft Learn公式"
+  },
+  {
+    "id": "github-advanced-security-gh-500",
+    "cat": "it",
+    "name": "GitHub Advanced Security（GH-500）",
+    "search": "GH-500 GitHub Advanced Security ギットハブ セキュリティ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "99米ドル（受験国・地域により異なる）",
+    "detail": "GitHub Advanced Securityでコード・シークレット・依存関係を保護し、セキュリティアラートのトリアージや是正を行う経験者向けの認定です。GitHubの基礎、CI/CD、セキュア開発の概念への習熟が想定されています。",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security?practice-assessment-type=certification",
+    "srcLabel": "Microsoft Learn公式（GitHub認定）"
+  },
+  {
+    "id": "google-cloud-professional-cloud-database-engineer",
+    "cat": "it",
+    "name": "Google Cloud Professional Cloud Database Engineer",
+    "search": "Google Cloud データベースエンジニア Professional Cloud Database Engineer",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "オンライン監督またはテストセンターで随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "オンライン監督またはテストセンターで随時予約可"
+    },
+    "fee": "200米ドル（税別、適用される場合）",
+    "detail": "Google Cloudデータベースの設計・作成・管理・トラブルシューティングを問うProfessional認定で、試験は2時間・50〜60問の多肢選択式です。前提資格はなく、データベース・IT経験5年以上（うちGoogle Cloudデータベース2年以上）が推奨されています。",
+    "srcUrl": "https://cloud.google.com/learn/certification/cloud-database-engineer/",
+    "srcLabel": "Google Cloud公式"
+  },
+  {
+    "id": "salesforce-data-360-consultant",
+    "cat": "it",
+    "name": "Salesforce認定 Data 360コンサルタント（旧Data Cloudコンサルタント）",
+    "search": "Salesforce Data 360 コンサルタント Data Cloud Data-Con-101",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "テストセンターまたはオンライン監督で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "テストセンターまたはオンライン監督で随時予約可"
+    },
+    "fee": "30,000円（税別、再受験15,000円・税別）",
+    "detail": "Data 360を用いたエンタープライズデータプラットフォームの設計・設定・実装を行うコンサルタント向け認定で、試験は60問・105分です。前提資格はなく、顧客対応の立場での実装・コンサルティング実務経験が想定されています。",
+    "srcUrl": "https://trailhead.salesforce.com/ja/credentials/data360consultant",
+    "srcLabel": "Salesforce Trailhead公式"
+  },
+  {
+    "id": "databricks-machine-learning-associate",
+    "cat": "it",
+    "name": "Databricks Certified Machine Learning Associate",
+    "search": "Databricks 機械学習 Machine Learning Associate MLflow",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "オンライン監督またはテストセンターで随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "オンライン監督またはテストセンターで随時予約可"
+    },
+    "fee": "200米ドル（税別、適用される場合）",
+    "detail": "Databricksで基本的な機械学習タスク（データ処理、特徴量エンジニアリング、モデル構築・展開等）を行う能力を問うAssociate認定で、試験時間は90分です。前提資格はなく、Databricksプラットフォームでの6か月の実務経験が推奨されています。",
+    "srcUrl": "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Machine-Learning-Associate-Exam-Guide-August-2026.pdf",
+    "srcLabel": "Databricks公式試験ガイド"
+  },
+  {
+    "id": "cisco-ccnp-data-center",
+    "cat": "it",
+    "name": "Cisco CCNP Data Center",
+    "search": "CCNP Data Center Cisco データセンター 350-601 DCCOR",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時受験可",
+      "note": "Pearson VUE等で随時予約可"
+    },
+    "fee": "コア試験350-601 DCCOR 400米ドル（集中試験は別途）",
+    "detail": "データセンターソリューションのスキルを証明するProfessional認定で、コア試験（350-601 DCCOR、120分）と集中試験1科目の計2試験合格が必要です。ネットワーク、コンピューティング、ストレージネットワーク、自動化、セキュリティが範囲です。",
+    "srcUrl": "https://learningnetwork.cisco.com/s/ccnp-data-center",
+    "srcLabel": "Cisco Learning Network公式"
+  },
+  {
+    "id": "kyusui-sochi-shunin",
+    "cat": "gijutsu",
+    "name": "給水装置工事主任技術者試験",
+    "search": "給水装置工事主任技術者 給水装置 主任技術者 水道 給水工事技術振興財団",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年7月中旬ごろ・見込み）",
+      "note": "令和8年度は2026年6月15日〜7月17日消印有効。令和9年度の日程は2026年12月30日時点で未確認のため、公式案内で確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年10月下旬ごろ・見込み）",
+      "note": "令和8年度は2026年10月25日実施。年1回、給水装置工事の実務経験3年以上が受験資格"
+    },
+    "fee": "21,300円（非課税、令和8年度）",
+    "detail": "水道法に基づく国家資格で、指定給水装置工事事業者の事業所ごとに置く主任技術者になるための試験。公益財団法人給水工事技術振興財団が年1回実施する。",
+    "srcUrl": "https://www.kyuukou.or.jp/shiken/file-r08/file-r08_jyuken-annai.pdf",
+    "srcLabel": "公益財団法人給水工事技術振興財団 令和8年度受験の案内"
+  },
+  {
+    "id": "gesuido-gijutsu-3shu",
+    "cat": "gijutsu",
+    "name": "下水道技術検定（第3種）",
+    "search": "下水道技術検定 第3種 下水道 維持管理 日本下水道事業団",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表（例年7月末ごろ・見込み）",
+      "note": "第52回（令和8年度）は2026年6月15日10:00〜7月31日23:59受付。次回日程は公式案内で確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表（例年11月ごろ・見込み）",
+      "note": "第52回は2026年11月8日13:15〜16:30実施。受験資格に制限なし"
+    },
+    "fee": "9,200円（税込、別途システム利用料528円・合計9,728円、令和8年度）",
+    "detail": "日本下水道事業団が実施する検定で、第3種は下水道の維持管理に必要な技術を対象とする。多肢選択式（マークシート）で、誰でも受験できる。",
+    "srcUrl": "https://www.jswa.go.jp/kentei/pdf/jukenannai.pdf",
+    "srcLabel": "日本下水道事業団 第52回下水道技術検定受験案内"
+  },
+  {
+    "id": "kenchikubutsu-ishiwata-chosasha",
+    "cat": "gijutsu",
+    "name": "建築物石綿含有建材調査者講習（一般建築物石綿含有建材調査者）",
+    "search": "建築物石綿含有建材調査者 一般建築物 石綿 アスベスト 調査者 講習",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "講習機関・開催回ごとに異なる",
+      "note": "登録講習機関が各地で随時開催し、申込方法・締切は機関ごとに異なる。厚生労働省の石綿総合情報ポータルサイトで機関を確認して直接申し込む"
+    },
+    "examBox": {
+      "label": "講習・修了考査",
+      "value": "随時開催（原則2日間の講習＋修了考査）",
+      "note": "一般建築物は全ての建築物を対象とする区分。受講資格（実務経験・保有資格等）を満たす必要がある"
+    },
+    "fee": "公式サイトで確認（登録講習機関により異なる）",
+    "detail": "建築物の解体・改修前の石綿含有建材の事前調査を行う調査者のための登録講習。一般区分は一戸建て等を含む全ての建築物を調査できる。",
+    "srcUrl": "https://www.ishiwata.mhlw.go.jp/course",
+    "srcLabel": "厚生労働省 石綿総合情報ポータルサイト 講習会情報"
+  },
+  {
+    "id": "shobo-setsubi-tenken-shikakusha",
+    "cat": "gijutsu",
+    "name": "消防設備点検資格者講習",
+    "search": "消防設備点検資格者 講習 第1種 第2種 消防設備 日本消防設備安全センター",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "開催地・開催回ごとに異なる",
+      "note": "日本消防設備安全センターの講習実施予定表で都道府県ごとの申請期間を確認する。定員に達し次第締め切られる場合がある"
+    },
+    "examBox": {
+      "label": "講習・修了考査",
+      "value": "各地で随時開催（3日間の講習＋修了考査）",
+      "note": "第1種は主として機械系統、第2種は主として電気系統の消防用設備等が対象。受講資格を満たす必要がある"
+    },
+    "fee": "34,300円（税込、科目免除のB区分は32,200円）",
+    "detail": "消防法に基づく消防用設備等の点検を行う資格者のための講習で、一般財団法人日本消防設備安全センターが全国各地で実施する。3日間の講習と修了考査を経て免状が交付される。",
+    "srcUrl": "https://www.fesc.or.jp/jukou/yotei/pdf/schedule/r8/setsubi_10-12.pdf",
+    "srcLabel": "日本消防設備安全センター 消防設備点検資格者講習実施予定表"
+  },
+  {
+    "id": "xsen-sagyo-shuninsha",
+    "cat": "gijutsu",
+    "name": "エックス線作業主任者免許試験",
+    "search": "エックス線作業主任者 X線 作業主任者 免許試験 安全衛生技術試験協会",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "試験日・センターごとに異なる",
+      "note": "安全衛生技術センターごとに年複数回実施。東京試験場の案内では、オンライン・郵送申請は試験日の2か月前から14日前まで受付（定員到達で締切の場合あり）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "センターごとに年複数回実施",
+      "note": "令和8年度の東京試験場では2027年1月19日・3月3日等の実施日が示されている。希望するセンターの日程を公式案内で確認"
+    },
+    "fee": "8,800円（非課税）",
+    "detail": "労働安全衛生法に基づく作業主任者免許の試験で、エックス線装置を用いる作業の管理区域ごとに選任される。公益財団法人安全衛生技術試験協会が各地のセンターで学科試験を実施する。",
+    "srcUrl": "https://www.exam.or.jp/wp-content/uploads/2026/03/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6080311%E7%89%88%E5%90%84%E7%A8%AE%E5%85%8D%E8%A8%B1%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%E3%80%90%E6%9D%B1%E4%BA%AC%E8%A9%A6%E9%A8%93%E5%A0%B4%E7%89%88%E3%80%91-1.pdf",
+    "srcLabel": "公益財団法人安全衛生技術試験協会 令和8年度各種免許試験案内（東京試験場版）"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "関東センターの令和8年度案内では受付開始は試験日の2か月前、オンライン・郵送の締切は試験日の14日前（郵送は消印有効）、窓口は2日前16時まで。定員に達すると締切前でも受付終了の場合があります。",
+      "value": "センターごとに異なる（次回日程は公式案内で確認）"
+    },
+    "detail": "高圧室内業務の作業主任者に必要な国家免許の学科試験です。免許交付には試験合格に加え高圧室内業務に2年以上従事していること等が求められます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度（2026年4月〜2027年3月）の学科試験日程は各センターの案内で公表されています。受験するセンターの日程を公式案内で確認してください。",
+      "value": "安全衛生技術センターごとに異なる"
+    },
+    "fee": "学科試験 8,800円（非課税）",
+    "id": "koatsu-shitsunai-sagyo-shuninsha",
+    "name": "高圧室内作業主任者免許試験",
+    "search": "高圧室内作業主任者 免許試験 高気圧 圧気工法 潜函 安全衛生",
+    "srcLabel": "安全衛生技術試験協会 関東安全衛生技術センター 令和8年度各種免許試験（学科）案内",
+    "srcUrl": "https://www.exam.or.jp/wp-content/uploads/2026/03/2025gakkaannai_kantou_0803101429.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "関東センターの令和8年度案内では学科試験の受付開始は試験日の2か月前、オンライン・郵送の締切は試験日の14日前（郵送は消印有効）、窓口は2日前16時まで。実技試験は学科合格後に別途案内されます。",
+      "value": "センターごとに異なる（次回日程は公式案内で確認）"
+    },
+    "detail": "船舶の揚貨装置など制限荷重5トン以上の揚貨装置の運転に必要な国家免許の試験です。学科試験に合格した後に実技試験が行われます（教習修了による免除制度あり）。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度（2026年4月〜2027年3月）の学科試験日程は各センターの案内で公表されています。受験するセンターの日程を公式案内で確認してください。",
+      "value": "安全衛生技術センターごとに異なる（学科合格後に実技）"
+    },
+    "fee": "学科試験 8,800円、実技試験 14,000円",
+    "id": "yoka-sochi-untenshi",
+    "name": "揚貨装置運転士免許試験",
+    "search": "揚貨装置運転士 免許試験 クレーン 港湾 荷役 安全衛生",
+    "srcLabel": "安全衛生技術試験協会 関東安全衛生技術センター 令和8年度各種免許試験（学科）案内",
+    "srcUrl": "https://www.exam.or.jp/wp-content/uploads/2026/03/2025gakkaannai_kantou_0803101429.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-01-18T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受付期間は2026年12月23日から2027年1月18日まで。口述試験（身体検査含む）のみを申請する場合は2027年2月1日まで受け付けられます。",
+      "value": "2027年1月18日（令和9年2月定期・筆記試験受験）"
+    },
+    "detail": "船舶の船長・航海士として乗船するために必要な海技士国家試験の二級（航海）です。筆記試験と口述試験があり、口述試験には所定の乗船履歴が必要です。",
+    "exam": "2027-02-01",
+    "examBox": {
+      "label": "試験日",
+      "note": "筆記試験は科目ごとに日割で実施され、その後口述試験が行われます。詳細な日割は受験する運輸局の案内で確認してください。",
+      "value": "2027年2月1日〜（令和9年2月定期・試験開始期日）"
+    },
+    "fee": "筆記試験 7,200円、身体検査 870円、口述試験 7,500円",
+    "id": "kaigishi-kokai-2kyu",
+    "name": "二級海技士（航海）",
+    "search": "二級海技士 航海 海技士国家試験 船長 航海士 運輸局",
+    "srcLabel": "近畿運輸局 海技士国家試験（令和9年2月定期）",
+    "srcUrl": "https://wwwtb.mlit.go.jp/kinki/senpaku/2017-0519-1040-14.html"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "令和8年度は2026年7月13日から8月21日まで出願を受け付け、すでに終了しています。次年度の日程は文部科学省の案内で確認してください。",
+      "value": "次回未発表（例年7〜8月ごろ出願・見込み）"
+    },
+    "detail": "認定日本語教育機関で日本語教育課程を担当する登録日本語教員になるために必要な国家資格試験です。試験合格に加え、実践研修の修了など登録に必要な要件があります。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度試験は2026年11月8日に実施されました。次年度の実施方法・日程は未発表のため公式案内で確認してください。",
+      "value": "次回未発表（例年11月ごろ・見込み）"
+    },
+    "fee": "基礎試験及び応用試験 18,900円（基礎試験免除の場合17,300円、双方免除の場合5,900円）※令和8年度",
+    "id": "touroku-nihongo-kyouin",
+    "name": "登録日本語教員（日本語教員試験）",
+    "search": "登録日本語教員 日本語教員試験 日本語教師 文部科学省 基礎試験 応用試験",
+    "srcLabel": "文部科学省 日本語教員試験に関すること",
+    "srcUrl": "https://www.mext.go.jp/a_menu/nihongo_kyoiku/mext_00004.html"
+  },
+  {
+    "cat": "kaikei",
+    "deadline": "2027-05-24T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受付期間は2027年5月10日から5月24日まで（必着）。次回第167回は2027年11月28日実施で、受付は2027年9月21日から10月4日まで（必着）です。",
+      "value": "2027年5月24日必着（第166回）"
+    },
+    "detail": "銀行業務に必要な法務知識を問う銀行業務検定の上級種目です。預金・融資・担保など金融機関の実務に直結する法律知識が問われます。",
+    "exam": "2027-07-11",
+    "examBox": {
+      "label": "試験日",
+      "note": "2027年度の全国一斉公開試験は7月と11月に実施され、法務2級は両日程で実施されます。",
+      "value": "2027年7月11日（第166回・全国一斉公開試験）"
+    },
+    "fee": "8,250円（税込）",
+    "id": "ginkou-gyoumu-houmu-2kyu",
+    "name": "銀行業務検定 法務2級",
+    "search": "銀行業務検定 法務2級 銀行 法務 預金 融資 検定",
+    "srcLabel": "銀行業務検定協会 2027年度検定試験実施概要",
+    "srcUrl": "https://jqos.jp/pdf/7826.pdf"
   }
 ];
