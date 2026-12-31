@@ -6459,7 +6459,11 @@ var EXAMS = [
     "fee": "一般価格12,980円（税込）／学割価格9,680円（税込）",
     "detail": "Wordの文書作成・書式設定・表作成など、基本的な操作スキルを証明するマイクロソフト認定資格です。",
     "srcUrl": "https://mos.odyssey-com.co.jp/outline/word365.html",
-    "srcLabel": "MOS公式サイト"
+    "srcLabel": "MOS公式サイト",
+    "applyMethod": "公式サイトで試験会場を探し、随時試験を実施する会場へ直接申し込む。",
+    "passRate": "公式非公表（2026年時点）",
+    "studyHours": 50,
+    "studyText": "約20〜80時間"
   },
   {
     "id": "vba-expert-excel-basic",
@@ -6591,7 +6595,11 @@ var EXAMS = [
     "fee": "150 USD",
     "detail": "AWS上でのアプリケーション開発・デプロイ・CI/CDのスキルを認定する資格。",
     "srcUrl": "https://aws.amazon.com/jp/certification/certified-developer-associate/",
-    "srcLabel": "公式ページ（Amazon Web Services）"
+    "srcLabel": "公式ページ（Amazon Web Services）",
+    "applyMethod": "AWS認定アカウントからPearson VUEへ進み、テストセンターまたはオンライン監督試験の日時を予約する。",
+    "passRate": "公式非公表（2026年時点）",
+    "studyHours": 100,
+    "studyText": "約80〜120時間"
   },
   {
     "id": "google-cloud-associate-cloud-engineer",
@@ -6613,7 +6621,11 @@ var EXAMS = [
     "fee": "125 USD（税別）",
     "detail": "Google Cloudのデプロイ・運用・セキュリティ構成の実務スキルを認定する資格。",
     "srcUrl": "https://cloud.google.com/learn/certification/cloud-engineer?hl=ja",
-    "srcLabel": "公式ページ（Google Cloud）"
+    "srcLabel": "公式ページ（Google Cloud）",
+    "applyMethod": "Google Cloud認定資格の公式ページから登録し、案内に従ってテストセンターまたはリモート受験の日時を予約する。",
+    "passRate": "公式非公表（2026年時点）",
+    "studyHours": 80,
+    "studyText": "約60〜100時間"
   },
   {
     "id": "comptia-network-plus",
@@ -6635,7 +6647,11 @@ var EXAMS = [
     "fee": "48,185円（バウチャー価格・税の扱いは購入画面で確認）",
     "detail": "ベンダーニュートラルなネットワーク構築・管理・トラブルシューティングの認定資格。",
     "srcUrl": "https://www.comptia.org/en/certifications/network/",
-    "srcLabel": "公式ページ（CompTIA）"
+    "srcLabel": "公式ページ（CompTIA）",
+    "applyMethod": "CompTIA CentralにサインインしてPearson VUEへ進み、テストセンターまたはOnVUEの日時を予約する。",
+    "passRate": "公式非公表（2026年時点）",
+    "studyHours": 90,
+    "studyText": "約60〜120時間"
   },
   {
     "id": "linuc-level1",
@@ -6657,7 +6673,11 @@ var EXAMS = [
     "fee": "16,500円（税込・1試験あたり、2試験で33,000円）",
     "detail": "Linuxサーバーの構築・運用・管理の基礎スキルを認定する資格。",
     "srcUrl": "https://linuc.org/en/linuc1/",
-    "srcLabel": "公式ページ（LPI-Japan）"
+    "srcLabel": "公式ページ（LPI-Japan）",
+    "applyMethod": "EDUCO-IDを登録し、受験者マイページから101試験・102試験をそれぞれ予約する。",
+    "passRate": "公式非公表（2026年時点）",
+    "studyHours": 150,
+    "studyText": "約100〜200時間"
   },
   {
     "id": "oracle-java-gold-se17",
@@ -6679,7 +6699,11 @@ var EXAMS = [
     "fee": "48,593円（税込）",
     "detail": "Java SE 17の高度な言語仕様理解を認定するOracleの上位資格。",
     "srcUrl": "https://www.oracle.com/jp/education/certification/certification-exam-list/",
-    "srcLabel": "公式ページ（Oracle University）"
+    "srcLabel": "公式ページ（Oracle University）",
+    "applyMethod": "前提となるSilver合格を確認したうえで、ピアソンVUEの公式サイトから受験を申し込む。",
+    "passRate": "公式非公表（2026年時点）",
+    "studyHours": 200,
+    "studyText": "約150〜300時間"
   },
   {
     "id": "retail-marketing-3",
@@ -6701,7 +6725,11 @@ var EXAMS = [
     "fee": "4,400円（税込・別途事務手数料550円）",
     "detail": "小売・流通業の接客や売場づくりなど販売担当の基礎知識を問う検定。",
     "srcUrl": "https://www.kentei.ne.jp/retailsales/",
-    "srcLabel": "公式ページ（日本商工会議所）"
+    "srcLabel": "公式ページ（日本商工会議所）",
+    "applyMethod": "CBT-Solutionsの申込専用ページで会場と日時を選んで予約するか、試験会場へ直接申し込む。",
+    "passRate": "55.2%（2025年度・ネット試験）",
+    "studyHours": 30,
+    "studyText": "約20〜40時間"
   },
   {
     "id": "securities-sales-rep-2",
@@ -6723,7 +6751,11 @@ var EXAMS = [
     "fee": "12,169円（税込・一般受験）",
     "detail": "株式・債券・投資信託などの販売・勧誘に必要な法令と商品知識を問う資格試験。",
     "srcUrl": "https://atsoho.com/blog/securities-sales-rep-self-study",
-    "srcLabel": "試験案内（公式情報に基づく解説）"
+    "srcLabel": "試験案内（公式情報に基づく解説）",
+    "applyMethod": "一般受験はプロメトリックのサイトでIDを作成し、会場と日時を選んで予約する。",
+    "passRate": "68.1%（2025年度・一般受験）",
+    "studyHours": 65,
+    "studyText": "約50〜80時間"
   },
   {
     "id": "pension-advisor-2",
@@ -6745,7 +6777,11 @@ var EXAMS = [
     "fee": "8,250円（税込）",
     "detail": "公的年金・企業年金の知識と相談対応力を問う銀行業務検定の上級種目。",
     "srcUrl": "https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf",
-    "srcLabel": "公式ページ（銀行業務検定協会）"
+    "srcLabel": "公式ページ（銀行業務検定協会）",
+    "applyMethod": "公開試験の受付期間内に、経済法令研究会のホームページから申し込む。",
+    "passRate": "21.96%（第163回・2026年3月）",
+    "studyHours": 100,
+    "studyText": "約80〜120時間"
   },
   {
     "id": "zenkei-bookkeeping-advanced",
@@ -6767,7 +6803,11 @@ var EXAMS = [
     "fee": "8,700円",
     "detail": "合格すると税理士試験の受験資格が得られる簿記検定の最上位級。",
     "srcUrl": "http://www.zenkei.or.jp/exam/bookkeeping",
-    "srcLabel": "公式ページ（全国経理教育協会）"
+    "srcLabel": "公式ページ（全国経理教育協会）",
+    "applyMethod": "個人受験は全経協会検定管理システムからネット申込をする。",
+    "passRate": "13.56%（第221回）",
+    "studyHours": 550,
+    "studyText": "約400〜700時間"
   },
   {
     "id": "business-law-1",
@@ -13588,5 +13628,423 @@ var EXAMS = [
     "search": "銀行業務検定 法務2級 銀行 法務 預金 融資 検定",
     "srcLabel": "銀行業務検定協会 2027年度検定試験実施概要",
     "srcUrl": "https://jqos.jp/pdf/7826.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "令和8年度第2回は2026年10月22日に申請受付終了",
+      "value": "次回未発表・例年4月頃（見込み）"
+    },
+    "detail": "電気通信事業用設備の工事・維持・運用を監督する国家資格で、伝送交換と線路の2区分がある。年2回実施される。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度第2回は2027年1月31日実施",
+      "value": "次回未発表・例年7月頃（見込み）"
+    },
+    "fee": "29,000円（非課税）",
+    "id": "denki-tsushin-shunin-densou",
+    "name": "電気通信主任技術者（伝送交換主任技術者）",
+    "search": "電気通信主任技術者 伝送交換主任技術者 デ協",
+    "srcLabel": "公式ページ（日本データ通信協会）",
+    "srcUrl": "https://www.dekyo.or.jp/shiken/chief/"
+  },
+  {
+    "cat": "it",
+    "deadline": "2027-01-12T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "令和8年度第4回・受検申請受付期間は2026年12月25日〜2027年1月12日",
+      "value": "2027年1月12日"
+    },
+    "detail": "ウェブ制作に関する国家検定で、2級は実務経験や学歴、3級合格などの受検資格が必要。学科と実技の両方に合格する必要がある。",
+    "exam": "2027-02-21",
+    "examBox": {
+      "label": "試験日",
+      "note": "令和8年度第4回（学科・実技）",
+      "value": "2027年2月21日"
+    },
+    "fee": "学科7,000円・実技17,500円（合計24,500円）",
+    "id": "web-design-ginou-2",
+    "name": "ウェブデザイン技能検定2級",
+    "search": "ウェブデザイン技能検定 2級 ウェブデザイン技能士",
+    "srcLabel": "公式ページ（インターネットスキル認定普及協会）",
+    "srcUrl": "https://www.webdesign.gr.jp/img/2026/02/R08_keikaku.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-03-15T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込期間は2026年4月1日10:00〜2027年3月15日",
+      "value": "2027年3月15日（2026年度分）"
+    },
+    "detail": "2次元CADシステムと製図の知識を問うCBT試験で、受験資格に制限はない。60分・60問で、試験終了後に即時発表される。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年度は2026年4月4日〜2027年3月31日に随時実施",
+      "value": "随時受験（CBT）"
+    },
+    "fee": "個人受験7,150円（税込）",
+    "id": "cad-2d-2",
+    "name": "2次元CAD利用技術者試験2級",
+    "search": "CAD利用技術者試験 2級 2次元 ACSP",
+    "srcLabel": "公式ページ（コンピュータ教育振興協会）",
+    "srcUrl": "https://www.acsp.jp/cad/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "テストセンターまたはオンラインで受験予約",
+      "value": "随時受験"
+    },
+    "detail": "PostgreSQLを基準にオープンソースデータベースの運用管理やSQLの基礎を認定するLPI-Japanの資格。前提資格は不要。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "",
+      "value": "随時受験"
+    },
+    "fee": "16,500円（税込）",
+    "id": "oss-db-silver",
+    "name": "OSS-DB Silver",
+    "search": "OSS-DB Silver PostgreSQL LPI-Japan",
+    "srcLabel": "公式ページ（LPI-Japan）",
+    "srcUrl": "https://oss-db.jp/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "",
+      "value": "随時受験"
+    },
+    "detail": "Azure SQLやSQL Serverの管理、可用性、セキュリティ、パフォーマンス最適化などを扱うMicrosoft認定資格。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "",
+      "value": "随時受験"
+    },
+    "fee": "20,300円（税別）",
+    "id": "azure-database-admin-dp300",
+    "name": "Microsoft Azure Database Administrator Associate（DP-300）",
+    "search": "DP-300 Azure Database Administrator Associate Microsoft",
+    "srcLabel": "公式ページ（Microsoft Learn）",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/azure-database-administrator-associate/"
+  },
+  {
+    "cat": "it",
+    "deadline": "2027-01-31T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "廃止日までに試験を完了する必要がある",
+      "value": "2027年2月1日に認定・試験が廃止"
+    },
+    "detail": "Azure DevOpsとGitHubによるCI/CD、ソース管理、セキュリティなどを扱うExpert認定。2027年2月1日に廃止予定。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "Azure管理者アソシエイトまたはAzure開発者アソシエイト等の前提認定が必要",
+      "value": "随時受験（廃止日まで）"
+    },
+    "fee": "20,300円（税別）",
+    "id": "azure-devops-az400",
+    "name": "Microsoft Azure DevOps Engineer Expert（AZ-400）",
+    "search": "AZ-400 Azure DevOps Engineer Expert Microsoft",
+    "srcLabel": "公式ページ（Microsoft Learn）",
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/devops-engineer/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "",
+      "value": "随時受験"
+    },
+    "detail": "Google Cloudでのデータ取り込み、変換、パイプライン管理、分析、可視化の基礎を認定するAssociate資格。前提条件はない。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "オンライン監督またはテストセンター、英語・日本語対応",
+      "value": "随時受験"
+    },
+    "fee": "125ドル（税別）",
+    "id": "google-associate-data-practitioner",
+    "name": "Google Cloud Associate Data Practitioner",
+    "search": "Google Cloud Associate Data Practitioner データ",
+    "srcLabel": "公式ページ（Google Cloud）",
+    "srcUrl": "https://cloud.google.com/learn/certification/data-practitioner"
+  },
+  {
+    "cat": "kaikei",
+    "deadline": "2027-02-08T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "第27回",
+      "value": "2027年2月8日23:59（WEB出願）"
+    },
+    "detail": "年末調整以外の通常の給与計算と賞与計算、労務コンプライアンスの基礎を測る検定。受験資格はなく、年2回実施される。",
+    "exam": "2027-03-14",
+    "examBox": {
+      "label": "試験日",
+      "note": "第27回",
+      "value": "2027年3月14日"
+    },
+    "fee": "8,800円（税込）",
+    "id": "kyuyo-keisan-2",
+    "name": "給与計算実務能力検定2級",
+    "search": "給与計算実務能力検定 2級 職業技能振興会",
+    "srcLabel": "公式ページ（職業技能振興会）",
+    "srcUrl": "https://fos.or.jp/"
+  },
+  {
+    "cat": "it",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "",
+      "value": "随時受験"
+    },
+    "detail": "Azure Cosmos DBを使ったデータモデル設計、セキュリティ、パフォーマンス最適化、AI検索・RAGなどを扱うMicrosoft認定資格。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "",
+      "value": "随時受験"
+    },
+    "fee": "",
+    "id": "azure-cosmos-dp420",
+    "name": "Microsoft Certified: Azure Cosmos DB AI Developer Associate（DP-420）",
+    "search": "DP-420 Azure Cosmos DB Developer Associate Microsoft",
+    "srcLabel": "公式ページ（Microsoft Learn）",
+    "srcUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申請日から14日以降の日を選択可能",
+      "value": "随時受験"
+    },
+    "detail": "アマチュア無線局の操作を行うための国家資格で、全国のCBTテストセンターで通年受験できる。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "電波法規16問・無線工学14問、70分",
+      "value": "随時受験（CBT）"
+    },
+    "fee": "6,000円（非課税、別途収納手数料341円）",
+    "id": "amateur-radio-3",
+    "name": "第三級アマチュア無線技士",
+    "search": "第三級アマチュア無線技士 3アマ 日本無線協会 CBT",
+    "srcLabel": "公式ページ（CBT-Solutions／日本無線協会）",
+    "srcUrl": "https://cbt-s.com/examinee/examination/nichimu"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2026-11-20T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受付は2026年11月1日〜20日。次回7月期は例年5月1日〜20日受付（見込み）",
+      "value": "2026年11月20日（1月期・受付終了）"
+    },
+    "detail": "陸上の無線設備の技術操作を行うための国家資格で、放送局など大きな無線設備の工事・保守で評価されます。試験は無線工学の基礎・無線工学A・無線工学B・法規の4科目です。",
+    "exam": "2027-01-21",
+    "examBox": {
+      "label": "試験日",
+      "note": "年2回（7月期・1月期）実施",
+      "value": "2027年1月21日〜22日（1月期）"
+    },
+    "fee": "",
+    "id": "rikujou-musen-gijutsushi-2",
+    "name": "第二級陸上無線技術士",
+    "search": "二陸技 陸上無線技術士 無線従事者",
+    "srcLabel": "公式ページ（日本無線協会）",
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申請の日から14日以降の試験日を選択できます",
+      "value": "随時申込（CBT方式）"
+    },
+    "detail": "アマチュア無線を始めるための入門級の国家資格です。無線工学と法規の2科目（各12問・60分）をCBT方式で受験します。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "年間を通じてCBT方式で実施",
+      "value": "随時受験（全国のテストセンター）"
+    },
+    "fee": "5,700円（非課税、収納手数料330円別途）",
+    "id": "amateur-musen-4",
+    "name": "第四級アマチュア無線技士",
+    "search": "4アマ アマチュア無線 CBT",
+    "srcLabel": "公式ページ（CBT-Solutions・日本無線協会）",
+    "srcUrl": "https://cbt-s.com/examinee/examination/nichimu"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2025年度はインターネット受付8月18日〜9月3日",
+      "value": "次回未発表・例年8月頃申込（見込み）"
+    },
+    "detail": "高圧ガスの製造における保安管理を担う最上位区分の国家資格です。石油化学コンビナートや産業用・医療用高圧ガスの製造事業所で必要とされます。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "毎年11月の第2日曜日に実施",
+      "value": "次回未発表・例年11月頃（見込み）"
+    },
+    "fee": "17,300円（インターネット受付）／17,800円（書面受付）",
+    "id": "kouatsu-gas-kou-kagaku",
+    "name": "高圧ガス製造保安責任者 甲種化学",
+    "search": "甲種化学 高圧ガス 製造保安責任者",
+    "srcLabel": "公式ページ（高圧ガス保安協会）",
+    "srcUrl": "https://www.khk.or.jp/Portals/0/khk/exam/2025/poster/R7_siken_seizou.pdf"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2026年度は7月1日〜7月31日受付（インターネット申込のみ）",
+      "value": "次回未発表・例年7月頃申込（見込み）"
+    },
+    "detail": "排水を出す特定工場で選任が義務付けられる公害防止管理者の水質関係区分です。工場の排水処理・水質管理を担う国家資格です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年度は10月4日に実施",
+      "value": "次回未発表・例年10月初旬頃（見込み）"
+    },
+    "fee": "11,600円（非課税）",
+    "id": "kougai-suishitsu-2",
+    "name": "公害防止管理者 水質関係第二種",
+    "search": "公害防止管理者 水質2種 国家試験",
+    "srcLabel": "公式ページ（札幌市）",
+    "srcUrl": "https://www.city.sapporo.jp/s074/230050.html"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "2026年度は5月25日〜6月24日受付",
+      "value": "次回未発表・例年5月〜6月頃申込（見込み）"
+    },
+    "detail": "放射性同位元素を取り扱う施設で選任される主任者の国家資格です。法令・実務・物理学・化学・生物学の5課目で、受験資格に制限はありません。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "2026年度は8月21日に実施。合格後は資格講習の修了が必要です",
+      "value": "次回未発表・例年8月頃（見込み）"
+    },
+    "fee": "14,124円（消費税等込み）",
+    "id": "houshasen-shuninsha-2",
+    "name": "放射線取扱主任者試験 第二種",
+    "search": "放射線取扱主任者 第2種 国家試験",
+    "srcLabel": "公式ページ（原子力安全技術センター）",
+    "srcUrl": "https://www.nustec.or.jp/syunin/pdf/2026tebiki.pdf"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "2027-05-10T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込期間は2027年4月1日〜5月10日（予定）",
+      "value": "2027年5月10日（予定）"
+    },
+    "detail": "日本アロマ環境協会（AEAJ）が実施するアロマテラピーの基礎知識を問う検定です。2級は55問・30分で、年齢や経験の制限なく受験できます。",
+    "exam": "2027-06-13",
+    "examBox": {
+      "label": "試験日",
+      "note": "インターネット試験（在宅受験）",
+      "value": "2027年6月13日（第56回）"
+    },
+    "fee": "6,600円（税込）",
+    "id": "aromatherapy-2",
+    "name": "アロマテラピー検定2級 第56回",
+    "search": "アロマテラピー検定 2級 AEAJ",
+    "srcLabel": "公式ページ（日本アロマ環境協会）",
+    "srcUrl": "https://www.aromakankyo.or.jp/licences/aroma/entry"
+  },
+  {
+    "cat": "eigo",
+    "deadline": "2027-06-16T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "申込期間は2027年5月17日〜6月16日。コンビニ支払いは6月10日まで",
+      "value": "2027年6月16日"
+    },
+    "detail": "日本英語検定協会と上智大学が共同開発した、大学入試等で活用されるアカデミックな英語能力判定テストです。Reading・Listening・Writing・Speakingの技能を測ります。",
+    "exam": "2027-07-18",
+    "examBox": {
+      "label": "試験日",
+      "note": "2027年度は第2回9月12日・第3回11月21日も実施",
+      "value": "2027年7月18日（第1回）"
+    },
+    "fee": "",
+    "id": "teap",
+    "name": "TEAP 2027年度第1回",
+    "search": "TEAP ティープ 大学入試 英語",
+    "srcLabel": "公式ページ（日本英語検定協会）",
+    "srcUrl": "https://www.eiken.or.jp/teap/20261113_info_teap.pdf"
+  },
+  {
+    "cat": "sonota",
+    "deadline": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "講習実施大学へ直接申し込みます。受講料は大学ごとに異なります",
+      "value": "次回未発表・例年春頃に各大学で申込（見込み）"
+    },
+    "detail": "公共図書館の専門的職員である司書となるための資格は、大学で図書館に関する科目を履修するか、司書講習を修了して取得します。図書館で働くには自治体等の採用試験も必要です。",
+    "exam": "",
+    "examBox": {
+      "label": "試験日",
+      "note": "全国5大学程度で実施される集中講習。大学で図書館に関する科目を履修する方法もあります",
+      "value": "講習は例年7月〜9月頃（見込み）"
+    },
+    "fee": "",
+    "id": "shisho-koshu",
+    "name": "司書（図書館司書資格取得講習）",
+    "search": "司書講習 図書館司書 資格取得",
+    "srcLabel": "公式ページ（文部科学省）",
+    "srcUrl": "https://www.mext.go.jp/a_menu/shougai/gakugei/shisyo/index.htm"
+  },
+  {
+    "cat": "gijutsu",
+    "deadline": "2027-01-20T23:59:00",
+    "deadlineBox": {
+      "label": "申込締切",
+      "note": "受付は2027年1月1日〜20日",
+      "value": "2027年1月20日（3月期）"
+    },
+    "detail": "船舶の無線局で無線通信の操作を行うための国家資格です。無線工学・法規・英語・電気通信術などが出題されます。",
+    "exam": "2027-03-17",
+    "examBox": {
+      "label": "試験日",
+      "note": "年2回（9月期・3月期）実施",
+      "value": "2027年3月17日〜19日（3月期）"
+    },
+    "fee": "",
+    "id": "kaijou-musen-tsushinshi-2",
+    "name": "第二級海上無線通信士",
+    "search": "二海通 海上無線通信士 無線従事者",
+    "srcLabel": "公式ページ（日本無線協会）",
+    "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf"
   }
 ];
