@@ -6485,7 +6485,11 @@ var EXAMS = [
     "fee": "公式サイトで確認",
     "detail": "Excelのマクロ・VBAの基本構文やセル・シート操作など、基礎的な自動化スキルを証明する資格です。",
     "srcUrl": "https://vbae.odyssey-com.co.jp/exam/",
-    "srcLabel": "VBAエキスパート公式サイト"
+    "srcLabel": "VBAエキスパート公式サイト",
+    "studyHours": 31,
+    "studyText": "約30時間（公式テキストと演習問題を進める目安）",
+    "passRate": "80%（2019年5月〜2025年12月の受験者集計、公式データ）",
+    "applyMethod": "オデッセイIDを登録し、公式サイトから試験会場または在宅テスト（Odyssey CBT+）を選んで申し込む。"
   },
   {
     "id": "kokuzei-senmonkan",
@@ -6507,7 +6511,13 @@ var EXAMS = [
     "fee": "公式サイトで確認",
     "detail": "国税局や税務署で税務調査・徴収・査察などに携わる国税専門官の採用試験です。",
     "srcUrl": "https://www.nta.go.jp/about/recruitment/kokusen/qa/01.htm",
-    "srcLabel": "国税庁"
+    "srcLabel": "国税庁",
+    "studyHours": 1250,
+    "studyText": "約1,000〜1,500時間",
+    "passRate": "2026年度 A区分は申込者9,369人・最終合格者3,291人（倍率2.8倍）、B区分は申込者324人・最終合格者94人（倍率3.4倍）。最終合格者全員が採用されるわけではない",
+    "applyMethod": "人事院の国家公務員試験採用情報NAVIから、受付期間内にインターネットで受験申込を行う。",
+    "salaryText": "約478万円（初任・東京都特別区勤務の年間収入目安、2026年度）",
+    "salaryNote": "勤務地の地域手当や年齢・役職で変わり、経験を積むと上がる。給与改定で金額は変動する"
   },
   {
     "id": "nihongo-kentei",
@@ -6529,7 +6539,11 @@ var EXAMS = [
     "fee": "3級4,300円・2級5,800円・1級6,800円（個人・税込）",
     "detail": "敬語・語彙・文法など、日本語を正しく使える力を測る検定です。",
     "srcUrl": "https://www.nihongokentei.jp/",
-    "srcLabel": "日本語検定委員会 公式"
+    "srcLabel": "日本語検定委員会 公式",
+    "studyHours": 45,
+    "studyText": "約30〜60時間（2級目安。級と現在の日本語力で大きく変わる）",
+    "passRate": "第38回（2025年度第2回）認定率 1級9.2%・2級37.4%・3級62.9%（準認定は別）",
+    "applyMethod": "個人受検はインターネット・店頭（書店・商工会議所など）・郵送のいずれかで申し込む。"
   },
   {
     "id": "kanko-eigo-kentei",
@@ -6551,7 +6565,11 @@ var EXAMS = [
     "fee": "3級5,150円・2級6,500円・1級10,500円",
     "detail": "空港・ホテル・交通など旅行と観光の場面で使う英語力を測る検定です。",
     "srcUrl": "http://kanko.zgb.gr.jp/schedule/index.html",
-    "srcLabel": "観光英語検定 試験日程と実施概要"
+    "srcLabel": "観光英語検定 試験日程と実施概要",
+    "studyHours": 75,
+    "studyText": "約50〜100時間（2級目安。公式の勉強時間目安は非公表で、現在の英語力で大きく変わる）",
+    "passRate": "2026年10月25日実施 3級57.6%・2級56.5%・1級36.8%",
+    "applyMethod": "個人出願は専用の払込取扱票（願書兼用）で郵便局・ゆうちょ銀行から検定料を払い込んで申し込む。インターネット出願はない。"
   },
   {
     "id": "mos-powerpoint",
@@ -6573,7 +6591,11 @@ var EXAMS = [
     "fee": "12,980円（税込・学割9,680円）",
     "detail": "PowerPointの操作スキルを実技で証明するマイクロソフト認定資格。",
     "srcUrl": "https://mos.odyssey-com.co.jp/exam/examfee.html",
-    "srcLabel": "公式ページ（オデッセイコミュニケーションズ）"
+    "srcLabel": "公式ページ（オデッセイコミュニケーションズ）",
+    "studyHours": 30,
+    "studyText": "約20〜40時間（PowerPointの慣れ具合で変わる）",
+    "passRate": "公式非公表（2026年12月時点。合格点も科目ごとに非公開で、1000点満点中550〜850点が目安）",
+    "applyMethod": "公式サイトで試験会場を探し、受けたい会場に直接申し込む随時試験で受験する。"
   },
   {
     "id": "aws-developer-associate",
@@ -6829,7 +6851,11 @@ var EXAMS = [
     "fee": "9,900円＋CBT利用料2,200円（税込）",
     "detail": "企業法務の責任者レベルの実務法律知識と論述力を問う検定。",
     "srcUrl": "https://kentei.tokyo-cci.or.jp/houmu/exam-info/entry.html",
-    "srcLabel": "公式ページ（東京商工会議所）"
+    "srcLabel": "公式ページ（東京商工会議所）",
+    "studyHours": 750,
+    "studyText": "約500〜1,000時間",
+    "passRate": "第58回（2025年12月）9.2%（実受験者521人中48人合格）",
+    "applyMethod": "東京商工会議所検定ウェブサイトの申込ページから試験プラットフォーム（Excert）のアカウントを作成し、受験日時・会場を選んで申し込む。"
   },
   {
     "id": "secretary-1-pre1",
@@ -6851,7 +6877,13 @@ var EXAMS = [
     "fee": "1級7,800円／準1級6,500円",
     "detail": "秘書業務に必要な知識・技能と感じのよい対応力を問う検定の上位級。",
     "srcUrl": "https://bestcalendar.jp/topics/hisho-kentei",
-    "srcLabel": "日程案内（実務技能検定協会の公式日程表に基づく）"
+    "srcLabel": "日程案内（実務技能検定協会の公式日程表に基づく）",
+    "studyHours": 150,
+    "studyText": "準1級は約60〜180時間、1級は約150時間以上（面接対策を含む目安）",
+    "passRate": "第139回（2026年6月）準1級42.3%・1級31.4%",
+    "applyMethod": "実務技能検定協会へインターネットまたは郵送で申し込む。準1級・1級は筆記試験合格後に面接試験がある。",
+    "salaryText": "約592万円",
+    "salaryNote": "秘書職全体の平均年収目安（厚生労働省・令和7年賃金構造基本統計調査、平均年齢45.7歳）。秘書検定保有者だけの平均ではない"
   },
   {
     "cat": "fukushi",
@@ -7049,7 +7081,13 @@ var EXAMS = [
     "name": "システム監査技術者試験（令和8年度後期）",
     "search": "システム監査技術者 AU IPA 高度試験 監査",
     "srcLabel": "IPA 令和8年度後期 高度試験の申込受付開始日の変更について",
-    "srcUrl": "https://www.ipa.go.jp/shiken/2026/r08kouki_henkou.html"
+    "srcUrl": "https://www.ipa.go.jp/shiken/2026/r08kouki_henkou.html",
+    "studyHours": 230,
+    "studyText": "約150〜310時間（IT・監査の経験で大きく変わる）",
+    "passRate": "2025年度秋期 16.1%（受験者2,245人中362人合格）",
+    "applyMethod": "IPAの申込サイトからインターネットで申し込み、CBTの会場・日時を予約する。",
+    "salaryText": "約550〜800万円",
+    "salaryNote": "IT監査メンバー（20〜30代）の求人年収帯の目安。資格だけで決まらず、監査・ITの実務経験や勤務先で変わる"
   },
   {
     "cat": "it",
@@ -7093,7 +7131,13 @@ var EXAMS = [
     "name": "Microsoft Azure Administrator（AZ-104）",
     "search": "AZ-104 Azure Administrator Microsoft アジュール 管理者",
     "srcLabel": "Microsoft Learn 試験AZ-104の学習ガイド",
-    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/resources/study-guides/az-104"
+    "srcUrl": "https://learn.microsoft.com/ja-jp/credentials/certifications/resources/study-guides/az-104",
+    "studyHours": 100,
+    "studyText": "約80〜120時間（Azureの実務経験で大きく変わる）",
+    "passRate": "公式非公表（Microsoftは合格率を公表していない。合格基準は1000点満点中700点）",
+    "applyMethod": "Microsoft Learnの試験ページからPearson VUEで予約し、オンライン受験またはテストセンター受験を選んで申し込む。",
+    "salaryText": "約550〜800万円",
+    "salaryNote": "Azureエンジニア実務3〜5年の年収目安。AZ-104保有者だけの平均ではなく、実務経験や勤務先で変わる"
   },
   {
     "cat": "it",
@@ -7115,7 +7159,13 @@ var EXAMS = [
     "name": "CompTIA A+（V15／220-1201・220-1202）",
     "search": "CompTIA A+ コンプティア エープラス 220-1201 220-1202",
     "srcLabel": "CompTIA A+ Core 1 Certification V15",
-    "srcUrl": "https://www.comptia.org/en/certifications/a/core-1-v15/"
+    "srcUrl": "https://www.comptia.org/en/certifications/a/core-1-v15/",
+    "studyHours": 80,
+    "studyText": "約40〜120時間（Core 1・Core 2の2試験分。PCサポート経験で大きく変わる）",
+    "passRate": "公式非公表（CompTIAは公式合格率を公表していない）",
+    "applyMethod": "CompTIA Centralから科目を選び、Pearson VUEの予約画面で試験言語・方式・日時を選んで申し込む。認定にはCore 1とCore 2の両方の合格が必要。",
+    "salaryText": "約460〜590万円",
+    "salaryNote": "ヘルプデスク（IT）を含む職業分類の経験年数別平均年収の目安（厚生労働省・令和7年賃金構造基本統計調査）。CompTIA A+保有者だけの平均ではない"
   },
   {
     "cat": "it",
@@ -14046,5 +14096,445 @@ var EXAMS = [
     "search": "二海通 海上無線通信士 無線従事者",
     "srcLabel": "公式ページ（日本無線協会）",
     "srcUrl": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/8suke.pdf"
+  },
+  {
+    "id": "mos-excel-expert",
+    "cat": "it",
+    "name": "MOS Excel エキスパート（上級レベル）",
+    "search": "MOS Excel Expert エキスパート 上級レベル Microsoft Office Specialist",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込",
+      "value": "随時申込可",
+      "note": "随時試験は全国の試験会場へ直接申込。全国一斉試験は2026年12月で終了"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（CBT）",
+      "note": "50分の実技試験。ピボットテーブル、マクロ、条件付き書式など高度な機能を問う"
+    },
+    "fee": "12,980円（税込、学割9,680円）",
+    "detail": "Excelの上級レベル（エキスパート）の操作スキルを証明するMOSの科目です。一般レベルとは出題範囲がほとんど重ならず、データ分析やマクロ作成などの高度な機能が問われます。",
+    "srcUrl": "https://mos.odyssey-com.co.jp/about/",
+    "srcLabel": "MOS公式サイト（オデッセイ コミュニケーションズ）"
+  },
+  {
+    "id": "google-cloud-generative-ai-leader",
+    "cat": "it",
+    "name": "Google Cloud Generative AI Leader",
+    "search": "Google Cloud Generative AI Leader 生成AI リーダー グーグルクラウド",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "固定の申込締切はなく、オンライン監督付きまたはテストセンターで予約して受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "90分・50〜60問。日本語受験可。認定有効期間は3年間"
+    },
+    "fee": "99 USD（税別途の場合あり）",
+    "detail": "生成AIの基礎とGoogle Cloudの生成AIサービス、業務への導入戦略を問う基礎レベルの認定です。前提資格はなく、技術経験のない職種も対象とされています。",
+    "srcUrl": "https://cloud.google.com/learn/certification/generative-ai-leader",
+    "srcLabel": "Google Cloud公式 Generative AI Leader"
+  },
+  {
+    "id": "linuc-level2",
+    "cat": "it",
+    "name": "LinuCレベル2（201・202試験）",
+    "search": "LinuC レベル2 201 202 Linux リナック LPI-Japan",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUEで予約して受験。バージョン11.0は2027年1月12日提供開始"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（CBT）",
+      "note": "201・202の2試験合格と有意なレベル1認定で認定。各約60問・90分"
+    },
+    "fee": "16,500円（税込）×2試験（計33,000円）",
+    "detail": "仮想環境を含むLinuxシステムとネットワークの設計・構築、保守や障害対応ができる技術者を認定するレベルです。Web・DNS・メールなどのサーバー構築も範囲に含まれます。",
+    "srcUrl": "https://linuc.org/en/linuc2/index.html",
+    "srcLabel": "LPI-Japan公式 LinuCレベル2"
+  },
+  {
+    "id": "oss-db-gold",
+    "cat": "it",
+    "name": "OSS-DB Gold",
+    "search": "OSS-DB Gold PostgreSQL データベース LPI-Japan",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUEで希望日時・会場を選んで予約"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（CBT）",
+      "note": "約30問・90分。認定には有意なOSS-DB Silver認定が必要"
+    },
+    "fee": "16,500円（税込）",
+    "detail": "PostgreSQLを基準に、大規模データベースの性能監視・チューニング・障害対応や運用管理ができる技術者を認定する上位レベルです。",
+    "srcUrl": "https://oss-db.jp/eng_gold",
+    "srcLabel": "OSS-DB公式（LPI-Japan）"
+  },
+  {
+    "id": "vba-expert-excel-standard",
+    "cat": "it",
+    "name": "VBAエキスパート Excel VBAスタンダード",
+    "search": "VBAエキスパート Excel VBA スタンダード マクロ オデッセイ",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "全国の試験会場または自宅受験。2027年4月1日に出題範囲リニューアル予定"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（CBT）",
+      "note": "50分。配列、検索・並べ替え、テーブル操作、エラー対策などを問う"
+    },
+    "fee": "14,850円（税込、割引制度適用時13,420円）",
+    "detail": "Excel VBAで高度なマクロを読んで書く力を証明する上位科目です。ベーシックに合格していなくても受験できます。",
+    "srcUrl": "https://vbae.odyssey-com.co.jp/faq/detail1.html",
+    "srcLabel": "VBAエキスパート公式サイト"
+  },
+  {
+    "id": "business-kaikei-1",
+    "cat": "kaikei",
+    "name": "ビジネス会計検定1級 第40回",
+    "search": "ビジネス会計検定 1級 大阪商工会議所 財務諸表 企業価値",
+    "deadline": "",
+    "exam": "2027-03-14",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月28日（一般申込・クレジットカード決済）",
+      "note": "第40回。一般申込は2027年1月8日開始、コンビニ店頭決済は1月24日締切（締切時刻未確認のためdeadlineは空）"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "2027年3月14日（日）",
+      "note": "第40回。1級は年1回、3月実施のみ。マークシートと論述式で2時間30分"
+    },
+    "fee": "11,550円（税込、申込システム利用手数料440円が別途必要）",
+    "detail": "財務諸表を読み解き、企業価値評価まで含めて総合的に分析する力を問う最上位級です。大阪商工会議所などが主催します。",
+    "srcUrl": "https://sala-money.com/business-kaikei-exam-date/",
+    "srcLabel": "日程ページ（サラリーマンのための資格試験情報）"
+  },
+  {
+    "id": "kyuyo-keisan-1",
+    "cat": "kaikei",
+    "name": "給与計算実務能力検定1級（次回未発表）",
+    "search": "給与計算実務能力検定 1級 職業技能振興会 給与計算 年末調整",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表・例年10月頃（見込み）",
+      "note": "1級は年1回11月実施。前回第13回は2026年11月22日実施"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表・例年11月頃（見込み）",
+      "note": "会場での筆記試験120分。知識問題と記述式計算問題"
+    },
+    "fee": "11,000円（税込）",
+    "detail": "給与・賞与計算に加え、年末調整やイレギュラーな計算まで対応できる実務能力を問う最上位級です。受験資格はなく、2級に合格していなくても受験できます。",
+    "srcUrl": "https://jitsumu-up.jp/wp/wp-content/uploads/2026/06/a72d6cb0e116819c343228b87206a8f2.pdf",
+    "srcLabel": "公式受験要項（実務能力開発支援協会）"
+  },
+  {
+    "id": "cambridge-c1-advanced",
+    "cat": "eigo",
+    "name": "ケンブリッジ英語検定 C1 Advanced",
+    "search": "ケンブリッジ英語検定 C1 Advanced CAE えいご CEFR",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "試験センターごとに異なる",
+      "note": "国内の認定試験センターへ直接申込。締切・定員は各センターで要確認"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "試験センターごとに異なる",
+      "note": "デジタル版・ペーパー版があり、Reading/Writing/Listening/Speakingの4技能・約4時間"
+    },
+    "fee": "試験センターにより異なる（国内センターでは26,400円の例）",
+    "detail": "CEFR C1レベルの高度な英語力を4技能で測る、ケンブリッジ大学英語検定機構の国際的な英語検定です。大学進学や就職での英語力証明に使われます。",
+    "srcUrl": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/format/",
+    "srcLabel": "Cambridge English公式"
+  },
+  {
+    "id": "salesforce-javascript-developer",
+    "cat": "it",
+    "name": "Salesforce認定JavaScriptデベロッパー",
+    "search": "Salesforce JavaScript Developer JS-Dev-101 セールスフォース",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Trailhead Academyから予約。テストセンターまたはオンライン監督付きで受験"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "60問・105分。日本語受験可"
+    },
+    "fee": "30,000円（税別、再受験15,000円・税別）",
+    "detail": "フロントエンド・バックエンドのJavaScriptアプリケーション開発に必要な知識とスキルを証明するSalesforceの認定です。前提資格はありません。",
+    "srcUrl": "https://trailheadacademy.salesforce.com/certificate/exam-javascript-dev---JS-Dev-101",
+    "srcLabel": "Salesforce Trailhead Academy公式"
+  },
+  {
+    "id": "isc2-certified-in-cybersecurity",
+    "cat": "it",
+    "name": "ISC2 Certified in Cybersecurity（CC）",
+    "search": "ISC2 CC Certified in Cybersecurity サイバーセキュリティ 入門",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時申込可",
+      "note": "Pearson VUEテストセンターで受験（オンライン受験なし）。日本語受験可"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時（予約制）",
+      "note": "適応型試験（CAT）100〜125問・2時間。合格基準700/1000点"
+    },
+    "fee": "199 USD（アジア太平洋地域。認定後は年会費50 USDが別途必要）",
+    "detail": "サイバーセキュリティ分野への入門者向けに、セキュリティ原則やアクセス制御、ネットワークセキュリティなどの基礎を証明するISC2の認定です。実務経験は不要です。",
+    "srcUrl": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+    "srcLabel": "ISC2公式 CC試験概要"
+  },
+  {
+    "id": "mokuzou-kenchikushi",
+    "cat": "gijutsu",
+    "name": "木造建築士試験（次回未発表）",
+    "search": "木造建築士 試験 建築士",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表・例年4月頃申込（見込み）",
+      "note": "令和8年度は4月1日10:00〜4月14日16:00にインターネット申込でした"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表・例年7月頃（見込み）",
+      "note": "令和8年度の学科試験は7月26日でした"
+    },
+    "fee": "18,500円（令和8年度・別途ネット決済手数料）",
+    "detail": "木造建築物の設計・工事監理を行うための国家資格です。試験は都道府県知事が施行し、申込は原則インターネット受付です。",
+    "srcUrl": "https://www.pref.osaka.lg.jp/o130190/kenshi_anzen/sihou_kenchikusi/06nen-shiken.html",
+    "srcLabel": "公式ページ（大阪府）"
+  },
+  {
+    "id": "mansion-iji-shuzen",
+    "cat": "fudosan",
+    "name": "マンション維持修繕技術者試験（次回未発表）",
+    "search": "マンション維持修繕技術者 試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表・例年6月〜7月頃申込（見込み）",
+      "note": "2026年度の受験申込案内書では申込書類の日付記入期間が6月5日〜7月1日とされていました"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表・例年9月頃（見込み）",
+      "note": "2026年度は9月6日に実施されました"
+    },
+    "fee": "11,000円（2026年度・税込、振込手数料別途）",
+    "detail": "マンションの建物・設備の維持修繕に関する知識と技術を認定する資格です。試験合格後に登録を受けると称号が付与されます。",
+    "srcUrl": "https://www.kanrikyo.or.jp/iji/iji_R08/shikenannai_2026.pdf",
+    "srcLabel": "公式受験申込案内書（マンション管理業協会）"
+  },
+  {
+    "id": "oogata-tokushu-menkyo",
+    "cat": "sonota",
+    "name": "大型特殊自動車免許",
+    "search": "大型特殊免許 大型特殊自動車免許",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時受付（運転免許試験場）",
+      "note": "東京都では府中・鮫洲運転免許試験場で直接受験でき、技能試験は予約制です"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "随時実施",
+      "note": "指定教習所を卒業する方法と、試験場で直接受験する方法があります"
+    },
+    "fee": "直接受験6,900円（東京都・受験料2,800円、試験車使用料1,750円、免許証交付料2,350円）",
+    "detail": "大型特殊自動車を運転するための運転免許です。教習所の教習料金は別途かかります。",
+    "srcUrl": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/annai/ogatatokushu/tetsuzuki07.html",
+    "srcLabel": "公式ページ（警視庁）"
+  },
+  {
+    "id": "full-harness-tokubetsu-kyouiku",
+    "cat": "gijutsu",
+    "name": "フルハーネス型墜落制止用器具使用作業 特別教育",
+    "search": "フルハーネス 特別教育 墜落制止用器具",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "随時開講（実施機関ごと）",
+      "note": "高さ2m以上で作業床を設けることが困難な場所でフルハーネス型を用いる作業では、事業者が特別教育を行う必要があります"
+    },
+    "examBox": {
+      "label": "講習時間",
+      "value": "学科4.5時間・実技1.5時間",
+      "note": "学科は作業・器具・災害防止・関係法令、実技は器具の使用方法等です"
+    },
+    "fee": "実施機関により異なる",
+    "detail": "高所作業でフルハーネス型墜落制止用器具を使う労働者に必要な特別教育です。建設現場などで求められることが多い講習です。",
+    "srcUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc4287&dataType=1",
+    "srcLabel": "公式ガイドライン（厚生労働省）"
+  },
+  {
+    "id": "soudan-shien-senmonin-kenshu",
+    "cat": "fukushi",
+    "name": "相談支援専門員（相談支援従事者初任者研修）",
+    "search": "相談支援専門員 研修 初任者研修",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "自治体・研修事業者ごとに異なる",
+      "note": "都道府県が指定した研修事業者が実施し、募集時期は事業者ごとに異なります"
+    },
+    "examBox": {
+      "label": "研修課程",
+      "value": "初任者研修7日課程（相談支援専門員として従事する者向け）",
+      "note": "指定一般・特定・障がい児相談支援事業所等で相談支援専門員として従事しようとする者が対象です"
+    },
+    "fee": "研修事業者により異なる",
+    "detail": "障がい者のサービス等利用計画を作成する相談支援専門員になるための研修です。実務経験要件とあわせて確認が必要です。",
+    "srcUrl": "https://www.pref.osaka.lg.jp/o090070/chiikiseikatsu/shogai-chiki/soudanshienkensyu.html",
+    "srcLabel": "公式ページ（大阪府）"
+  },
+  {
+    "id": "yokohama-shi-shokuin-2027",
+    "cat": "komuin",
+    "name": "横浜市職員採用試験（大学卒程度等）令和9年度・予定",
+    "search": "横浜市職員採用試験 公務員 横浜市",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "2027年4月6日〜4月20日（予定）",
+      "note": "令和9年度日程は予定であり、実施や職種の募集を約束するものではないと案内されています"
+    },
+    "examBox": {
+      "label": "第一次試験",
+      "value": "2027年6月13日（予定）",
+      "note": "事務・技術系・社会福祉・学校事務・消防など。詳細は受験案内で公表予定です"
+    },
+    "fee": "",
+    "detail": "横浜市の大学卒程度等採用試験です。申込には専用サイトへのプレエントリーが必要と案内されています。",
+    "srcUrl": "https://www.city.yokohama.lg.jp/city-info/saiyo-jinji/saiyo/saiyo-info/siken-senkou-jouhou.html",
+    "srcLabel": "公式ページ（横浜市）"
+  },
+  {
+    "id": "denkitsushin-seko-2",
+    "cat": "gijutsu",
+    "name": "2級電気通信工事施工管理技士 令和9年度",
+    "search": "2級電気通信工事施工管理技士 電気通信工事施工管理技術検定",
+    "deadline": "",
+    "exam": "2027-06-06",
+    "deadlineBox": {
+      "label": "申込期間",
+      "value": "前期（第一次のみ）2027年3月3日〜3月17日",
+      "note": "後期（第一次・第二次等）は2027年7月13日〜7月27日と案内されています。申込は原則インターネットです"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "前期第一次 2027年6月6日",
+      "note": "後期・第二次等は2027年11月21日と案内されています"
+    },
+    "fee": "第一次・第二次 各7,150円（令和9年度・非課税、インターネット申込は事務手続手数料250円別途）",
+    "detail": "電気通信工事の主任技術者になるための国家資格です。第一次検定は受検年度末時点で17歳以上であれば受けられます。",
+    "srcUrl": "https://shikaku-taisaku.net/dentsu/moshikomi/",
+    "srcLabel": "申込手順の解説ページ（公式日程を引用）"
+  },
+  {
+    "id": "kouatsu-gas-kou-kikai",
+    "cat": "gijutsu",
+    "name": "高圧ガス製造保安責任者 甲種機械（次回未発表）",
+    "search": "高圧ガス製造保安責任者 甲種機械 高圧ガス 甲機",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表・例年8月頃申込（見込み）",
+      "note": "2025年度はインターネット受付が8月18日から開始されました"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表・例年11月頃（見込み）",
+      "note": "毎年11月の第2日曜日に実施されるのが通例です"
+    },
+    "fee": "17,300円（インターネット受付）／17,800円（書面受付）",
+    "detail": "高圧ガスの製造における保安管理を担う最上位区分の国家資格で、機械に関する保安管理技術と機械工学が中心に出題されます。受験資格に制限はありません。",
+    "srcUrl": "https://www.khk.or.jp/Portals/0/khk/exam/2025/poster/R7_siken_seizou.pdf",
+    "srcLabel": "公式ページ（高圧ガス保安協会）"
+  },
+  {
+    "id": "shakai-fukushi-shuji-tsushin-2027",
+    "cat": "fukushi",
+    "name": "社会福祉主事資格認定通信課程（春期・令和9年度）",
+    "search": "社会福祉主事 任用資格 通信課程 中央福祉学院",
+    "deadline": "2027-01-31T23:59:00",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "2027年1月31日（消印有効）",
+      "note": "申込者は勤務先施設・団体の所属長で、個人からの申込みは受け付けられません"
+    },
+    "examBox": {
+      "label": "受講期間",
+      "value": "2027年4月1日〜2028年3月31日（1年間）",
+      "note": "通信学習16科目・講義動画・連続3日間の集合研修を修了します"
+    },
+    "fee": "129,800円（消費税込）",
+    "detail": "社会福祉主事任用資格を働きながら取得する1年間の通信課程です。社会福祉事業や介護保険の指定事業所等で働いていることが受講資格です。",
+    "srcUrl": "https://www.gakuin.gr.jp/training/course_spring/",
+    "srcLabel": "公式ページ（中央福祉学院）"
+  },
+  {
+    "id": "interior-planner",
+    "cat": "fudosan",
+    "name": "インテリアプランナー試験（次回未発表）",
+    "search": "インテリアプランナー 試験",
+    "deadline": "",
+    "exam": "",
+    "deadlineBox": {
+      "label": "申込締切",
+      "value": "次回未発表・例年3月中旬〜4月中旬頃申込（学科・見込み）",
+      "note": "設計製図試験の申込は例年9月頃です"
+    },
+    "examBox": {
+      "label": "試験日",
+      "value": "次回未発表・例年6月頃学科、11月頃設計製図（見込み）",
+      "note": "学科試験に合格した人が設計製図試験を受けられます"
+    },
+    "fee": "学科9,900円・設計製図16,500円（税込）",
+    "detail": "インテリアの企画・設計から工事監理までを担う専門家を認定する資格です。学科試験に受験資格の制限はありません。",
+    "srcUrl": "https://shikakui-shikaku.jp/en/exam/interior-planner.html",
+    "srcLabel": "資格情報ページ（公式情報を引用）"
   }
 ];
